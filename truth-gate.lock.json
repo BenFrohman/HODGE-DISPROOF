@@ -4,22 +4,8 @@
   "toolchain": "leanprover/lean4:v4.22.0",
   "semantics": "Hodge/Semantics.lean",
   "approval": {
-    "status": "APPROVED",
-    "approvedBy": "Frohman, Benjamin Stanley",
-    "orcid": "0009-0006-7068-3718",
-    "basis": "standing approval rule",
-    "quotes": [
-      {
-        "date": "2026-11-24 3:31 AM CT",
-        "quote": "if the statments match and the matching statement typechecked/machine checked through the lean kernel as passing then i approve, merge it"
-      },
-      {
-        "date": "2026-11-24",
-        "quote": "the final call is leans kernel"
-      }
-    ],
-    "condition_checked": "All 11 lock entries: the quoted paper statement matches the Lean theorem (kernel-checked intended_correspondence), and the official kernel-certificate and truth-gate runs are green on commit 7cc2352 (kernel-certificate 48283837027: 186 theorems in 25 modules, 26 of 26 modules replayed; truth-gate 48283837256 and 48283862957; paper-ci 48283837424 and 48283863052), 0 sorry, 0 sorryAx, axioms only propext, Classical.choice, Quot.sound.",
-    "note": "Recorded under the author's standing rule: approval applies only to items whose Lean statement matches the paper exactly and passed the official kernel run. Approval covers the transcriptions only; it does not make the Hodge conjecture anything but OPEN."
+    "status": "PENDING AUTHOR APPROVAL",
+    "note": "Every paper_claim transcription awaits the author's sign-off (TRUTH_GATE.md). The kernel certifies only that the Lean development inhabits the locked, independently transcribed statements."
   },
   "standard_axioms": [
     "propext",
@@ -28,10 +14,10 @@
   ],
   "paper": {
     "path": "paper/HODGE_DISPROOF_Technical_Monograph_2026.tex",
-    "sha256": "b7a6ea886f7035944f0eb228acdb491eddf0715fd79f316ce35e1435ab21a35d",
+    "sha256": "669c072213063a8ddc14ca7fa6fcc4ad9926cf5e167b6de6f2a9de1bc16463a0",
     "section": "Section 3 (What Is Lean-Checked), The formal theorem statements"
   },
-  "transcriptionRegionSha256": "6f626f02f15f751adc46a68880eb7605314005e1389d964ac45310ab5957dcc4",
+  "transcriptionRegionSha256": "3ae55984036f3bdd79d0bc20614dec17c1ec506f6bd8c409d97791bcce8790ec",
   "entries": [
     {
       "id": "algebraic_le_hodge",

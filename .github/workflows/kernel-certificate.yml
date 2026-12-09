@@ -3,7 +3,8 @@ name: Kernel certificate
 # Rebuilds the development with its pinned toolchain, scans for sorry/admit/native_decide/axiom,
 # runs collectAxioms (#print axioms) on every theorem the build produces, re-checks every module
 # with Lean's external kernel checker (leanchecker / lean4checker), and uploads the raw logs.
-# The committed copies of these files live in certificates/ (see certificates/CERTIFICATE.md).
+# It also records lake-manifest.json and its sha256, and the list of theorems whose statement is `True`
+# (non-results, see the paper). The committed copies of these files live in certificates/ (see certificates/CERTIFICATE.md).
 
 on:
   push:
@@ -30,6 +31,12 @@ jobs:
             echo "date (UTC): $(date -u +%Y-%m-%dT%H:%M:%SZ)"
             echo "run: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
           } | tee cert-out/environment.txt
+      - name: Record lake-manifest.json and its sha256 in the certificate bundle
+        run: |
+          test -s lake-manifest.json
+          cp lake-manifest.json cert-out/lake-manifest.json
+          sha256sum lake-manifest.json | tee cert-out/lake-manifest.sha256
+          { echo "lake-manifest.json sha256: $(sha256sum lake-manifest.json | cut -d' ' -f1)"; } | tee -a cert-out/environment.txt
       - name: Get Mathlib cache (never rebuilds Mathlib from source)
         run: |
           if grep -q '"name": *"mathlib"' lake-manifest.json 2>/dev/null; then lake exe cache get; else echo "no mathlib dependency"; fi
@@ -80,6 +87,12 @@ jobs:
           done < cert-out/modules.txt | tee -a cert-out/leanchecker.txt
           if grep -q ': FAILED$' cert-out/leanchecker.txt; then exit 1; fi
           echo "RESULT: $(grep -c ': OK (' cert-out/leanchecker.txt) of $(grep -c . cert-out/modules.txt) modules replayed through the kernel, 0 failures" | tee -a cert-out/leanchecker.txt
+      - name: lake-manifest.json is unchanged by the build, and list the True markers (non-results)
+        run: |
+          sha256sum -c cert-out/lake-manifest.sha256
+          cmp lake-manifest.json cert-out/lake-manifest.json
+          python3 scripts/check_paper.py --print-markers | sed -n '/^True-statement markers/,$p' | tee cert-out/true-markers.txt
+          test "$(grep -c '^  ' cert-out/true-markers.txt)" -gt 0
       - name: Upload certificate files
         if: always()
         uses: actions/upload-artifact@v4

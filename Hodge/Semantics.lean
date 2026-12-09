@@ -41,7 +41,7 @@ universe u v w
 -- BEGIN PAPER TRANSCRIPTION
 /-- Paper statement for `Hodge.Datum.algebraicClasses_le_hodgeClasses`.
 @paper: paper/HODGE_DISPROOF_Technical_Monograph_2026.tex
-@sha256: b7a6ea886f7035944f0eb228acdb491eddf0715fd79f316ce35e1435ab21a35d
+@sha256: 669c072213063a8ddc14ca7fa6fcc4ad9926cf5e167b6de6f2a9de1bc16463a0
 @section: Section 3 (What Is Lean-Checked), The formal theorem statements
 @quote: "Throughout, $Z$, $V$, $N$ are vector spaces over $\mathbb{Q}$, $\obs\colon V\to N$ and $\cl\colon Z\to V$ are $\mathbb{Q}$-linear, and a \emph{datum} is such a pair with $\obs(\cl(z))=0$ for all $z$."
 @quote: "For every datum, every algebraic class is a Hodge class: if $v=\cl(z)$ for some $z$, then $\obs(v)=0$."
@@ -54,7 +54,7 @@ def paper_claim_algebraic_le_hodge : Prop :=
 
 /-- Paper statement for `Hodge.HodgeDisproof.to_neg`.
 @paper: paper/HODGE_DISPROOF_Technical_Monograph_2026.tex
-@sha256: b7a6ea886f7035944f0eb228acdb491eddf0715fd79f316ce35e1435ab21a35d
+@sha256: 669c072213063a8ddc14ca7fa6fcc4ad9926cf5e167b6de6f2a9de1bc16463a0
 @section: Section 3 (What Is Lean-Checked), The formal theorem statements
 @quote: "Throughout, $Z$, $V$, $N$ are vector spaces over $\mathbb{Q}$, $\obs\colon V\to N$ and $\cl\colon Z\to V$ are $\mathbb{Q}$-linear, and a \emph{datum} is such a pair with $\obs(\cl(z))=0$ for all $z$."
 @quote: "For every datum and every class $\gamma$ with $\obs(\gamma)=0$ and $\cl(z)\neq\gamma$ for all $z$, the Hodge statement for that datum fails: it is not true that every $v$ with $\obs(v)=0$ equals $\cl(z)$ for some $z$."
@@ -68,7 +68,7 @@ def paper_claim_to_neg : Prop :=
 
 /-- Paper statement for `Hodge.isHodgeDisproof.not_hodgeConjecture`.
 @paper: paper/HODGE_DISPROOF_Technical_Monograph_2026.tex
-@sha256: b7a6ea886f7035944f0eb228acdb491eddf0715fd79f316ce35e1435ab21a35d
+@sha256: 669c072213063a8ddc14ca7fa6fcc4ad9926cf5e167b6de6f2a9de1bc16463a0
 @section: Section 3 (What Is Lean-Checked), The formal theorem statements
 @quote: "Throughout, $Z$, $V$, $N$ are vector spaces over $\mathbb{Q}$, $\obs\colon V\to N$ and $\cl\colon Z\to V$ are $\mathbb{Q}$-linear, and a \emph{datum} is such a pair with $\obs(\cl(z))=0$ for all $z$."
 @quote: "For every datum, if $\gamma$ satisfies $\obs(\gamma)=0$ and $\cl(z)\neq\gamma$ for all $z$ (a disproof pair), then there is a Hodge class that is not algebraic: some $v$ satisfies $\obs(v)=0$ and $\cl(z)\neq v$ for all $z$."
@@ -82,7 +82,7 @@ def paper_claim_disproof_pair : Prop :=
 
 /-- Paper statement for `Hodge.zeroCycle_isHodgeDisproof`.
 @paper: paper/HODGE_DISPROOF_Technical_Monograph_2026.tex
-@sha256: b7a6ea886f7035944f0eb228acdb491eddf0715fd79f316ce35e1435ab21a35d
+@sha256: 669c072213063a8ddc14ca7fa6fcc4ad9926cf5e167b6de6f2a9de1bc16463a0
 @section: Section 3 (What Is Lean-Checked), The formal theorem statements
 @quote: "For $Z=V=N=\mathbb{Q}$ with $\obs=0$ and $\cl=0$ (the sentinel datum, which is not a variety), the class $1$ satisfies $\obs(1)=0$ and $\cl(z)\neq1$ for all $z\in\mathbb{Q}$."
 -/
@@ -91,7 +91,7 @@ def paper_claim_zero_sentinel : Prop :=
 
 /-- Paper statement for `Hodge.Geometric.isGeometricDisproof.not_hodge`.
 @paper: paper/HODGE_DISPROOF_Technical_Monograph_2026.tex
-@sha256: b7a6ea886f7035944f0eb228acdb491eddf0715fd79f316ce35e1435ab21a35d
+@sha256: 669c072213063a8ddc14ca7fa6fcc4ad9926cf5e167b6de6f2a9de1bc16463a0
 @section: Section 3 (What Is Lean-Checked), The formal theorem statements
 @quote: "Let $\mathrm{CH}$ and $H$ be $\mathbb{Q}$-vector spaces in Lean's lowest universe, $\cl\colon\mathrm{CH}\to H$ linear and $\Hdg\subseteq H$ a subspace with $\cl(z)\in\Hdg$ for all $z$. If $\gamma\in\Hdg$ and $\cl(z)\neq\gamma$ for all $z$, then $\Hdg\not\subseteq\cl(\mathrm{CH})$."
 -/
@@ -102,7 +102,7 @@ def paper_claim_geometric_disproof : Prop :=
 
 /-- Paper statement for `Hodge.InterfaceObstructions.labelledP4_has_abstract_miss`.
 @paper: paper/HODGE_DISPROOF_Technical_Monograph_2026.tex
-@sha256: b7a6ea886f7035944f0eb228acdb491eddf0715fd79f316ce35e1435ab21a35d
+@sha256: 669c072213063a8ddc14ca7fa6fcc4ad9926cf5e167b6de6f2a9de1bc16463a0
 @section: Section 3 (What Is Lean-Checked), The formal theorem statements
 @quote: "For $H=\mathbb{Q}$ with $\Hdg=\mathbb{Q}$ and $\cl=0\colon\mathbb{Q}\to\mathbb{Q}$ (data that the interface accepts under the label P4), $\Hdg\not\subseteq\cl(\mathbb{Q})$."
 -/
@@ -111,7 +111,7 @@ def paper_claim_labelled_p4 : Prop :=
 
 /-- Paper statement for `Hodge.InterfaceObstructions.abstractClayDisproof_interface_inhabited`.
 @paper: paper/HODGE_DISPROOF_Technical_Monograph_2026.tex
-@sha256: b7a6ea886f7035944f0eb228acdb491eddf0715fd79f316ce35e1435ab21a35d
+@sha256: 669c072213063a8ddc14ca7fa6fcc4ad9926cf5e167b6de6f2a9de1bc16463a0
 @section: Section 3 (What Is Lean-Checked), The formal theorem statements
 @quote: "There are $\mathbb{Q}$-vector spaces $\mathrm{CH}$ and $H$ in Lean's lowest universe, a linear map $\cl\colon\mathrm{CH}\to H$, a subspace $\Hdg\subseteq H$ with $\cl(z)\in\Hdg$ for all $z$, and a class $\gamma\in\Hdg$ with $\cl(z)\neq\gamma$ for all $z$."
 -/
@@ -122,7 +122,7 @@ def paper_claim_clay_interface : Prop :=
 
 /-- Paper statement for `Hodge.InterfaceObstructions.rational_two_mul_surjective`.
 @paper: paper/HODGE_DISPROOF_Technical_Monograph_2026.tex
-@sha256: b7a6ea886f7035944f0eb228acdb491eddf0715fd79f316ce35e1435ab21a35d
+@sha256: 669c072213063a8ddc14ca7fa6fcc4ad9926cf5e167b6de6f2a9de1bc16463a0
 @section: Section 3 (What Is Lean-Checked), The formal theorem statements
 @quote: "For every $y\in\mathbb{Q}$ there is $x\in\mathbb{Q}$ with $x\cdot2=y$."
 -/
@@ -131,7 +131,7 @@ def paper_claim_two_mul : Prop :=
 
 /-- Paper statement for `Hodge.InterfaceObstructions.cycle_map_ne_zero_of_nonzero_class`.
 @paper: paper/HODGE_DISPROOF_Technical_Monograph_2026.tex
-@sha256: b7a6ea886f7035944f0eb228acdb491eddf0715fd79f316ce35e1435ab21a35d
+@sha256: 669c072213063a8ddc14ca7fa6fcc4ad9926cf5e167b6de6f2a9de1bc16463a0
 @section: Section 3 (What Is Lean-Checked), The formal theorem statements
 @quote: "If $\cl\colon Z\to V$ is $\mathbb{Q}$-linear and $\cl(z)\neq0$ for some $z$, then it is not the case that $\cl(w)=0$ for all $w$."
 -/
@@ -141,7 +141,7 @@ def paper_claim_cycle_map_ne_zero : Prop :=
 
 /-- Paper statement for `Hodge.InterfaceObstructions.rational_cycle_map_surjective_of_nonzero_class`.
 @paper: paper/HODGE_DISPROOF_Technical_Monograph_2026.tex
-@sha256: b7a6ea886f7035944f0eb228acdb491eddf0715fd79f316ce35e1435ab21a35d
+@sha256: 669c072213063a8ddc14ca7fa6fcc4ad9926cf5e167b6de6f2a9de1bc16463a0
 @section: Section 3 (What Is Lean-Checked), The formal theorem statements
 @quote: "If $\cl\colon Z\to\mathbb{Q}$ is $\mathbb{Q}$-linear and $\cl(z)\neq0$ for some $z$, then for every $y\in\mathbb{Q}$ there is $w$ with $\cl(w)=y$."
 -/
@@ -151,7 +151,7 @@ def paper_claim_rank_one_surj : Prop :=
 
 /-- Paper statement for `Hodge.Fields123.field1_string`.
 @paper: paper/HODGE_DISPROOF_Technical_Monograph_2026.tex
-@sha256: b7a6ea886f7035944f0eb228acdb491eddf0715fd79f316ce35e1435ab21a35d
+@sha256: 669c072213063a8ddc14ca7fa6fcc4ad9926cf5e167b6de6f2a9de1bc16463a0
 @section: Section 3 (What Is Lean-Checked), The formal theorem statements
 @quote: "The Field-1 label string \texttt{X = V(F) subset P\textasciicircum 5} has 19 characters."
 -/

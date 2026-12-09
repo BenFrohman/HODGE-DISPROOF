@@ -1,5 +1,5 @@
 {
-  "title": "HODGE-DISPROOF: Dependent Type-Theoretic Schema and 31-Module Lean 4 Audit Framework for Rational Hodge Counterexample Candidates",
+  "title": "HODGE-DISPROOF: Dependent Type-Theoretic Schema and Lean 4 Audit Framework for Rational Hodge Counterexample Candidates",
   "upload_type": "software",
   "description": "Lean 4 formalization (`Hodge/*.lean`) of the dependent type-theoretic signature (D_bad, gamma_bad, forall z, cl(z) = gamma_bad -> False) that any putative counterexample to the rational Hodge conjecture would have to inhabit, with a paper that states exactly which statements the Lean kernel checks. The interface names in the development are explicit structure hypotheses, not axioms; every result is conditional on them. The Hodge conjecture (a Clay Millennium Prize problem) remains OPEN, and no unconditional disproof is claimed. A Truth Gate (`truth-gate.lock.json`, `TRUTH_GATE.md`) pins each theorem the paper states to an independent Lean transcription of its quoted statement. Copyright (c) 2026 Benjamin Stanley Frohman. The Lean code and scripts are licensed under the Apache License, Version 2.0; the paper is licensed under CC BY 4.0.",
   "creators": [
