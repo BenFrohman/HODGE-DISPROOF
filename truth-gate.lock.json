@@ -4,8 +4,22 @@
   "toolchain": "leanprover/lean4:v4.22.0",
   "semantics": "Hodge/Semantics.lean",
   "approval": {
-    "status": "PENDING AUTHOR APPROVAL",
-    "note": "Every paper_claim transcription awaits the author's sign-off (TRUTH_GATE.md). The kernel certifies only that the Lean development inhabits the locked, independently transcribed statements."
+    "status": "APPROVED",
+    "approvedBy": "Frohman, Benjamin Stanley",
+    "orcid": "0009-0006-7068-3718",
+    "basis": "standing approval rule",
+    "quotes": [
+      {
+        "date": "2026-11-24 3:31 AM CT",
+        "quote": "if the statments match and the matching statement typechecked/machine checked through the lean kernel as passing then i approve, merge it"
+      },
+      {
+        "date": "2026-11-24",
+        "quote": "the final call is leans kernel"
+      }
+    ],
+    "condition_checked": "All 11 lock entries: the 11 quoted paper statements are byte-identical to those approved at d99c029 (only the title, DOI wording, counts and the non-results wording of the paper changed), the quoted paper statement matches the Lean theorem (kernel-checked intended_correspondence), and the official kernel-certificate and truth-gate runs are green on commit 1084299 (kernel-certificate 48297488022: 186 checked declarations in 25 modules, 26 of 26 modules replayed; truth-gate 48297488016 and 48297497924; paper-ci 48297488137 and 48297497714), 0 sorry, 0 sorryAx, axioms only propext, Classical.choice, Quot.sound.",
+    "note": "Recorded under the author's standing rule: approval applies only to items whose Lean statement matches the paper exactly and passed the official kernel run. Approval covers the transcriptions only; it does not make the Hodge conjecture anything but OPEN."
   },
   "standard_axioms": [
     "propext",
