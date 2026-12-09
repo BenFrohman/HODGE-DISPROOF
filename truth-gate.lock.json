@@ -4,6 +4,10 @@
   "toolchain": "leanprover/lean4:v4.22.0",
   "semantics": "Hodge/Semantics.lean",
   "approval": {
+    "status": "PENDING AUTHOR APPROVAL",
+    "note": "Every paper_claim transcription awaits the author's sign-off (TRUTH_GATE.md). This lock adds ten entries (gadget, cl_easy_arrow, easy_arrow_converse, low_dim, l_iso_cl_zero, no_uniform_miss_term, filter_rat, x5_label, cor12_blocks_miss, thom_sebastiani) that replace former True markers, and re-pins the paper. The kernel certifies only that the Lean development inhabits the locked, independently transcribed statements."
+  },
+  "priorApproval": {
     "status": "APPROVED",
     "approvedBy": "Frohman, Benjamin Stanley",
     "orcid": "0009-0006-7068-3718",
@@ -19,7 +23,8 @@
       }
     ],
     "condition_checked": "All 11 lock entries: the 11 quoted paper statements are byte-identical to those approved at d99c029 (only the title, DOI wording, counts and the non-results wording of the paper changed), the quoted paper statement matches the Lean theorem (kernel-checked intended_correspondence), and the official kernel-certificate and truth-gate runs are green on commit 1084299 (kernel-certificate 48297488022: 186 checked declarations in 25 modules, 26 of 26 modules replayed; truth-gate 48297488016 and 48297497924; paper-ci 48297488137 and 48297497714), 0 sorry, 0 sorryAx, axioms only propext, Classical.choice, Quot.sound.",
-    "note": "Recorded under the author's standing rule: approval applies only to items whose Lean statement matches the paper exactly and passed the official kernel run. Approval covers the transcriptions only; it does not make the Hodge conjecture anything but OPEN."
+    "note": "Recorded under the author's standing rule: approval applies only to items whose Lean statement matches the paper exactly and passed the official kernel run. Approval covers the transcriptions only; it does not make the Hodge conjecture anything but OPEN.",
+    "scope": "The 11 entries of the previous lock (algebraic_le_hodge, to_neg, disproof_pair, zero_sentinel, geometric_disproof, labelled_p4, clay_interface, two_mul, cycle_map_ne_zero, rank_one_surj, field1_string) at paper sha256 669c072213063a8ddc14ca7fa6fcc4ad9926cf5e167b6de6f2a9de1bc16463a0. It does not cover this lock."
   },
   "standard_axioms": [
     "propext",
@@ -28,10 +33,10 @@
   ],
   "paper": {
     "path": "paper/HODGE_DISPROOF_Technical_Monograph_2026.tex",
-    "sha256": "669c072213063a8ddc14ca7fa6fcc4ad9926cf5e167b6de6f2a9de1bc16463a0",
+    "sha256": "5b3a70d8d51a3189662de86e76aa5eae16affb4b60a679fdc174857fcdd25d41",
     "section": "Section 3 (What Is Lean-Checked), The formal theorem statements"
   },
-  "transcriptionRegionSha256": "3ae55984036f3bdd79d0bc20614dec17c1ec506f6bd8c409d97791bcce8790ec",
+  "transcriptionRegionSha256": "e700f9d2345c28a2361e85a3d28717f5b230d5ff478761999ac2c42a7f873df2",
   "entries": [
     {
       "id": "algebraic_le_hodge",
@@ -167,6 +172,126 @@
       "formalClaimSha256": "aa9626e7e7651a40510c0938b988e54ed8e92b2cdfd90df6e328b5e1f6d1626e",
       "correspondenceSha256": "c065a1726f919be12385b11b594284435f8fc934468daf45dc360cc0aafad49a",
       "publicTheoremSha256": "f023b3673d47645fd76f9b4070dc33b3c1eca828729f1b05d7701ac47a9e5330"
+    },
+    {
+      "id": "gadget",
+      "leanTheorem": "Hodge.ClayBlueprint.gadget_does_not_unify",
+      "publicTheorem": "Hodge.Semantics.gadget_locked",
+      "quotes": [
+        "There is an \\emph{interface} (a type of hosts with a smoothness predicate and, for every host $X$ and degree $k$, types $\\mathrm{CH}$ and $H$, a predicate \\emph{Hodge} on $H$ and a map $\\cl\\colon\\mathrm{CH}\\to H$ all of whose values are Hodge) in which no smooth host carries, in any degree, a Hodge class $\\gamma$ with $\\cl(z)\\neq\\gamma$ for all $z$."
+      ],
+      "paperClaimSha256": "30820780cf5991885a01df4e32e7bce1f5862c165a63eb18b7b00a8b99f76366",
+      "formalClaimSha256": "92a49f07e443d065e50ab96d0a40d500fbbb7a351dbc059981299474d5209364",
+      "correspondenceSha256": "82ab396a98cee18dcb505e8a3d1fc5fec346714f395ba2d50aadd02872c8b7c0",
+      "publicTheoremSha256": "ccd56fea5b65031cdd220770e3aabee14605f904e8cfb8bf54b4263ebb49e6e4"
+    },
+    {
+      "id": "cl_easy_arrow",
+      "leanTheorem": "Hodge.ConjugateFiltration.cl_image_in_hodge_filtration",
+      "publicTheorem": "Hodge.Semantics.cl_easy_arrow_locked",
+      "quotes": [
+        "For every interface (as in the first statement of this list), every smooth host $X$, every degree $k$ and every $z$ in $\\mathrm{CH}$, the class $\\cl(z)$ is Hodge."
+      ],
+      "paperClaimSha256": "7a28bf8c5eed1633b051bcd2c176d66cda377539be606c787d021b4e5033852a",
+      "formalClaimSha256": "d6fec8479b5d7c19156f4e9f7441c9144d10cc45c49b747af99a36e360f56aac",
+      "correspondenceSha256": "e67d59018b10637f79ce0e6b3f8c2593cbf0f44332df04c2b0aeb5d8bcbc00c5",
+      "publicTheoremSha256": "bb53ecc4903d8b65f96777568297e5039707980490e207d563102f4df01e489a"
+    },
+    {
+      "id": "easy_arrow_converse",
+      "leanTheorem": "Hodge.ConjugateFiltration.easy_arrow_is_not_the_conjecture",
+      "publicTheorem": "Hodge.Semantics.easy_arrow_converse_locked",
+      "quotes": [
+        "There are types $\\mathrm{CH}$ and $H$, a predicate \\emph{Hodge} on $H$ and a map $\\cl\\colon\\mathrm{CH}\\to H$ all of whose values are Hodge, such that not every Hodge class equals $\\cl(z)$ for some $z$."
+      ],
+      "paperClaimSha256": "d7425aa2a7246ab105f62df50d07ca2de7ed45f2d3311f7edcc1ee6a1e319e39",
+      "formalClaimSha256": "c77a6cf1698e5b96f4f15fed6ba3ce13df9c0aa09207d45e4e5429cd9324e5d2",
+      "correspondenceSha256": "03855f5fdef85a274ffbfea2f16b8e606944404c760b745e3963f2cc7c385028",
+      "publicTheoremSha256": "336da445e3c4506c0ecbcb08e5ce93e80fe981f82317bd838da7cc8418a5d843"
+    },
+    {
+      "id": "low_dim",
+      "leanTheorem": "Hodge.HardLefschetz.low_dimension_is_not_a_counterexample_host",
+      "publicTheorem": "Hodge.Semantics.low_dim_locked",
+      "quotes": [
+        "Let hosts carry a smoothness predicate and a dimension $n(X)\\in\\mathbb{N}$, and let $P(X,k)$ be any property of a host and a degree. If $P(X,0)$ and $P(X,1)$ hold for every smooth $X$, and $P(X,k)$ holds for every smooth $X$ and every $k$ with $n(X)\\le k+1$, then $P(X,k)$ holds for every smooth $X$ with $n(X)\\le3$ and every $k$."
+      ],
+      "paperClaimSha256": "6fdc1690248e39034e511a99baa7a3918edc0e8af69f628407eef759a542a81a",
+      "formalClaimSha256": "5d6dac260d7896866ce22afca4f53685f4b3c17528c809ec172be36ca57f997b",
+      "correspondenceSha256": "31d07e8d3c0f50c08ccddd22166c1c2c598dc02397f407413d13d75d43cafca5",
+      "publicTheoremSha256": "63a84e6c837e770c98d78fc4501d493ed3d2b8a787793c9b197a3e623c65b9fa"
+    },
+    {
+      "id": "l_iso_cl_zero",
+      "leanTheorem": "Hodge.Integrated.L_iso_does_not_block_cl_zero",
+      "publicTheorem": "Hodge.Semantics.l_iso_cl_zero_locked",
+      "quotes": [
+        "There are families of types $H^m$ and $\\mathrm{CH}^k$ ($m,k\\in\\mathbb{N}$), maps $\\cl\\colon\\mathrm{CH}^k\\to H^{2k}$ and bijective maps $L\\colon H^m\\to H^{m+2}$, and classes $0_m\\in H^m$, such that $\\cl(z)=0_{2k}$ for all $k$ and $z$, and there is a class $\\gamma\\in H^4$ with $\\gamma\\neq0_4$ and $\\cl(z)\\neq\\gamma$ for all $z\\in\\mathrm{CH}^2$."
+      ],
+      "paperClaimSha256": "be9d2a3898ac7c7f4fae70b795539dd3ac5e6461a0b47d6565e46b2b850d7c22",
+      "formalClaimSha256": "14381d6237e6cc939795b2ac2018a21c567f43887e75715670ed866b6e2d0d5d",
+      "correspondenceSha256": "d0b2a3ce073df240dd548c8812ee7e1af1f0e704d7dfa288d25c47bc6d1968b0",
+      "publicTheoremSha256": "56e091c0188812fd71945b480a0232462409556e9053f54479f8ef9686976b55"
+    },
+    {
+      "id": "no_uniform_miss_term",
+      "leanTheorem": "Hodge.FourfoldMiss.no_constructor",
+      "publicTheorem": "Hodge.Semantics.no_uniform_miss_term_locked",
+      "quotes": [
+        "There are a type of fourfolds and, for every fourfold $X$, a type of classes and a type of surfaces, a surface-class map $[\\cdot]$, an addition of classes, a multiplication of classes by rationals $a$ (Lean's \\texttt{Std.Internal.Rat}) and a zero class, such that every class of every fourfold equals a finite combination $a_1[S_1]+(a_2[S_2]+(\\cdots+(a_r[S_r]+0)))$ of surface classes."
+      ],
+      "paperClaimSha256": "f4b7c4b2ced43f6e46d933c7cb8db92446b89532ef5489aedf3f68e2928895f8",
+      "formalClaimSha256": "ab59eca8442c1fa44db7d405254f2f44555b024de5988959941f3778eede1c1b",
+      "correspondenceSha256": "cdf501de2dd4b3a137fe9e5e502c75fd9eacb0b6217d99baaac0811a7a4f5a06",
+      "publicTheoremSha256": "30a920dd7a63627f979724b6148a37e5ba06193e6a9035384a10b1990f40bf6e"
+    },
+    {
+      "id": "filter_rat",
+      "leanTheorem": "Hodge.FourfoldFilter.nontrivial_does_not_kill_Rat",
+      "publicTheorem": "Hodge.Semantics.filter_rat_locked",
+      "quotes": [
+        "Over the rationals $Q$ (Lean's \\texttt{Std.Internal.Rat}) there are a predicate \\emph{Hodge} on $Q$ and a map $\\cl\\colon Q\\to Q$ such that two distinct elements of $Q$ are Hodge, $\\cl(z)=0$ for all $z$, and some Hodge class $\\gamma$ satisfies $\\cl(z)\\neq\\gamma$ for all $z$."
+      ],
+      "paperClaimSha256": "c6157518f14bb087c223a3af34db6b2ec2ce379689e9a5681f902086f582546e",
+      "formalClaimSha256": "58d2e8614935712cf091f362d3f3c6ba0b09f74b721ab6a15a9c8e48206d1662",
+      "correspondenceSha256": "3e73b0721b5c12d3d16ae7dbaa22cd67bf047c48611c241153044f00917247f2",
+      "publicTheoremSha256": "eff9a345583627b510759fe29b02e175f99747c498c1fad9118367e198e5c4f3"
+    },
+    {
+      "id": "x5_label",
+      "leanTheorem": "Hodge.Geometric.X5_is_a_label",
+      "publicTheorem": "Hodge.Semantics.x5_label_locked",
+      "quotes": [
+        "There are $\\mathbb{Q}$-vector spaces $\\mathrm{CH}$ and $H$ in Lean's lowest universe, a linear map $\\cl\\colon\\mathrm{CH}\\to H$ and a subspace $\\Hdg\\subseteq H$ with $\\cl(z)\\in\\Hdg$ for all $z$ and $\\Hdg\\subseteq\\cl(\\mathrm{CH})$; and there are such data with $\\Hdg\\not\\subseteq\\cl(\\mathrm{CH})$."
+      ],
+      "paperClaimSha256": "84c4a2c84197f09d3d54a2e7de5bff3c7f0f7642a1b9323e7db3e3c9bd8275ae",
+      "formalClaimSha256": "2020b73d6b295cd6435e273a5840b371e2e72e2c4277f5c99dfd2b9267ae6779",
+      "correspondenceSha256": "abea7a8dd15440369c3ed3fdb119c447566d199727dc57c9a136c49521cbd1eb",
+      "publicTheoremSha256": "7fa42a553e4c15fbf6bdcd684e0f6714c311621fde11b344239b112714c98167"
+    },
+    {
+      "id": "cor12_blocks_miss",
+      "leanTheorem": "Hodge.LinZhangPoly.miss_blocked_if_corollary",
+      "publicTheorem": "Hodge.Semantics.cor12_blocks_miss_locked",
+      "quotes": [
+        "Let $\\iota$ map a family $F$ into the hosts of an interface (as in the first statement of this list). If, for every $x\\in F$ with $\\iota(x)$ smooth and every degree $k$, every Hodge class of $\\iota(x)$ equals $\\cl(z)$ for some $z$, then there is no $x\\in F$ with $\\iota(x)$ smooth that carries, in some degree, a Hodge class $\\gamma$ with $\\cl(z)\\neq\\gamma$ for all $z$."
+      ],
+      "paperClaimSha256": "fd117b873689aeb95e308200c21b3e896f8a29e9ee6adda6ea9472535d52019d",
+      "formalClaimSha256": "b62e3b34c5a681df05da2e8a8d54dcff21b0ac763cf52a3bc56ef1cff01900bb",
+      "correspondenceSha256": "bf1cd9a0044eb15c6babeb9f792df109167a3fd11aac97763f6cd4078487126c",
+      "publicTheoremSha256": "a642d242e7c7fea4bc13c7f975c72d92d05f4eff645eb172983ef49d3a402cc9"
+    },
+    {
+      "id": "thom_sebastiani",
+      "leanTheorem": "Hodge.ThomSebastiani.thom_sebastiani_tensor",
+      "publicTheorem": "Hodge.Semantics.thom_sebastiani_locked",
+      "quotes": [
+        "Let $R$ be a commutative ring, $f,g\\in R$, $A_1,B_1$ square matrices over $R$ (indexed by a finite type) with $A_1B_1=B_1A_1=f\\cdot1$, and $A_2,B_2$ square matrices with $A_2B_2=B_2A_2=g\\cdot1$. With $\\otimes$ the Kronecker product, the block matrices $D=\\begin{pmatrix}A_1\\otimes1&1\\otimes A_2\\\\-(1\\otimes B_2)&B_1\\otimes1\\end{pmatrix}$ and $E=\\begin{pmatrix}B_1\\otimes1&-(1\\otimes A_2)\\\\1\\otimes B_2&A_1\\otimes1\\end{pmatrix}$ satisfy $DE=(f+g)\\cdot1$ and $ED=(f+g)\\cdot1$."
+      ],
+      "paperClaimSha256": "df564806212a0f653411558e3e42b4e489dde192e9f1bfbcc49993aaa71a0e4e",
+      "formalClaimSha256": "8396270cccb7551d0dfd17d7b89f08d4b004027f7604061a5cfc87e380476fd5",
+      "correspondenceSha256": "ead2264fa02a936953e7018f514fe080ee4629c18f7cf724e7abfe53ef2c776a",
+      "publicTheoremSha256": "6ab8d1bd645801e7cb5fe1e3fb34731c574d849bb74ed5e30cf2afa06942f2f1"
     }
   ]
 }

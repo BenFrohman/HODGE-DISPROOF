@@ -41,38 +41,11 @@ It is **not** a Clay close. The rational Hodge conjecture remains **open**.
 | `Hodge/ClaySpec.lean` | uninhabited `ClayDisproofTerm` |
 | `Hodge/ClayBlueprint.lean` | Clay Σ-sentence over the explicit structure `BlueprintData` (its fields are hypotheses, not axioms); no miss axiom |
 
-## Non-results: `True` markers
+## No `True` statements
 
-The following 28 theorems in the built modules have the statement `True`. They are bookkeeping markers, not results: nothing in this repository or its paper counts them as results or cites them as evidence for or against any conjecture. They are kept in place (nothing is deleted), and the paper lists them for the same reason. `python3 scripts/check_paper.py` fails if this list, the paper's list and the Lean sources disagree.
+No theorem has the statement `True` or a `True` disjunct. Earlier editions had 28 theorems whose statement was `True` and one (`cl_image_in_hodge_filtration`) of the form `P ∨ True`. Ten of them are now real statements with full proofs and Truth Gate lock entries (see Section 3 of the paper): `gadget_does_not_unify`, `cl_image_in_hodge_filtration`, `easy_arrow_is_not_the_conjecture`, `low_dimension_is_not_a_counterexample_host` (conditional on named hypotheses: Lefschetz (1,1) and hard Lefschetz, not proved here), `L_iso_does_not_block_cl_zero`, `no_constructor`, `nontrivial_does_not_kill_Rat`, `X5_is_a_label`, `miss_blocked_if_corollary` (conditional on the named hypothesis Lin-Zhang Corollary 1.2, cited, not proved here) and `thom_sebastiani_tensor`. The other nineteen recorded open or unfilled states, which cannot be theorems without settling the Hodge conjecture; they were removed and are stated as prose below. `scripts/check_no_true.py` (run by the Truth Gate and the kernel-certificate workflow) and the kernel-level audit in `certificates/tools/gen_audit.py` fail if a `True` statement comes back. There are no skip lists.
 
-- `Hodge.Analytic.analytic_api_is_not_a_miss`
-- `Hodge.ClayBlueprint.ClayDisproofStatement_unfilled`
-- `Hodge.ClayBlueprint.gadget_does_not_unify`
-- `Hodge.ConjugateFiltration.easy_arrow_is_not_the_conjecture`
-- `Hodge.Fourfold.ClayFourfoldNegation_unfilled`
-- `Hodge.FourfoldFilter.nontrivial_does_not_kill_Rat`
-- `Hodge.FourfoldFilter.not_global_case_closed`
-- `Hodge.FourfoldMiss.no_constructor`
-- `Hodge.Geometric.ClayDisproof_is_a_hole`
-- `Hodge.Geometric.X5_is_a_label`
-- `Hodge.HardLefschetz.low_dimension_is_not_a_counterexample_host`
-- `Hodge.Integrated.ClayHodgeConjectureDisproof_unfilled`
-- `Hodge.Integrated.L_iso_does_not_block_cl_zero`
-- `Hodge.IntegratedSpec.no_term`
-- `Hodge.LefschetzIteration.iteration_is_not_a_miss`
-- `Hodge.Lexicon.lexicon_records_open_state`
-- `Hodge.LinZhang.not_a_Clay_close_for_all_X`
-- `Hodge.LinZhang.not_a_miss`
-- `Hodge.LinZhangPoly.miss_blocked_if_corollary`
-- `Hodge.Periods.NoetherLefschetzShrinksHodge`
-- `Hodge.Periods.no_period_miss`
-- `Hodge.Primitive.decomposition_is_not_a_miss`
-- `Hodge.RealFourfoldSpec.not_proved`
-- `Hodge.SchemeSpec.ClayFourfoldDisproofOnSchemes_unfilled`
-- `Hodge.SchemeSpec.no_miss_axiom`
-- `Hodge.ThomSebastiani.claimed_exhaustion_is_not_a_miss`
-- `Hodge.ThomSebastiani.outside_family_still_open`
-- `Hodge.ThomSebastiani.thom_sebastiani_tensor`
+Open status (prose, not theorems): no term of any counterexample target in this repository (`ClayDisproofStatement`, `ClayFourfoldNegation`, `ClayHodgeConjectureDisproof`, `RationalHodgeConjectureIsFalse`, `ClayFourfoldDisproofOnSchemes`, or `ClayDisproof` with the geometric cycle-class map of a variety) is supplied. The analytic interface, the Lefschetz index identities, the primitive decomposition and the period interface construct no such term. There is no global closure of the fourfold case and no miss axiom. The Lin-Zhang family is a positive family; outside it the fourfold case is open. The Noether-Lefschetz theorem is cited from the literature and is not formalized here. The rational Hodge conjecture remains **open**.
 
 ## Docs
 
