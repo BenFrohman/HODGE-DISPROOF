@@ -27,18 +27,17 @@ open HardLefschetz Analytic ClayBlueprint
 /-- Iteration depth of the operator that cuts out primitives. -/
 def primitiveIterationDepth (n m : Nat) : Nat := n - m + 1
 
-axiom isPrimitive (X : ComplexManifold) (m : Nat) :
-    ComplexCohomology X m → Prop
+/-- Primitive-decomposition names (formerly global axioms), as fields. -/
+structure PrimitiveData (A : AnalyticData) (B : BlueprintData) where
+  isPrimitive : (X : A.ComplexManifold) → (m : Nat) → A.ComplexCohomology X m → Prop
+  /-- Reduction statement: Hodge on many hosts is equivalent to algebraicity
+  of primitive Hodge classes. Named statement, not a counterexample. -/
+  hodge_reduces_to_primitive : (X : B.ComplexProjectiveVariety) → B.IsSmooth X → Nat → Prop
 
 /-- A primitive Hodge class of type `(k,k)`. -/
-def PrimitiveHodgeClass (X : ComplexProjectiveVariety) (k : Nat)
-    (γ : RationalCohomology X k) : Prop :=
-  IsHodgeClass γ
-
-/-- Reduction statement: Hodge on many hosts is equivalent to algebraicity
-of primitive Hodge classes. Not a counterexample. -/
-axiom hodge_reduces_to_primitive
-    (X : ComplexProjectiveVariety) (hX : IsSmooth X) (k : Nat) : Prop
+def PrimitiveHodgeClass (B : BlueprintData) (X : B.ComplexProjectiveVariety) (k : Nat)
+    (γ : B.RationalCohomology X k) : Prop :=
+  B.IsHodgeClass γ
 
 theorem decomposition_is_not_a_miss : True := trivial
 

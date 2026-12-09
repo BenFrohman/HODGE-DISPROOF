@@ -43,6 +43,7 @@ theorem all_written_hit (c : WrittenClass) : hitsImage c = true := by
 def field3_holds (c : WrittenClass) : Prop := hitsImage c = false
 
 theorem no_written_field3 (c : WrittenClass) : ¬ field3_holds c := by
+  unfold field3_holds
   cases c <;> decide
 
 /--
@@ -51,6 +52,7 @@ That class is not constructed in this file.
 -/
 def field1_named : String := "X = V(F) subset P^5"
 
-theorem field1_string : field1_named.length = 22 := by native_decide
+-- The string has 19 characters; the earlier text said 22, which is false and never built.
+theorem field1_string : field1_named.length = 19 := by decide +kernel
 
 end Hodge.Fields123

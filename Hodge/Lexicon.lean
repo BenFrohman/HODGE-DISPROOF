@@ -26,7 +26,7 @@ theorem clayCoefficientRing_is_Q : clayCoefficientRing = "Q" := rfl
 def ledgerZMeans : String :=
   "dim_Q (Hdg^2 / (im(cl) ∩ Hdg^2)), uncomputed on V(F)"
 
-theorem ledgerZ_not_integers : ledgerZMeans ≠ "Z" := by native_decide
+theorem ledgerZ_not_integers : ledgerZMeans ≠ "Z" := by decide +kernel
 
 /-- Host polynomial name. -/
 def hostPolynomialName : String := "F"

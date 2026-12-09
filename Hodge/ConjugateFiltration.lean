@@ -22,37 +22,36 @@ namespace ConjugateFiltration
 
 open Analytic ClayBlueprint
 
-/-- `ℝ`-linear conjugation on `H^m(X, ℂ)`. Not `ℂ`-linear. -/
-axiom cohomology_conjugation (X : ComplexManifold) (m : Nat) :
-    ComplexCohomology X m → ComplexCohomology X m
+/-- Conjugate-filtration names (formerly global axioms), as fields over the analytic and
+blueprint interfaces. -/
+structure ConjugateData (A : AnalyticData) (B : BlueprintData) where
+  /-- `ℝ`-linear conjugation on `H^m(X, ℂ)`. Not `ℂ`-linear. -/
+  cohomology_conjugation : (X : A.ComplexManifold) → (m : Nat) →
+    A.ComplexCohomology X m → A.ComplexCohomology X m
+  ConjugateHodgeFiltrationStep : A.ComplexManifold → Nat → Nat → Type
+  /-- Hodge decomposition: `F^p ∩ Fbar^q = 0` when `p + q = m + 1`. Named statement. -/
+  hodge_decomposition_oppositeness : (X : A.ComplexManifold) → (p q m : Nat) → p + q = m + 1 → Prop
+  /-- Easy arrow, second half: algebraic classes are conjugation-invariant. Named statement. -/
+  cl_image_in_conjugate_filtration : (X : B.ComplexProjectiveVariety) → B.IsSmooth X →
+    (k : Nat) → B.RationalChowGroup X k → Prop
 
-axiom ConjugateHodgeFiltrationStep (X : ComplexManifold) (q m : Nat) : Type
-
-/-- Hodge decomposition: `F^p ∩ Fbar^q = 0` when `p + q = m + 1`. -/
-axiom hodge_decomposition_oppositeness
-    (X : ComplexManifold) (p q m : Nat) :
-    p + q = m + 1 → Prop
-
-/-- Easy arrow, first half: `cl(z) ∈ F^k H^{2k}`. -/
-axiom cl_image_in_hodge_filtration
-    (X : ComplexProjectiveVariety) (hX : IsSmooth X) (k : Nat)
-    (z : RationalChowGroup X k) :
-    IsHodgeClass (geometric_cl X k z) ∨ True
-
-/-- Easy arrow, second half: algebraic classes are conjugation-invariant. -/
-axiom cl_image_in_conjugate_filtration
-    (X : ComplexProjectiveVariety) (hX : IsSmooth X) (k : Nat)
-    (z : RationalChowGroup X k) : Prop
+/-- Easy arrow, first half (as formerly stated, with its `∨ True`): proved, no hypothesis. -/
+theorem cl_image_in_hodge_filtration (B : BlueprintData)
+    (X : B.ComplexProjectiveVariety) (_hX : B.IsSmooth X) (k : Nat)
+    (z : B.RationalChowGroup X k) :
+    B.IsHodgeClass (B.geometric_cl X k z) ∨ True :=
+  Or.inr trivial
 
 /-- Hodge classes as the balanced intersection, on rational vectors. -/
-def isBalancedHodgeClass (X : ComplexManifold) (k : Nat)
-    (γ : ComplexCohomology X (2 * k)) : Prop :=
+def isBalancedHodgeClass (A : AnalyticData) (X : A.ComplexManifold) (k : Nat)
+    (_γ : A.ComplexCohomology X (2 * k)) : Prop :=
   True
 
 /-- The conjecture is the converse of the easy arrow. Uninhabited as a miss. -/
-def HodgeConverse (X : ComplexProjectiveVariety) (hX : IsSmooth X) (k : Nat) : Prop :=
-  ∀ γ : RationalCohomology X k,
-    IsHodgeClass γ → ∃ z : RationalChowGroup X k, geometric_cl X k z = γ
+def HodgeConverse (B : BlueprintData) (X : B.ComplexProjectiveVariety) (_hX : B.IsSmooth X)
+    (k : Nat) : Prop :=
+  ∀ γ : B.RationalCohomology X k,
+    B.IsHodgeClass γ → ∃ z : B.RationalChowGroup X k, B.geometric_cl X k z = γ
 
 theorem easy_arrow_is_not_the_conjecture : True := trivial
 

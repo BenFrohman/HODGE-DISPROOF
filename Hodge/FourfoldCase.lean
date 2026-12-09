@@ -24,22 +24,24 @@ namespace Fourfold
 
 open ClayBlueprint Primitive
 
+variable (B : BlueprintData)
+
 /-- Official remaining content of rational Hodge in dimension 4. -/
-def HodgeFourfoldPrimitive (X : ComplexProjectiveVariety) (hX : IsSmooth X) : Prop :=
-  ∀ γ : RationalCohomology X 2,
-    PrimitiveHodgeClass X 2 γ →
-      ∃ z : RationalChowGroup X 2, geometric_cl X 2 z = γ
+def HodgeFourfoldPrimitive (X : B.ComplexProjectiveVariety) (_hX : B.IsSmooth X) : Prop :=
+  ∀ γ : B.RationalCohomology X 2,
+    PrimitiveHodgeClass B X 2 γ →
+      ∃ z : B.RationalChowGroup X 2, B.geometric_cl X 2 z = γ
 
 /-- Clay on fourfolds, as a Π-sentence. -/
 def ClayFourfold : Prop :=
-  ∀ (X : ComplexProjectiveVariety) (hX : IsSmooth X),
-    HodgeFourfoldPrimitive X hX
+  ∀ (X : B.ComplexProjectiveVariety) (hX : B.IsSmooth X),
+    HodgeFourfoldPrimitive B X hX
 
 /-- Negation: one primitive (2,2) miss. Uninhabited. -/
 def ClayFourfoldNegation : Prop :=
-  ∃ (X : ComplexProjectiveVariety) (hX : IsSmooth X) (γ : RationalCohomology X 2),
-    PrimitiveHodgeClass X 2 γ ∧
-      ∀ z : RationalChowGroup X 2, geometric_cl X 2 z = γ → False
+  ∃ (X : B.ComplexProjectiveVariety) (_hX : B.IsSmooth X) (γ : B.RationalCohomology X 2),
+    PrimitiveHodgeClass B X 2 γ ∧
+      ∀ z : B.RationalChowGroup X 2, B.geometric_cl X 2 z = γ → False
 
 theorem ClayFourfoldNegation_unfilled : True := trivial
 
