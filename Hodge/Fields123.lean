@@ -43,6 +43,7 @@ theorem all_written_hit (c : WrittenClass) : hitsImage c = true := by
 def field3_holds (c : WrittenClass) : Prop := hitsImage c = false
 
 theorem no_written_field3 (c : WrittenClass) : ¬ field3_holds c := by
+  unfold field3_holds
   cases c <;> decide
 
 /--
