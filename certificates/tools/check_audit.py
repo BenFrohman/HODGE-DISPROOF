@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Check the audit output: every line must be a theorem whose axioms are a subset of
-{propext, Classical.choice, Quot.sound}.  Writes the sorted listing plus a summary."""
+{propext, Classical.choice, Quot.sound}, and no theorem may be VACUOUS (statement True or a
+True disjunct; see gen_audit.py).  Writes the sorted listing plus a summary."""
 import re, sys
 raw = open(sys.argv[1]).read().splitlines()
 ok = {'propext', 'Classical.choice', 'Quot.sound'}
@@ -14,6 +15,7 @@ for l in raw:
         rows.append((m.group(3), m.group(1), ax))
         if not set(ax) <= ok: bad.append(f'NONSTANDARD AXIOMS {m.group(1)}: {sorted(set(ax) - ok)}')
     elif n: rows.append((n.group(2), n.group(1), []))
+    elif l.startswith('VACUOUS '): bad.append(l)
     else: bad.append(f'UNEXPECTED OUTPUT: {l}')
 rows.sort()
 for mod, name, ax in rows:

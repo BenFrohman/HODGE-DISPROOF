@@ -3,8 +3,9 @@ name: Kernel certificate
 # Rebuilds the development with its pinned toolchain, scans for sorry/admit/native_decide/axiom,
 # runs collectAxioms (#print axioms) on every theorem the build produces, re-checks every module
 # with Lean's external kernel checker (leanchecker / lean4checker), and uploads the raw logs.
-# It also records lake-manifest.json and its sha256, and the list of theorems whose statement is `True`
-# (non-results, see the paper). The committed copies of these files live in certificates/ (see certificates/CERTIFICATE.md).
+# It also records lake-manifest.json and its sha256, and fails if any theorem states nothing: the audit
+# flags (VACUOUS) every built theorem whose elaborated statement is `True` or has a `True` disjunct, and
+# scripts/check_no_true.py rejects the same in every tracked .lean file. No skip lists. The committed copies of these files live in certificates/ (see certificates/CERTIFICATE.md).
 
 on:
   push:
@@ -87,12 +88,15 @@ jobs:
           done < cert-out/modules.txt | tee -a cert-out/leanchecker.txt
           if grep -q ': FAILED$' cert-out/leanchecker.txt; then exit 1; fi
           echo "RESULT: $(grep -c ': OK (' cert-out/leanchecker.txt) of $(grep -c . cert-out/modules.txt) modules replayed through the kernel, 0 failures" | tee -a cert-out/leanchecker.txt
-      - name: lake-manifest.json is unchanged by the build, and list the True markers (non-results)
+      - name: lake-manifest.json is unchanged by the build, and no theorem states True (or has a True disjunct)
         run: |
+          set -o pipefail
           sha256sum -c cert-out/lake-manifest.sha256
           cmp lake-manifest.json cert-out/lake-manifest.json
-          python3 scripts/check_paper.py --print-markers | sed -n '/^True-statement markers/,$p' | tee cert-out/true-markers.txt
-          test "$(grep -c '^  ' cert-out/true-markers.txt)" -gt 0
+          python3 scripts/check_no_true.py | tee cert-out/true-markers.txt
+          python3 scripts/check_paper.py --print-markers | sed -n '/^True-statement markers/,$p' | tee -a cert-out/true-markers.txt
+          test "$(grep -c '^  ' cert-out/true-markers.txt)" -eq 0
+          if grep -q '^VACUOUS ' cert-out/axioms.raw.txt; then grep '^VACUOUS ' cert-out/axioms.raw.txt; exit 1; fi
       - name: Upload certificate files
         if: always()
         uses: actions/upload-artifact@v4

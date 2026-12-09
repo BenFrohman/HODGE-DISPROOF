@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Kernel-certificate helper: list this repository's built Lean modules and write a Lean
 file that runs `collectAxioms` (the function behind `#print axioms`) on every theorem
-declared in them.  Usage: python3 certificates/tools/gen_audit.py OUT.lean MODULES.txt"""
+declared in them, and flags (VACUOUS) every theorem whose elaborated statement is `True`
+or has a `True` disjunct.  Usage: python3 certificates/tools/gen_audit.py OUT.lean MODULES.txt"""
 import os, subprocess, sys
 out, modlist = sys.argv[1], sys.argv[2]
 files = subprocess.check_output(['git', 'ls-files', '*.lean']).decode().split()
@@ -32,12 +33,19 @@ elab "#kernel_certificate_audit" : command => do
     | some i =>
       for n in (env.header.moduleData[i.toNat]!).constNames do
         match env.find? n with
-        | some (.thmInfo _) =>
+        | some (.thmInfo ti) =>
           if !n.isInternal then
             let ax ← collectAxioms n
             let axs := ", ".intercalate (ax.toList.map toString)
             if ax.isEmpty then IO.println s!"'{{n}}' does not depend on any axioms [module {{m}}]"
             else IO.println s!"'{{n}}' depends on axioms: [{{axs}}] [module {{m}}]"
+            -- Vacuity check on the elaborated statement: after all binders (reducing definitions),
+            -- the conclusion must not be `True`, and no `Or` in the statement may have `True` as a disjunct.
+            let concl ← liftTermElabM <| Meta.forallTelescopeReducing ti.type fun _ b => Meta.whnf b
+            let orTrue := (ti.type.find? fun e =>
+              e.isAppOfArity ``Or 2 && (e.appArg!.isConstOf ``True || e.appFn!.appArg!.isConstOf ``True)).isSome
+            if concl.isConstOf ``True || orTrue then
+              IO.println s!"VACUOUS '{{n}}' (statement True or a True disjunct) [module {{m}}]"
         | _ => pure ()
 
 #kernel_certificate_audit
