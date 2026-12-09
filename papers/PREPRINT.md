@@ -1,9 +1,9 @@
-<!-- Copyright (c) 2026 Benjamin Stanley Frohman. Licensed under Apache-2.0. -->
+<!-- Copyright (c) 2026 Benjamin Stanley Frohman. Licensed under CC BY 4.0. -->
 # The type of a Hodge counterexample term
 
 **Author:** Benjamin Stanley Frohman (@BenFrohman)
 **Date:** 23 September 2026. Integral correction: 28 September 2026.
-**License:** Apache-2.0
+**License:** CC BY 4.0 (text); the Lean code is Apache-2.0
 **Repository:** https://github.com/BenFrohman/HODGE-DISPROOF
 **Clay tag:** `clay-statement-open` / `v1.1.0-schema`
 
