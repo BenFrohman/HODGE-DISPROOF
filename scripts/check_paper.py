@@ -184,6 +184,11 @@ total = re.search(r"The (\d+) modules that lake builds contain (\d+) hand-writte
 check("paper counts match: %d built modules, %d theorem declarations" % (len(mods), len(all_thms)),
       total is not None and int(total.group(1)) == len(mods) and int(total.group(2)) == len(all_thms))
 true_set = set(is_true)
+if "--print-markers" in sys.argv:
+    print("True-statement markers (non-results) in the %d built modules: %d" % (len(mods), len(is_true)))
+    for n in sorted(is_true):
+        print("  " + n)
+    sys.exit(0)
 check("every True-statement theorem is named in the paper (and none other)",
       all(n.split(".")[-1] in rem_text or n in rem_text for n in true_set))
 others = {n for n, s in all_thms} - true_set - locked_set
@@ -193,6 +198,36 @@ check("every non-locked, non-True theorem is named in the remaining-declarations
 check("modules built by lake: %d; modules in Hodge/: %d (as stated in the paper)" % (len(mods), len(table_files())),
       ("%d modules in \\texttt{Hodge/}" % len(table_files())) in tex
       and ("%d of them are built by lake" % len(mods)) in tex)
+
+# ---- True markers are non-results; title, DOI and licence consistency ------------------------------------------
+mk = re.search(r"\\item \\textbf\{Markers \(non-results\)\.\}.*?(?=\n\s*\\item )", tex, re.S)
+check("paper has the Markers (non-results) item", mk is not None)
+outside = tex.replace(mk.group(0), "") if mk else tex
+check("no True marker is cited anywhere outside the non-results item (%s)"
+      % (", ".join(sorted(n for n in true_set if n in outside)) or "none"),
+      not any(n in outside for n in true_set))
+check("no locked theorem is a True marker", not (locked_set & true_set))
+check("paper says the markers are not counted as results and not cited as evidence",
+      mk is not None and "does not count them as results" in mk.group(0) and "does not cite them as evidence" in mk.group(0))
+title_tex = re.search(r"\\title\{(.*?)\}\}", tex, re.S).group(1)
+check("title states no module count (the counts are in the text)", not re.search(r"\d+\s*-?\s*Module", title_tex)
+      and not re.search(r"\d+-Module", tex.split("\\begin{document}")[0]))
+CONCEPT = "10.5281/zenodo.23653000"
+for fn in ["CITATION.cff", "README.md", "NOTICE", ".zenodo.json"]:
+    txt = (ROOT / fn).read_text(encoding="utf-8")
+    check("%s: no 23653001 'dedicated' DOI" % fn, "23653001" not in txt)
+check("paper, CITATION.cff, README and NOTICE use the concept DOI " + CONCEPT,
+      all(CONCEPT in (ROOT / f).read_text(encoding="utf-8") for f in ["CITATION.cff", "README.md", "NOTICE"])
+      and CONCEPT in tex and "23653001" not in tex)
+cff = (ROOT / "CITATION.cff").read_text(encoding="utf-8")
+check("CITATION.cff and .zenodo.json titles state no module count",
+      "-Module" not in cff.split("authors:")[0] and "-Module" not in (ROOT / ".zenodo.json").read_text(encoding="utf-8"))
+readme = (ROOT / "README.md").read_text(encoding="utf-8")
+check("README lists every True marker as a non-result (and no other theorem)",
+      all(("`%s`" % n) in readme for n in true_set) and "Non-results" in readme)
+check("README lists CC BY 4.0 for the paper and Apache-2.0 for the code", "CC BY 4.0" in readme and "Apache-2.0" in readme)
+check("README does not call ClayBlueprint axiomatic (it is an explicit structure, not axioms)",
+      "axiomatic" not in readme.lower())
 
 # ---- the file table ---------------------------------------------------------------------------------------------
 rows = [tex_row(*r) for r in table_rows()]
