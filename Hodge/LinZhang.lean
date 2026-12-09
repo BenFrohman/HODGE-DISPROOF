@@ -22,12 +22,12 @@ structure SplitParams where
   m_ge : 2 ≤ m
   d_ge : 7 ≤ d
 
-/-- Citation name for the very-general split hypersurface in `P^{2m+1}`. -/
-axiom SplitHypersurface (p : SplitParams) : Type
-
-/-- Literature claim: Corollary 1.2, not a Lean proof. -/
-axiom corollary_1_2_rational_Hodge
-    (p : SplitParams) (X : SplitHypersurface p) : Prop
+/-- Lin–Zhang citation names (formerly global axioms), as fields. -/
+structure LinZhangData where
+  /-- Citation name for the very-general split hypersurface in `P^{2m+1}`. -/
+  SplitHypersurface : SplitParams → Type
+  /-- Literature claim: Corollary 1.2, a named statement, not a Lean proof. -/
+  corollary_1_2_rational_Hodge : (p : SplitParams) → SplitHypersurface p → Prop
 
 theorem not_a_miss : True := trivial
 

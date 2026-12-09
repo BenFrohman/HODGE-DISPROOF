@@ -23,25 +23,29 @@ namespace FourfoldMiss
 
 open Std.Internal (Rat)
 
-axiom SmoothProjFourfold : Type
-axiom HodgeClass : SmoothProjFourfold → Type
-axiom Surface : SmoothProjFourfold → Type
-axiom cycleClass : (X : SmoothProjFourfold) → Surface X → HodgeClass X
-axiom HodgeClassAdd : (X : SmoothProjFourfold) → HodgeClass X → HodgeClass X → HodgeClass X
-axiom HodgeClassSmul : (X : SmoothProjFourfold) → Rat → HodgeClass X → HodgeClass X
+/-- Fourfold miss-type names (formerly global axioms), as fields. -/
+structure FourfoldData where
+  SmoothProjFourfold : Type
+  HodgeClass : SmoothProjFourfold → Type
+  Surface : SmoothProjFourfold → Type
+  cycleClass : (X : SmoothProjFourfold) → Surface X → HodgeClass X
+  HodgeClassAdd : (X : SmoothProjFourfold) → HodgeClass X → HodgeClass X → HodgeClass X
+  HodgeClassSmul : (X : SmoothProjFourfold) → Rat → HodgeClass X → HodgeClass X
+
+variable (D : FourfoldData)
 
 /-- Finite rational combinations, with an explicitly supplied zero class.
 The existing operations remain abstract; no geometric realization is asserted. -/
-noncomputable def surfaceCombination (zeroClass : (X : SmoothProjFourfold) → HodgeClass X)
-    (X : SmoothProjFourfold) : List (Rat × Surface X) → HodgeClass X
+def surfaceCombination (zeroClass : (X : D.SmoothProjFourfold) → D.HodgeClass X)
+    (X : D.SmoothProjFourfold) : List (Rat × D.Surface X) → D.HodgeClass X
   | [] => zeroClass X
-  | (a, z) :: zs => HodgeClassAdd X (HodgeClassSmul X a (cycleClass X z))
+  | (a, z) :: zs => D.HodgeClassAdd X (D.HodgeClassSmul X a (D.cycleClass X z))
       (surfaceCombination zeroClass X zs)
 
 def rational_hodge_conjecture_is_false
-    (zeroClass : (X : SmoothProjFourfold) → HodgeClass X) : Prop :=
-  ∃ (X : SmoothProjFourfold) (γ : HodgeClass X),
-    ∀ zs : List (Rat × Surface X), surfaceCombination zeroClass X zs ≠ γ
+    (zeroClass : (X : D.SmoothProjFourfold) → D.HodgeClass X) : Prop :=
+  ∃ (X : D.SmoothProjFourfold) (γ : D.HodgeClass X),
+    ∀ zs : List (Rat × D.Surface X), surfaceCombination D zeroClass X zs ≠ γ
 
 -- Legacy metadata tautology: not a proof of a disproof or of uninhabitedness.
 theorem no_constructor : True := trivial

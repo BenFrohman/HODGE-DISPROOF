@@ -43,7 +43,7 @@ def illegalProductPresentation : String :=
   "sum x_i^5 - 5 prod x_i  (degrees 5 and 6; not projective in P^5)"
 
 theorem X5_is_not_the_illegal_product :
-    X5.presentation ≠ illegalProductPresentation := by native_decide
+    X5.presentation ≠ illegalProductPresentation := by decide +kernel
 
 end Geometric
 end Hodge

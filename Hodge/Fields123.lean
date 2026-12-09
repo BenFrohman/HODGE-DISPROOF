@@ -51,6 +51,7 @@ That class is not constructed in this file.
 -/
 def field1_named : String := "X = V(F) subset P^5"
 
-theorem field1_string : field1_named.length = 22 := by native_decide
+-- The string has 19 characters; the earlier text said 22, which is false and never built.
+theorem field1_string : field1_named.length = 19 := by decide +kernel
 
 end Hodge.Fields123

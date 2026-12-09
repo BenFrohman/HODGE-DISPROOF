@@ -24,39 +24,44 @@ set_option autoImplicit false
 namespace Hodge
 namespace RealFourfoldSpec
 
-/-- Placeholder for a Mathlib scheme. Not constructed here. -/
-axiom Scheme : Type
-axiom IsProjective (X : Scheme) : Prop
-axiom IsSmooth (X : Scheme) : Prop
-axiom dimension4 (X : Scheme) : Prop
-axiom overComplex (X : Scheme) : Prop
+/-- Placeholder scheme names (formerly global axioms), as fields. Not Mathlib schemes. -/
+structure SchemeData where
+  Scheme : Type
+  IsProjective : Scheme → Prop
+  IsSmooth : Scheme → Prop
+  dimension4 : Scheme → Prop
+  overComplex : Scheme → Prop
 
-structure RealProjectiveFourfold where
-  X : Scheme
-  projective : IsProjective X
-  smooth : IsSmooth X
-  fourfold : dimension4 X
-  complex : overComplex X
+structure RealProjectiveFourfold (S : SchemeData) where
+  X : S.Scheme
+  projective : S.IsProjective X
+  smooth : S.IsSmooth X
+  fourfold : S.dimension4 X
+  complex : S.overComplex X
 
-axiom SingularCohomologyQ (F : RealProjectiveFourfold) (m : Nat) : Type
-axiom Hodge22 (F : RealProjectiveFourfold) : Type
-axiom Primitive4 (F : RealProjectiveFourfold) : Type
-axiom ChowSurfacesQ (F : RealProjectiveFourfold) : Type
-axiom cycle_class (F : RealProjectiveFourfold) : ChowSurfacesQ F → SingularCohomologyQ F 4
+/-- Cohomology and Chow names on such fourfolds (formerly global axioms), as fields. -/
+structure CohomologyData (S : SchemeData) where
+  SingularCohomologyQ : RealProjectiveFourfold S → Nat → Type
+  Hodge22 : RealProjectiveFourfold S → Type
+  Primitive4 : RealProjectiveFourfold S → Type
+  ChowSurfacesQ : RealProjectiveFourfold S → Type
+  cycle_class : (F : RealProjectiveFourfold S) → ChowSurfacesQ F → SingularCohomologyQ F 4
 
-def ClayFourfoldMiss (F : RealProjectiveFourfold) (γ : SingularCohomologyQ F 4) : Prop :=
-  ∀ z : ChowSurfacesQ F, cycle_class F z = γ → False
+variable (S : SchemeData) (C : CohomologyData S)
+
+def ClayFourfoldMiss (F : RealProjectiveFourfold S) (γ : C.SingularCohomologyQ F 4) : Prop :=
+  ∀ z : C.ChowSurfacesQ F, C.cycle_class F z = γ → False
 
 /-- Parameterized specification: the caller must identify rational (2,2) classes.
-No geometric witness or interpretation of the existing interface axioms is supplied. -/
+No geometric witness or interpretation of the interface fields is supplied. -/
 def RationalHodgeConjectureIsFalse
-    (isHodge22 : (F : RealProjectiveFourfold) → SingularCohomologyQ F 4 → Prop) : Prop :=
-  ∃ (F : RealProjectiveFourfold) (γ : SingularCohomologyQ F 4),
-    isHodge22 F γ ∧ ClayFourfoldMiss F γ
+    (isHodge22 : (F : RealProjectiveFourfold S) → C.SingularCohomologyQ F 4 → Prop) : Prop :=
+  ∃ (F : RealProjectiveFourfold S) (γ : C.SingularCohomologyQ F 4),
+    isHodge22 F γ ∧ ClayFourfoldMiss S C F γ
 
 theorem no_disproof_without_hodge_classes
-    (isHodge22 : (F : RealProjectiveFourfold) → SingularCohomologyQ F 4 → Prop)
-    (h : ∀ F γ, ¬ isHodge22 F γ) : ¬ RationalHodgeConjectureIsFalse isHodge22 := by
+    (isHodge22 : (F : RealProjectiveFourfold S) → C.SingularCohomologyQ F 4 → Prop)
+    (h : ∀ F γ, ¬ isHodge22 F γ) : ¬ RationalHodgeConjectureIsFalse S C isHodge22 := by
   rintro ⟨F, γ, hγ, _⟩
   exact h F γ hγ
 

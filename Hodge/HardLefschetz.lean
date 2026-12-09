@@ -25,31 +25,23 @@ namespace HardLefschetz
 
 open Analytic
 
-axiom KahlerForm (X : ComplexManifold) : ComplexCohomology X 2
-
-axiom lefschetz_operator (X : ComplexManifold) (m : Nat) :
-    ComplexCohomology X m → ComplexCohomology X (m + 2)
-
-axiom lefschetz_iterated (X : ComplexManifold) (m r : Nat) :
-    ComplexCohomology X m → ComplexCohomology X (m + 2 * r)
-
-/-- `L^{n-m} : H^m ≃ H^{2n-m}` when `m ≤ n`. -/
-axiom hard_lefschetz_isomorphism
-    (X : ComplexManifold) (n m : Nat) :
-    dim X = n → m ≤ n → Prop
-
-/-- `L(F^p H^m) ⊆ F^{p+1} H^{m+2}`. -/
-axiom lefschetz_filtration_compatibility
-    (X : ComplexManifold) (m p : Nat) : Prop
-
-/-- `P^m = ker(L^{n-m+1})`. -/
-axiom PrimitiveCohomology (X : ComplexManifold) (m : Nat) : Type
-
-axiom PrimitiveComponent (X : ComplexManifold) (m r : Nat) : Type
-
-/-- `H^m ≃ ⊕_r L^r P^{m-2r}`. -/
-axiom lefschetz_primitive_decomposition
-    (X : ComplexManifold) (m : Nat) : Prop
+/-- Hard Lefschetz names (formerly global axioms), as fields over the analytic interface.
+Prop-valued fields are named statements, not proved theorems. -/
+structure LefschetzData (A : AnalyticData) where
+  KahlerForm : (X : A.ComplexManifold) → A.ComplexCohomology X 2
+  lefschetz_operator : (X : A.ComplexManifold) → (m : Nat) →
+    A.ComplexCohomology X m → A.ComplexCohomology X (m + 2)
+  lefschetz_iterated : (X : A.ComplexManifold) → (m r : Nat) →
+    A.ComplexCohomology X m → A.ComplexCohomology X (m + 2 * r)
+  /-- `L^{n-m} : H^m ≃ H^{2n-m}` when `m ≤ n`. -/
+  hard_lefschetz_isomorphism : (X : A.ComplexManifold) → (n m : Nat) → A.dim X = n → m ≤ n → Prop
+  /-- `L(F^p H^m) ⊆ F^{p+1} H^{m+2}`. -/
+  lefschetz_filtration_compatibility : A.ComplexManifold → Nat → Nat → Prop
+  /-- `P^m = ker(L^{n-m+1})`. -/
+  PrimitiveCohomology : A.ComplexManifold → Nat → Type
+  PrimitiveComponent : A.ComplexManifold → Nat → Nat → Type
+  /-- `H^m ≃ ⊕_r L^r P^{m-2r}`. -/
+  lefschetz_primitive_decomposition : A.ComplexManifold → Nat → Prop
 
 /-- Hard Lefschetz plus Lefschetz (1,1) imply Hodge in dimension ≤ 3. -/
 theorem low_dimension_is_not_a_counterexample_host : True := trivial

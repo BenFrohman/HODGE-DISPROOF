@@ -20,35 +20,42 @@ set_option autoImplicit false
 namespace Hodge
 namespace SchemeSpec
 
-axiom Scheme : Type
-axiom IsProjectiveOverC (X : Scheme) : Prop
-axiom IsSmooth (X : Scheme) : Prop
-axiom IsDimension (X : Scheme) (n : Nat) : Prop
+/-- Placeholder scheme names (formerly global axioms), as fields. -/
+structure SchemeData where
+  Scheme : Type
+  IsProjectiveOverC : Scheme → Prop
+  IsSmooth : Scheme → Prop
+  IsDimension : Scheme → Nat → Prop
 
-structure RealProjectiveFourfold where
-  X : Scheme
-  is_projective : IsProjectiveOverC X
-  is_smooth : IsSmooth X
-  is_fourfold : IsDimension X 4
+structure RealProjectiveFourfold (S : SchemeData) where
+  X : S.Scheme
+  is_projective : S.IsProjectiveOverC X
+  is_smooth : S.IsSmooth X
+  is_fourfold : S.IsDimension X 4
 
-axiom SingularCohomologyQ (F : RealProjectiveFourfold) (m : Nat) : Type
-axiom SingularCohomologyC (F : RealProjectiveFourfold) (m : Nat) : Type
-axiom HodgeSubspace_2_2 (F : RealProjectiveFourfold) : Type
-axiom PrimitiveCohomologyQ_4 (F : RealProjectiveFourfold) : Type
-axiom ChowGroupSurfacesQ (F : RealProjectiveFourfold) : Type
-axiom cycle_class_map (F : RealProjectiveFourfold) : Type
-axiom isPrimitiveHodge22 (F : RealProjectiveFourfold) (γ : SingularCohomologyQ F 4) : Prop
+/-- Cohomology and Chow names (formerly global axioms), as fields. -/
+structure CohomologyData (S : SchemeData) where
+  SingularCohomologyQ : RealProjectiveFourfold S → Nat → Type
+  SingularCohomologyC : RealProjectiveFourfold S → Nat → Type
+  HodgeSubspace_2_2 : RealProjectiveFourfold S → Type
+  PrimitiveCohomologyQ_4 : RealProjectiveFourfold S → Type
+  ChowGroupSurfacesQ : RealProjectiveFourfold S → Type
+  cycle_class_map : RealProjectiveFourfold S → Type
+  isPrimitiveHodge22 : (F : RealProjectiveFourfold S) → SingularCohomologyQ F 4 → Prop
+
+variable (S : SchemeData) (C : CohomologyData S)
 
 /-- A cycle-class map must actually be supplied; the legacy `cycle_class_map`
-Type above does not specify a function and is not used by this target. -/
+Type field does not specify a function and is not used by this target. -/
 def ClayFourfoldDisproofOnSchemes
-    (cl : (F : RealProjectiveFourfold) → ChowGroupSurfacesQ F → SingularCohomologyQ F 4) : Prop :=
-  ∃ (F : RealProjectiveFourfold) (γ : SingularCohomologyQ F 4),
-    isPrimitiveHodge22 F γ ∧ ∀ z : ChowGroupSurfacesQ F, cl F z ≠ γ
+    (cl : (F : RealProjectiveFourfold S) → C.ChowGroupSurfacesQ F → C.SingularCohomologyQ F 4) :
+    Prop :=
+  ∃ (F : RealProjectiveFourfold S) (γ : C.SingularCohomologyQ F 4),
+    C.isPrimitiveHodge22 F γ ∧ ∀ z : C.ChowGroupSurfacesQ F, cl F z ≠ γ
 
 theorem no_disproof_of_surjective
-    (cl : (F : RealProjectiveFourfold) → ChowGroupSurfacesQ F → SingularCohomologyQ F 4)
-    (h : ∀ F γ, ∃ z, cl F z = γ) : ¬ ClayFourfoldDisproofOnSchemes cl := by
+    (cl : (F : RealProjectiveFourfold S) → C.ChowGroupSurfacesQ F → C.SingularCohomologyQ F 4)
+    (h : ∀ F γ, ∃ z, cl F z = γ) : ¬ ClayFourfoldDisproofOnSchemes S C cl := by
   rintro ⟨F, γ, _, hmiss⟩
   obtain ⟨z, hz⟩ := h F γ
   exact hmiss z hz

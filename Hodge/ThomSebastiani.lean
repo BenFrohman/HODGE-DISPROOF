@@ -21,9 +21,10 @@ structure RankOneFactorization where
   d : Nat
 
 /-- Named tensor of rank-one blocks. Not an object of MF_gr. -/
-axiom thom_sebastiani_tensor
+theorem thom_sebastiani_tensor
     (P : LinZhang.SplitParams)
-    (blocks : Fin (P.m + 1) → RankOneFactorization) : True
+    (_blocks : Fin (P.m + 1) → RankOneFactorization) : True :=
+  trivial
 
 /-- On the Lin–Zhang family the paper claims these classes exhaust Hdg. -/
 theorem claimed_exhaustion_is_not_a_miss : True := trivial

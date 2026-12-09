@@ -24,4 +24,13 @@ require mathlib from git
 @[default_target]
 lean_lib Hodge where
   roots := #[`Hodge.Basic, `Hodge.Disproof, `Hodge.GeometricHost,
-    `Hodge.InterfaceObstructions]
+    `Hodge.InterfaceObstructions,
+    -- interface modules whose former global axioms are now structure fields
+    `Hodge.AnalyticInterface, `Hodge.ClayBlueprint, `Hodge.ConjugateFiltration,
+    `Hodge.HardLefschetz, `Hodge.LefschetzIteration, `Hodge.PeriodInterface,
+    `Hodge.PrimitiveDecomposition, `Hodge.FourfoldCase, `Hodge.IntegratedGeometry,
+    `Hodge.IntegratedSpec, `Hodge.LinZhang, `Hodge.LinZhangPolynomial, `Hodge.ThomSebastiani,
+    `Hodge.FourfoldMissType, `Hodge.RealProjectiveFourfold, `Hodge.SchemeSpec,
+    `Hodge.ProjectiveFourfoldSpace, `Hodge.SchemaRegression,
+    -- former native_decide modules, now decide +kernel
+    `Hodge.X5, `Hodge.Lexicon, `Hodge.Fields123]

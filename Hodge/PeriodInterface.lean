@@ -19,19 +19,18 @@ namespace Periods
 
 open ClayBlueprint
 
-/-- Betti period matrix of a class against a homology basis. -/
-axiom PeriodMatrix (X : ComplexProjectiveVariety) (k : Nat) : Type
-
-axiom periods (X : ComplexProjectiveVariety) (k : Nat) :
-    RationalCohomology X k → PeriodMatrix X k
-
-/-- Griffiths Abel-Jacobi on homologically trivial cycles. Wrong map for Hodge. -/
-axiom IntermediateJacobian (X : ComplexProjectiveVariety) (k : Nat) : Type
-
-axiom AbelJacobi (X : ComplexProjectiveVariety) (k : Nat) : Type
+/-- Period names (formerly global axioms), as fields over the blueprint interface. -/
+structure PeriodData (B : BlueprintData) where
+  /-- Betti period matrix of a class against a homology basis. -/
+  PeriodMatrix : B.ComplexProjectiveVariety → Nat → Type
+  periods : (X : B.ComplexProjectiveVariety) → (k : Nat) →
+    B.RationalCohomology X k → PeriodMatrix X k
+  /-- Griffiths Abel-Jacobi on homologically trivial cycles. Wrong map for Hodge. -/
+  IntermediateJacobian : B.ComplexProjectiveVariety → Nat → Type
+  AbelJacobi : B.ComplexProjectiveVariety → Nat → Type
 
 /-- Documentation: NL shrinks extra Hodge classes on a very general host. -/
-def NoetherLefschetzShrinksHodge : True := trivial
+theorem NoetherLefschetzShrinksHodge : True := trivial
 
 /-- No period computation in this file inhabits ClayDisproofStatement. -/
 theorem no_period_miss : True := trivial
