@@ -18,4 +18,4 @@ That product is degree 6 and does not cut a projective hypersurface.
 Hodge numbers of a smooth quintic fourfold: `h^{3,1}=120`, not 0.
 AMV: integral Hodge holds on this named Fermat host. Island, not a miss.
 Ledger `Z` on the chain sextic `V(F)` stays uncomputed.
-`no_ClayDisproofTerm_supplied : True := trivial`.
+The former `True` marker `no_ClayDisproofTerm_supplied` was removed; see "No `True` statements" in the README.

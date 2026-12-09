@@ -54,7 +54,7 @@ def CycleClassData.HodgeConjecture
     {X : SmoothComplexProj} {k : ℕ} (C : CycleClassData X k) : Prop :=
   C.hdg ≤ LinearMap.range C.cl
 
-/-- Geometric disproof pair on one packaged host. Uninhabited here. -/
+/-- Geometric disproof pair on one packaged host. No inhabitant supplied here. -/
 def isGeometricDisproof
     {X : SmoothComplexProj} {k : ℕ} (C : CycleClassData X k) (γ : C.H2k) : Prop :=
   γ ∈ C.hdg ∧ ∀ z : C.CH, C.cl z = γ → False

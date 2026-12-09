@@ -41,9 +41,16 @@ pass: a mismatch stays red and is reported.
 ### What is deliberately not locked
 
 The paper lists, under "The remaining declarations in the package", the declarations it does not state as
-theorems: 28 bookkeeping markers whose statement is `True`; one vacuous `... ∨ True`; the three conditional
-lemmas `no_disproof_*` whose statements mention the interface structures themselves; index arithmetic; and
-string-label and tag bookkeeping. `scripts/check_paper.py` checks that this list is complete and that the
+theorems: the three conditional lemmas `no_disproof_*` whose statements mention the interface structures
+themselves; index arithmetic; and string-label and tag bookkeeping. Earlier editions of the paper also listed,
+in that passage, 28 bookkeeping markers whose statement was `True` and one vacuous `... ∨ True` statement.
+Those were removed: 10 of the 29 are now real proved statements with their own lock entries in Section 3
+(two of them, `low_dimension_is_not_a_counterexample_host` and `miss_blocked_if_corollary`, are conditional
+on named hypotheses that are not proved here), and the other 19, which recorded open or unfilled states,
+are stated as prose. CI rejects any `True` statement or `True` disjunct: `scripts/check_no_true.py` (run by
+this gate and by the kernel-certificate workflow) checks every tracked Lean file, and the kernel-level audit
+in `certificates/tools/gen_audit.py` checks the elaborated statement of every built theorem. No skip lists.
+`scripts/check_paper.py` checks that this list is complete and that the
 counts in the paper are the counts in the Lean sources. A theorem that the paper adds to Section 3 gets its
 lock entry in the same pull request, or the gate fails.
 

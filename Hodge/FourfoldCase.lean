@@ -37,7 +37,7 @@ def ClayFourfold : Prop :=
   ∀ (X : B.ComplexProjectiveVariety) (hX : B.IsSmooth X),
     HodgeFourfoldPrimitive B X hX
 
-/-- Negation: one primitive (2,2) miss. Uninhabited. -/
+/-- Negation: one primitive (2,2) miss. No inhabitant supplied. -/
 def ClayFourfoldNegation : Prop :=
   ∃ (X : B.ComplexProjectiveVariety) (_hX : B.IsSmooth X) (γ : B.RationalCohomology X 2),
     PrimitiveHodgeClass B X 2 γ ∧

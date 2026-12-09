@@ -38,14 +38,18 @@ It is **not** a Clay close. The rational Hodge conjecture remains **open**.
 | `Hodge/GeometricHost.lean` | named fourfolds as labels |
 | `Hodge/GeometricDictionary.lean` | Z/V/N/cl → Chow/Betti/OffDiag/cl_X |
 | `Hodge/ClayStructure.lean` | typeclass gate; no gadget instance |
-| `Hodge/ClaySpec.lean` | uninhabited `ClayDisproofTerm` |
+| `Hodge/ClaySpec.lean` | `ClayDisproofTerm`: no inhabitant is supplied |
 | `Hodge/ClayBlueprint.lean` | Clay Σ-sentence over the explicit structure `BlueprintData` (its fields are hypotheses, not axioms); no miss axiom |
 
 ## No `True` statements
 
-No theorem has the statement `True` or a `True` disjunct. Earlier editions had 28 theorems whose statement was `True` and one (`cl_image_in_hodge_filtration`) of the form `P ∨ True`. Ten of them are now real statements with full proofs and Truth Gate lock entries (see Section 3 of the paper): `gadget_does_not_unify`, `cl_image_in_hodge_filtration`, `easy_arrow_is_not_the_conjecture`, `low_dimension_is_not_a_counterexample_host` (conditional on named hypotheses: Lefschetz (1,1) and hard Lefschetz, not proved here), `L_iso_does_not_block_cl_zero`, `no_constructor`, `nontrivial_does_not_kill_Rat`, `X5_is_a_label`, `miss_blocked_if_corollary` (conditional on the named hypothesis Lin-Zhang Corollary 1.2, cited, not proved here) and `thom_sebastiani_tensor`. The other nineteen recorded open or unfilled states, which cannot be theorems without settling the Hodge conjecture; they were removed and are stated as prose below. `scripts/check_no_true.py` (run by the Truth Gate and the kernel-certificate workflow) and the kernel-level audit in `certificates/tools/gen_audit.py` fail if a `True` statement comes back. There are no skip lists.
+No theorem has the statement `True` or a `True` disjunct. Earlier editions had 28 theorems whose statement was `True` and one (`cl_image_in_hodge_filtration`) of the form `P ∨ True`. Ten of them are now real statements with full proofs and Truth Gate lock entries (see Section 3 of the paper): `gadget_does_not_unify`, `cl_image_in_hodge_filtration`, `easy_arrow_is_not_the_conjecture`, `low_dimension_is_not_a_counterexample_host` (conditional on three named hypotheses, none proved here: Hodge in degree 0; Lefschetz (1,1); hard Lefschetz in high degrees), `L_iso_does_not_block_cl_zero`, `no_constructor`, `nontrivial_does_not_kill_Rat`, `X5_is_a_label`, `miss_blocked_if_corollary` (conditional on the named hypothesis Lin-Zhang Corollary 1.2, cited, not proved here) and `thom_sebastiani_tensor`. The other nineteen recorded open or unfilled states. Such states cannot be theorems without settling the Hodge conjecture, so those theorems were removed and are stated as prose below. `scripts/check_no_true.py` (run by the Truth Gate and the kernel-certificate workflow) and the kernel-level audit in `certificates/tools/gen_audit.py` fail if a `True` statement comes back. There are no skip lists.
 
 Open status (prose, not theorems): no term of any counterexample target in this repository (`ClayDisproofStatement`, `ClayFourfoldNegation`, `ClayHodgeConjectureDisproof`, `RationalHodgeConjectureIsFalse`, `ClayFourfoldDisproofOnSchemes`, or `ClayDisproof` with the geometric cycle-class map of a variety) is supplied. The analytic interface, the Lefschetz index identities, the primitive decomposition and the period interface construct no such term. There is no global closure of the fourfold case and no miss axiom. The Lin-Zhang family is a positive family; outside it the fourfold case is open. The Noether-Lefschetz theorem is cited from the literature and is not formalized here. The rational Hodge conjecture remains **open**.
+
+## Paper PDF
+
+The current PDF of the paper is the official artifact of the Paper CI workflow (`hodge-disproof-paper-pdf`), built from `paper/HODGE_DISPROOF_Technical_Monograph_2026.tex` with Tectonic. The superseded edition of October 25, 2026 (the "31-Module" title; its DOI is recorded in `paper/archive/README.md`) is kept for the record in `paper/archive/`; see `paper/archive/README.md`.
 
 ## Docs
 

@@ -113,8 +113,6 @@ Same failure for [S].
 | to_neg(t) : ¬HC | cannot fire; t missing |
 | Hodge on ℚ⟨h²,[Π]⟩ | easy arrow; not ¬HC |
 
-```
-theorem no_ClayDisproofTerm_supplied : True := trivial
-```
+(The former `True` marker `no_ClayDisproofTerm_supplied` was removed; see "No `True` statements" in the README.)
 
 Clay tag: `clay-statement-open`.

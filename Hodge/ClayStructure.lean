@@ -44,7 +44,7 @@ def ClayHodgeOn [S : ClayStructure X k] : Prop :=
 def ClayDisproofOn [S : ClayStructure X k] (γ : S.H2k) : Prop :=
   S.isHodge γ ∧ ∀ z : S.CH, S.cl z = γ → False
 
-/-- Packed term. Requires a `ClayStructure` instance. Uninhabited. -/
+/-- Packed term. Requires a `ClayStructure` instance. No inhabitant supplied. -/
 structure ClayDisproofTermOn where
   X : GeometricDictionary.Variety
   k : Nat

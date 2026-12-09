@@ -42,7 +42,7 @@ def ClayHodge (X : B.ComplexProjectiveVariety) (_hX : B.IsSmooth X) (k : Nat) : 
   ∀ gamma : B.RationalCohomology X k,
     B.IsHodgeClass gamma → ∃ z : B.RationalChowGroup X k, B.geometric_cl X k z = gamma
 
-/-- Geometric Σ-sentence. Uninhabited. -/
+/-- Geometric Σ-sentence. No inhabitant supplied. -/
 def ClayDisproofStatement : Prop :=
   ∃ (X : B.ComplexProjectiveVariety) (_hX : B.IsSmooth X) (k : Nat)
     (gamma : B.RationalCohomology X k),
