@@ -1,9 +1,9 @@
-<!-- Copyright (c) 2026 Benjamin Stanley Frohman. Licensed under Apache-2.0. -->
+<!-- Copyright (c) 2026 Benjamin Stanley Frohman. Licensed under CC BY 4.0. -->
 # The coefficient ring of the Clay Hodge sentence
 
 **Author:** Benjamin Stanley Frohman (@BenFrohman)
 **Date:** 29 September 2026
-**License:** Apache-2.0
+**License:** CC BY 4.0 (text); the Lean code is Apache-2.0
 **Repository:** https://github.com/BenFrohman/HODGE-DISPROOF
 **Clay tag:** `clay-statement-open`
 
