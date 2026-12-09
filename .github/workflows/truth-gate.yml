@@ -1,0 +1,43 @@
+# Copyright (c) 2026 Benjamin Stanley Frohman. Licensed under Apache-2.0.
+name: Truth Gate
+
+# See TRUTH_GATE.md. Runs scripts/verify-lock.sh: lock integrity, independence of the paper transcriptions,
+# paper checks, lake build, and the axiom audit of every public theorem. Nothing here is skippable.
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  truth-gate:
+    name: Truth Gate
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Install elan (toolchain from lean-toolchain)
+        run: |
+          curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+
+      - name: Get Mathlib cache (never rebuilds Mathlib from source)
+        run: |
+          lake --version
+          lake exe cache get
+
+      - name: Verify the lock
+        run: bash scripts/verify-lock.sh
+
+      - name: Upload report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: truth-gate-report
+          path: truth-gate-report/
+          if-no-files-found: error

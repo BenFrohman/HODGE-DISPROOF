@@ -1,0 +1,172 @@
+{
+  "schema": 2,
+  "repo": "BenFrohman/HODGE-DISPROOF",
+  "toolchain": "leanprover/lean4:v4.22.0",
+  "semantics": "Hodge/Semantics.lean",
+  "approval": {
+    "status": "APPROVED",
+    "approvedBy": "Frohman, Benjamin Stanley",
+    "orcid": "0009-0006-7068-3718",
+    "basis": "standing approval rule",
+    "quotes": [
+      {
+        "date": "2026-11-24 3:31 AM CT",
+        "quote": "if the statments match and the matching statement typechecked/machine checked through the lean kernel as passing then i approve, merge it"
+      },
+      {
+        "date": "2026-11-24",
+        "quote": "the final call is leans kernel"
+      }
+    ],
+    "condition_checked": "All 11 lock entries: the quoted paper statement matches the Lean theorem (kernel-checked intended_correspondence), and the official kernel-certificate and truth-gate runs are green on commit 7cc2352 (kernel-certificate 48283837027: 186 theorems in 25 modules, 26 of 26 modules replayed; truth-gate 48283837256 and 48283862957; paper-ci 48283837424 and 48283863052), 0 sorry, 0 sorryAx, axioms only propext, Classical.choice, Quot.sound.",
+    "note": "Recorded under the author's standing rule: approval applies only to items whose Lean statement matches the paper exactly and passed the official kernel run. Approval covers the transcriptions only; it does not make the Hodge conjecture anything but OPEN."
+  },
+  "standard_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "paper": {
+    "path": "paper/HODGE_DISPROOF_Technical_Monograph_2026.tex",
+    "sha256": "b7a6ea886f7035944f0eb228acdb491eddf0715fd79f316ce35e1435ab21a35d",
+    "section": "Section 3 (What Is Lean-Checked), The formal theorem statements"
+  },
+  "transcriptionRegionSha256": "6f626f02f15f751adc46a68880eb7605314005e1389d964ac45310ab5957dcc4",
+  "entries": [
+    {
+      "id": "algebraic_le_hodge",
+      "leanTheorem": "Hodge.Datum.algebraicClasses_le_hodgeClasses",
+      "publicTheorem": "Hodge.Semantics.algebraic_le_hodge_locked",
+      "quotes": [
+        "Throughout, $Z$, $V$, $N$ are vector spaces over $\\mathbb{Q}$, $\\obs\\colon V\\to N$ and $\\cl\\colon Z\\to V$ are $\\mathbb{Q}$-linear, and a \\emph{datum} is such a pair with $\\obs(\\cl(z))=0$ for all $z$.",
+        "For every datum, every algebraic class is a Hodge class: if $v=\\cl(z)$ for some $z$, then $\\obs(v)=0$."
+      ],
+      "paperClaimSha256": "e6e0c321fd53aad2c7a215e3d2b3e60be3ee63b45e2be9d4f7981777c449ad6b",
+      "formalClaimSha256": "e7a90b2e267b8574643d87e254d3b050c37ca274f2af3e23f522587c370969bd",
+      "correspondenceSha256": "b032083d62aade52e49a5b35efab9df6864df597e855880e2f0c55941b408dc5",
+      "publicTheoremSha256": "088508b2fda1032173adf386c14409f40d45a4a57c26e70c59787d4e1f13ce9a"
+    },
+    {
+      "id": "to_neg",
+      "leanTheorem": "Hodge.HodgeDisproof.to_neg",
+      "publicTheorem": "Hodge.Semantics.to_neg_locked",
+      "quotes": [
+        "Throughout, $Z$, $V$, $N$ are vector spaces over $\\mathbb{Q}$, $\\obs\\colon V\\to N$ and $\\cl\\colon Z\\to V$ are $\\mathbb{Q}$-linear, and a \\emph{datum} is such a pair with $\\obs(\\cl(z))=0$ for all $z$.",
+        "For every datum and every class $\\gamma$ with $\\obs(\\gamma)=0$ and $\\cl(z)\\neq\\gamma$ for all $z$, the Hodge statement for that datum fails: it is not true that every $v$ with $\\obs(v)=0$ equals $\\cl(z)$ for some $z$."
+      ],
+      "paperClaimSha256": "33afa9a5f97773886a26dc8c46122da6c7577826118fdb5d84caa89d759a92b0",
+      "formalClaimSha256": "2063a07bb84d427bd2edce045f524f3244b93890695983e7b58d845d759d8b8e",
+      "correspondenceSha256": "1134acd5c717d8c9c82f4ff78d5178f941e14295bb06a10efe57785b65057489",
+      "publicTheoremSha256": "6abc6a697fac3e161a4c1e366e43f6dfd1b7d4b208a94daf8e36f3b19e3fd1dd"
+    },
+    {
+      "id": "disproof_pair",
+      "leanTheorem": "Hodge.isHodgeDisproof.not_hodgeConjecture",
+      "publicTheorem": "Hodge.Semantics.disproof_pair_locked",
+      "quotes": [
+        "Throughout, $Z$, $V$, $N$ are vector spaces over $\\mathbb{Q}$, $\\obs\\colon V\\to N$ and $\\cl\\colon Z\\to V$ are $\\mathbb{Q}$-linear, and a \\emph{datum} is such a pair with $\\obs(\\cl(z))=0$ for all $z$.",
+        "For every datum, if $\\gamma$ satisfies $\\obs(\\gamma)=0$ and $\\cl(z)\\neq\\gamma$ for all $z$ (a disproof pair), then there is a Hodge class that is not algebraic: some $v$ satisfies $\\obs(v)=0$ and $\\cl(z)\\neq v$ for all $z$."
+      ],
+      "paperClaimSha256": "efbc5e78d8369a49aa73440c4063d046f7034e9d185c7abb312819b503d7dfb6",
+      "formalClaimSha256": "c7ff364a06220ed5d3fcc55efe8b1d0bf1cb6fa86d7fe465e378fba584e802ca",
+      "correspondenceSha256": "e638f2c97662d1382b86e11438840f1a2871a5613c6e68cf185ec0f06ab92665",
+      "publicTheoremSha256": "defe73ec6ce1f5aaba948f6cd9e3f39347e2735563e20fe30e0cbcb89e0c212e"
+    },
+    {
+      "id": "zero_sentinel",
+      "leanTheorem": "Hodge.zeroCycle_isHodgeDisproof",
+      "publicTheorem": "Hodge.Semantics.zero_sentinel_locked",
+      "quotes": [
+        "For $Z=V=N=\\mathbb{Q}$ with $\\obs=0$ and $\\cl=0$ (the sentinel datum, which is not a variety), the class $1$ satisfies $\\obs(1)=0$ and $\\cl(z)\\neq1$ for all $z\\in\\mathbb{Q}$."
+      ],
+      "paperClaimSha256": "59ce58413561524e607686aced2c43adfa1b56030903e96795901b9b25962d1e",
+      "formalClaimSha256": "97cef55e5f463478f0e0470f4ceaefe83a4ded9600d57ca51a63dce74e85f788",
+      "correspondenceSha256": "34eb11f9371b9db434fbf7e917bca941597dac68f3750bae7dfad29f40225ba7",
+      "publicTheoremSha256": "483bc8f81796e3d78c66267738b87df36b0700d53af351124fc3285ade9f7830"
+    },
+    {
+      "id": "geometric_disproof",
+      "leanTheorem": "Hodge.Geometric.isGeometricDisproof.not_hodge",
+      "publicTheorem": "Hodge.Semantics.geometric_disproof_locked",
+      "quotes": [
+        "Let $\\mathrm{CH}$ and $H$ be $\\mathbb{Q}$-vector spaces in Lean's lowest universe, $\\cl\\colon\\mathrm{CH}\\to H$ linear and $\\Hdg\\subseteq H$ a subspace with $\\cl(z)\\in\\Hdg$ for all $z$. If $\\gamma\\in\\Hdg$ and $\\cl(z)\\neq\\gamma$ for all $z$, then $\\Hdg\\not\\subseteq\\cl(\\mathrm{CH})$."
+      ],
+      "paperClaimSha256": "24f5a7f4c16c0efe1ffa4f688ffff05dc5cbc6254c255cdd371b5312cbc832fb",
+      "formalClaimSha256": "dfb66b59ff6654d4365fde99aa17df03b24b37d4ec540c25b8b1223453035522",
+      "correspondenceSha256": "536b36b098e96c7d6d7975849d331a2903e0d83e7c7ba924c2aae218f1779119",
+      "publicTheoremSha256": "5a8c079ce6eb10c954a25494b052de81031c1305528ad6ec2fb1fe42bcf66809"
+    },
+    {
+      "id": "labelled_p4",
+      "leanTheorem": "Hodge.InterfaceObstructions.labelledP4_has_abstract_miss",
+      "publicTheorem": "Hodge.Semantics.labelled_p4_locked",
+      "quotes": [
+        "For $H=\\mathbb{Q}$ with $\\Hdg=\\mathbb{Q}$ and $\\cl=0\\colon\\mathbb{Q}\\to\\mathbb{Q}$ (data that the interface accepts under the label P4), $\\Hdg\\not\\subseteq\\cl(\\mathbb{Q})$."
+      ],
+      "paperClaimSha256": "572254951aa73f2a5c7f4285b9f7b7fa5982136ac2f98be805d24ef8f02ad0dc",
+      "formalClaimSha256": "a14c710c277cf0c9c0b86351ceb82429ae49813baf24f5bb45e109636628af78",
+      "correspondenceSha256": "31b7e647399c399f80a4fc812f3345adfbe390e1914b44d56cf27b9e62a0bb3a",
+      "publicTheoremSha256": "ad7575d45e0095e7e05884839de1044f1be193b2048a7ae9f1ca6c97e7a58203"
+    },
+    {
+      "id": "clay_interface",
+      "leanTheorem": "Hodge.InterfaceObstructions.abstractClayDisproof_interface_inhabited",
+      "publicTheorem": "Hodge.Semantics.clay_interface_locked",
+      "quotes": [
+        "There are $\\mathbb{Q}$-vector spaces $\\mathrm{CH}$ and $H$ in Lean's lowest universe, a linear map $\\cl\\colon\\mathrm{CH}\\to H$, a subspace $\\Hdg\\subseteq H$ with $\\cl(z)\\in\\Hdg$ for all $z$, and a class $\\gamma\\in\\Hdg$ with $\\cl(z)\\neq\\gamma$ for all $z$."
+      ],
+      "paperClaimSha256": "f4d2dc7f837a00f87de4be5f5b8e40e0ff0ee3ddda62588818d9bfdd274bb08c",
+      "formalClaimSha256": "70eab3f761a2784f4ebf38b9ffee12dd75d1daa31892f7ff3f82cdfae50cb73d",
+      "correspondenceSha256": "d9a6b3213876ccc9bbceb635c612d28d7c35280de99cd194d1387dbaa702a97a",
+      "publicTheoremSha256": "8572ac02707a6eba66374635835d3b7a13628973db39b972b314e4157424125a"
+    },
+    {
+      "id": "two_mul",
+      "leanTheorem": "Hodge.InterfaceObstructions.rational_two_mul_surjective",
+      "publicTheorem": "Hodge.Semantics.two_mul_locked",
+      "quotes": [
+        "For every $y\\in\\mathbb{Q}$ there is $x\\in\\mathbb{Q}$ with $x\\cdot2=y$."
+      ],
+      "paperClaimSha256": "4cf4dc0712f33032c622ee0e5736a26acb30b8085db83efa0962608e226e9b34",
+      "formalClaimSha256": "8e5188ab26bbdfa7cf641b75074317e105802ed2df7549f064fa83d622baba48",
+      "correspondenceSha256": "f8b5c0bb39a99d5b67a0f3720bcc49904c3980feb475a5f9b789637762e868ce",
+      "publicTheoremSha256": "d23901e5ba543b2beb22bd7e1090be799027cfa5dbfc5430382fc5c6900cc65b"
+    },
+    {
+      "id": "cycle_map_ne_zero",
+      "leanTheorem": "Hodge.InterfaceObstructions.cycle_map_ne_zero_of_nonzero_class",
+      "publicTheorem": "Hodge.Semantics.cycle_map_ne_zero_locked",
+      "quotes": [
+        "If $\\cl\\colon Z\\to V$ is $\\mathbb{Q}$-linear and $\\cl(z)\\neq0$ for some $z$, then it is not the case that $\\cl(w)=0$ for all $w$."
+      ],
+      "paperClaimSha256": "3c5ee6962a346bcbc6a65d840029d40a85863d4b3f1e3b2578e646698eaef411",
+      "formalClaimSha256": "79ff9f0da6d04d25ebadf44ebf7382c16f96facb14275bba8861f3b38be292f9",
+      "correspondenceSha256": "637522ce5a13338337ffb26312949885d98c9c8fe224ca35dcae0457be23a6df",
+      "publicTheoremSha256": "b4c852472803cacc41965a32ef68b4c073f1966ea1d1e819efbdc51d28fbac07"
+    },
+    {
+      "id": "rank_one_surj",
+      "leanTheorem": "Hodge.InterfaceObstructions.rational_cycle_map_surjective_of_nonzero_class",
+      "publicTheorem": "Hodge.Semantics.rank_one_surj_locked",
+      "quotes": [
+        "If $\\cl\\colon Z\\to\\mathbb{Q}$ is $\\mathbb{Q}$-linear and $\\cl(z)\\neq0$ for some $z$, then for every $y\\in\\mathbb{Q}$ there is $w$ with $\\cl(w)=y$."
+      ],
+      "paperClaimSha256": "1315c592175145292ba772e12163be6b2fe73ba074fadd1d61cf78e02937d34d",
+      "formalClaimSha256": "1fb969d79c64edd64f587c05bd5f14313e82e4ef1617f73d931e936ff8ffa6e8",
+      "correspondenceSha256": "c47906b9563d4d813dcb6909d070ed7aa5d7e1196d006304048c4466d7f450fb",
+      "publicTheoremSha256": "f99828fad2ff7543ea315cae498c9f080c893435a976a35c33f281a10ea30d78"
+    },
+    {
+      "id": "field1_string",
+      "leanTheorem": "Hodge.Fields123.field1_string",
+      "publicTheorem": "Hodge.Semantics.field1_string_locked",
+      "quotes": [
+        "The Field-1 label string \\texttt{X = V(F) subset P\\textasciicircum 5} has 19 characters."
+      ],
+      "paperClaimSha256": "108e96afd4c3338d05afa226a9b6a370e682bb9fdb89796fe43e168ed86af1f6",
+      "formalClaimSha256": "aa9626e7e7651a40510c0938b988e54ed8e92b2cdfd90df6e328b5e1f6d1626e",
+      "correspondenceSha256": "c065a1726f919be12385b11b594284435f8fc934468daf45dc360cc0aafad49a",
+      "publicTheoremSha256": "f023b3673d47645fd76f9b4070dc33b3c1eca828729f1b05d7701ac47a9e5330"
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+# TRUTH GATE: read this first
+
+Author: Benjamin Stanley Frohman. This file is the root instruction for every person and every
+automated agent that touches this repository. The Truth Gate is the highest and final gate: only
+true, honestly proved theorems pass it. **Nothing from this repository is published, released,
+deposited on Zenodo, cited or claimed unless the `truth-gate` check is green on the exact commit being
+cited.**
+
+Clay status: the rational Hodge conjecture is **OPEN**. This gate does not change that. It only
+ensures that what the paper says the Lean kernel proves is exactly what the Lean kernel proves.
+
+## The vacuity trap
+
+A paper states its claim in English. Lean can check `formal_claim ↔ paper_claim` only once
+`paper_claim` is itself written in Lean. If `paper_claim` were defined to be `formal_claim`, or unfolded
+to it, or aliased it, `intended_correspondence` would be `Iff.rfl`: it would prove nothing, and the gate
+would pass anything. That is forbidden.
+
+## The lock
+
+`Hodge/Semantics.lean` holds, **for every theorem that Section 3 of the paper states as Lean-checked**
+(11 entries, one per theorem, listed in `truth-gate.lock.json`):
+
+* `paper_claim_<id>`: an independent transcription of the quoted statement. Its doc comment carries the
+  quote(s) verbatim from `paper/HODGE_DISPROOF_Technical_Monograph_2026.tex`, the paper path and its sha256,
+  and the section. It is written only in Mathlib vocabulary inside the `PAPER TRANSCRIPTION` region, and never
+  mentions `Hodge.Datum`, `HodgeDisproof`, `CycleClassData`, `zeroCycle`, the interface structures, or
+  `formal_claim`;
+* `formal_claim_<id>`: the statement of the theorem as the development proves it;
+* `intended_correspondence_<id> : formal_claim_<id> ↔ paper_claim_<id>`, proved in both directions by real
+  reasoning (never `Iff.rfl`, `rfl` or `id`);
+* the public theorem `<id>_locked : paper_claim_<id>`, obtained only as `(intended_correspondence_<id>).mp`
+  of the development's theorem.
+
+Conditional statements keep every hypothesis explicit on both sides. `truth-gate.lock.json` records the
+paper sha256, the sha256 of every statement and proof block, the transcription region and the quotes.
+Changing a locked statement, the paper's tex or the quotes needs the author's explicit approval and a new
+lock (a pull request whose title says "new lock"). Never edit `Semantics.lean` or the lock to make the gate
+pass: a mismatch stays red and is reported.
+
+### What is deliberately not locked
+
+The paper lists, under "The remaining declarations in the package", the declarations it does not state as
+theorems: 28 bookkeeping markers whose statement is `True`; one vacuous `... ∨ True`; the three conditional
+lemmas `no_disproof_*` whose statements mention the interface structures themselves; index arithmetic; and
+string-label and tag bookkeeping. `scripts/check_paper.py` checks that this list is complete and that the
+counts in the paper are the counts in the Lean sources. A theorem that the paper adds to Section 3 gets its
+lock entry in the same pull request, or the gate fails.
+
+## What `scripts/verify-lock.sh` rejects
+
+* a missing lock, semantics file or this file; a `paper_claim` that mentions the development's constants or
+  `formal_claim`, or whose text equals the formal statement's text;
+* a correspondence proved by `rfl`/`Iff.rfl`/`id`, or not proved in both directions; a public theorem not
+  obtained via `.mp`;
+* a quote that is not verbatim in the paper and in `Semantics.lean`; a paper hash mismatch;
+* a theorem that Section 3 lists as Lean-checked but has no lock entry (and a lock entry that Section 3
+  does not state);
+* a failing `scripts/check_paper.py` (a `\lean{...}` name that is not a declaration, a wrong count, a stale
+  file table, a reference to `Main.lean` or `EVIDENCE_LEDGER.md`, a wrong `Fields123.field1_string` length);
+* `sorry`, `admit`, `native_decide` or an `axiom` declaration in any tracked Lean file (comments and strings ignored);
+  a failed `lake build`;
+* any public theorem whose `#print axioms` is not a subset of `propext`, `Classical.choice`, `Quot.sound`,
+  or that has `sorryAx`.
+
+There are no skip lists and no `|| true`.
+
+## Approval status
+
+See the `approval` block of `truth-gate.lock.json`. It records the author's approval under his standing rule (quoted there, with the green kernel-certificate and truth-gate run ids). Before that it read `PENDING AUTHOR APPROVAL`; any new lock starts pending until the author's
+approval is recorded there. The kernel certifies only that the Lean development proves the locked,
+independently transcribed statements; whether a transcription is the right reading of the English is the
+author's call.
+
+## Running the gate locally
+
+```
+lake exe cache get
+bash scripts/verify-lock.sh
+```
+
+Reports are written to `truth-gate-report/`.
