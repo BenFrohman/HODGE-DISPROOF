@@ -67,7 +67,7 @@ There are no skip lists and no `|| true`.
 
 ## Approval status
 
-See the `approval` block of `truth-gate.lock.json`. It is `PENDING AUTHOR APPROVAL` until the author's
+See the `approval` block of `truth-gate.lock.json`. It records the author's approval under his standing rule (quoted there, with the green kernel-certificate and truth-gate run ids). Before that it read `PENDING AUTHOR APPROVAL`; any new lock starts pending until the author's
 approval is recorded there. The kernel certifies only that the Lean development proves the locked,
 independently transcribed statements; whether a transcription is the right reading of the English is the
 author's call.
