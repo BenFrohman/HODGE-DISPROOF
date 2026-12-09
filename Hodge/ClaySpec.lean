@@ -36,8 +36,7 @@ def ClayDisproofTerm.toPred (T : ClayDisproofTerm) :
     isGeometricDisproof T.C T.γ_Hdg :=
   ⟨T.γ_isHodge, T.false_of_geometric_miss⟩
 
-/-- The specification is recorded. The term is not. -/
-theorem no_ClayDisproofTerm_supplied : True := trivial
+-- Open status (prose, not a theorem): the specification is recorded; no term is supplied.
 
 end Geometric
 end Hodge

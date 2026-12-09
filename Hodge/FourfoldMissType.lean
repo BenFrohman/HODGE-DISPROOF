@@ -47,8 +47,19 @@ def rational_hodge_conjecture_is_false
   ∃ (X : D.SmoothProjFourfold) (γ : D.HodgeClass X),
     ∀ zs : List (Rat × D.Surface X), surfaceCombination D zeroClass X zs ≠ γ
 
--- Legacy metadata tautology: not a proof of a disproof or of uninhabitedness.
-theorem no_constructor : True := trivial
+/-- The interface alone constructs no miss: there is a filling of `FourfoldData` (one fourfold,
+one surface) and a zero class for which `rational_hodge_conjecture_is_false` is false, because every
+class is the empty rational combination. So no term of that type can be built from the interface
+fields alone. A statement about the interface, not about actual fourfolds. -/
+theorem no_constructor :
+    ∃ (D : FourfoldData) (zeroClass : (X : D.SmoothProjFourfold) → D.HodgeClass X),
+      ¬ rational_hodge_conjecture_is_false D zeroClass := by
+  refine ⟨{ SmoothProjFourfold := Unit, HodgeClass := fun _ => Unit, Surface := fun _ => Unit,
+             cycleClass := fun _ _ => (), HodgeClassAdd := fun _ _ _ => (),
+             HodgeClassSmul := fun _ _ _ => () }, fun _ => (), ?_⟩
+  rintro ⟨X, γ, h⟩
+  cases γ
+  exact h [] rfl
 
 end FourfoldMiss
 end Hodge

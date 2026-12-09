@@ -49,12 +49,21 @@ def ClayDisproofStatement : Prop :=
       B.IsHodgeClass gamma ∧
         ∀ z : B.RationalChowGroup X k, B.geometric_cl X k z = gamma → False
 
-/-- There is no constructor. A future term would have to supply X, smoothness,
-a Hodge class, and a host-specific miss lemma — not a global axiom of False. -/
-theorem ClayDisproofStatement_unfilled : True := trivial
+-- Open status (prose, not a theorem): there is no constructor. A future term would have to supply
+-- X, smoothness, a Hodge class, and a host-specific miss lemma, not a global axiom of False.
 
-/-- `zeroCycle` cannot be passed here: it is not a `ComplexProjectiveVariety`. -/
-theorem gadget_does_not_unify : True := trivial
+/-- No interface-free gadget inhabits the blueprint target uniformly: there is a blueprint (one
+smooth host, every class algebraic) on which `ClayDisproofStatement` is false. In particular the
+sentinel `zeroCycle`, which is not a `ComplexProjectiveVariety`, does not make the target hold for
+every blueprint. This is a statement about the interface, not about actual varieties. -/
+theorem gadget_does_not_unify : ∃ B : BlueprintData, ¬ ClayDisproofStatement B := by
+  refine ⟨{ ComplexProjectiveVariety := Unit, IsSmooth := fun _ => True,
+             RationalChowGroup := fun _ _ => Unit, RationalCohomology := fun _ _ => Unit,
+             IsHodgeClass := fun _ => True, geometric_cl := fun _ _ _ => (),
+             geometric_cl_is_hodge := fun _ _ _ => trivial }, ?_⟩
+  rintro ⟨_, _, _, γ, _, hmiss⟩
+  cases γ
+  exact hmiss () rfl
 
 end ClayBlueprint
 end Hodge

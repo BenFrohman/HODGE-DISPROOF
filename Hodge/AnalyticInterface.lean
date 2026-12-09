@@ -60,7 +60,8 @@ structure AnalyticData where
   /-- Countability of algebraic components of J^k. Different theorem. -/
   AJ_image_countable_union : ComplexManifold → Nat → Prop
 
-theorem analytic_api_is_not_a_miss : True := trivial
+-- Open status (prose, not a theorem): no field of `AnalyticData` supplies a term of
+-- `ClayBlueprint.ClayDisproofStatement`; the rational Hodge conjecture remains OPEN.
 
 end Analytic
 end Hodge

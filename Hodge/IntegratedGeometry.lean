@@ -54,12 +54,22 @@ def ClayHodgeConjectureDisproof
       M.n = 4 ∧ isProjective M ∧ isRationalHodge22 M HT γ ∧ CS.easy_arrow ∧
         ∀ z : CS.CH 2, CS.cl 2 z ≠ γ
 
--- Legacy metadata tautology: not a proof of a disproof or of uninhabitedness.
-theorem ClayHodgeConjectureDisproof_unfilled : True := trivial
+-- Open status (prose, not a theorem): no geometric witness of `ClayHodgeConjectureDisproof`
+-- is supplied; the rational Hodge conjecture remains OPEN.
 
-/-- Hard Lefschetz does not refute a zero cycle-class map. -/
--- Legacy metadata tautology: not a proof of a disproof or of uninhabitedness.
-theorem L_iso_does_not_block_cl_zero : True := trivial
+/-- Hard Lefschetz does not refute a zero cycle-class map: there is a package with an invertible
+`L : H^m → H^{m+2}` (two-sided inverse in every degree) whose cycle-class map is identically the
+zero class and misses a class `γ ≠ 0` of `H^4`. `L` acts on cohomology and `cl` on Chow groups, so
+invertibility of `L` does not force `cl` to be nonzero. A statement about the interface. -/
+theorem L_iso_does_not_block_cl_zero :
+    ∃ (M : SmoothComplexManifold) (HT : HodgeTheory M) (CS : ChowSystem M HT)
+      (L : ∀ m, HT.H m → HT.H (m + 2)) (Linv : ∀ m, HT.H (m + 2) → HT.H m)
+      (zero : ∀ m, HT.H m) (γ : HT.H 4),
+      (∀ m x, Linv m (L m x) = x) ∧ (∀ m y, L m (Linv m y) = y) ∧
+      (∀ k z, CS.cl k z = zero (2 * k)) ∧ γ ≠ zero 4 ∧ ∀ z : CS.CH 2, CS.cl 2 z ≠ γ := by
+  refine ⟨⟨4, Unit⟩, ⟨fun _ => Bool, True, True, True⟩, ⟨True, fun _ => Unit, fun _ _ => false⟩,
+    fun _ b => b, fun _ b => b, fun _ => false, true,
+    fun _ _ => rfl, fun _ _ => rfl, fun _ _ => rfl, Bool.noConfusion, fun _ h => Bool.noConfusion h⟩
 
 end Integrated
 end Hodge

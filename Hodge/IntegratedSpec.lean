@@ -69,8 +69,8 @@ theorem no_disproof_without_projectivity
   rintro ⟨M, _, _, _, _, _, hproj, _⟩
   exact h M hproj
 
--- Legacy metadata tautology: not a proof of a disproof or of uninhabitedness.
-theorem no_term : True := trivial
+-- Open status (prose, not a theorem): no geometric witness of `ClayHodgeConjectureDisproof`
+-- is supplied; the rational Hodge conjecture remains OPEN.
 
 end IntegratedSpec
 end Hodge

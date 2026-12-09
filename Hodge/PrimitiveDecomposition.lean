@@ -39,7 +39,8 @@ def PrimitiveHodgeClass (B : BlueprintData) (X : B.ComplexProjectiveVariety) (k 
     (γ : B.RationalCohomology X k) : Prop :=
   B.IsHodgeClass γ
 
-theorem decomposition_is_not_a_miss : True := trivial
+-- Open status (prose, not a theorem): the Lefschetz decomposition is a reduction to primitive
+-- classes, not a miss term.
 
 end Primitive
 end Hodge

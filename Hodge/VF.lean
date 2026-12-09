@@ -27,8 +27,7 @@ theorem VF_dim : VF.dim = 4 := rfl
 
 theorem VF_name : VF.name = "V(F)" := rfl
 
-/-- Label supplied. Geometric CycleClassData and miss field not supplied. -/
-theorem VF_is_a_label : True := trivial
+-- Status (prose, not a theorem): label supplied; geometric CycleClassData and miss field not supplied.
 
 end Geometric
 end Hodge

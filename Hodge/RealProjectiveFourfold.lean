@@ -65,8 +65,8 @@ theorem no_disproof_without_hodge_classes
   rintro ⟨F, γ, hγ, _⟩
   exact h F γ hγ
 
--- Legacy metadata tautology: not a proof of a disproof or of uninhabitedness.
-theorem not_proved : True := trivial
+-- Open status (prose, not a theorem): `RationalHodgeConjectureIsFalse` is not proved here
+-- for any geometric interpretation; the rational Hodge conjecture remains OPEN.
 
 end RealFourfoldSpec
 end Hodge

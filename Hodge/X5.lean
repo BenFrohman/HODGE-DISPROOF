@@ -35,8 +35,19 @@ theorem X5_dim : X5.dim = 4 := rfl
 
 theorem X5_name : X5.name = "X_5" := rfl
 
-/-- Label supplied. Geometric CycleClassData and miss field not supplied. -/
-theorem X5_is_a_label : True := trivial
+/-- `X5` is only a label: the interface leaves its cycle-class data free. For `k = 2` there is
+`CycleClassData X5 2` satisfying the Hodge statement (`cl = id` on `ℚ`, `Hdg = ℚ`) and there is
+`CycleClassData X5 2` refuting it (`cl = 0`, `Hdg = ℚ`). Neither is the geometric cycle-class map of
+the Fermat quintic fourfold, which is not supplied. -/
+theorem X5_is_a_label :
+    (∃ C : CycleClassData X5 2, C.HodgeConjecture) ∧
+      ∃ C : CycleClassData X5 2, ¬ C.HodgeConjecture := by
+  refine ⟨⟨{ CH := ℚ, H2k := ℚ, cl := LinearMap.id, hdg := ⊤,
+              cl_isHodge := fun _ => Submodule.mem_top }, fun v _ => ⟨v, rfl⟩⟩,
+          ⟨{ CH := ℚ, H2k := ℚ, cl := 0, hdg := ⊤,
+              cl_isHodge := fun _ => Submodule.mem_top }, fun h => ?_⟩⟩
+  obtain ⟨z, hz⟩ := h (Submodule.mem_top : (1 : ℚ) ∈ (⊤ : Submodule ℚ ℚ))
+  simp at hz
 
 /-- Illegal product host is not registered. -/
 def illegalProductPresentation : String :=

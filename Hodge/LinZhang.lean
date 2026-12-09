@@ -29,9 +29,8 @@ structure LinZhangData where
   /-- Literature claim: Corollary 1.2, a named statement, not a Lean proof. -/
   corollary_1_2_rational_Hodge : (p : SplitParams) → SplitHypersurface p → Prop
 
-theorem not_a_miss : True := trivial
-
-theorem not_a_Clay_close_for_all_X : True := trivial
+-- Literature status (prose, not theorems): Lin-Zhang's family is a positive family (Hodge is
+-- claimed to hold on it), so it is not a miss; and Hodge on one family is not Hodge for all X.
 
 end LinZhang
 end Hodge
