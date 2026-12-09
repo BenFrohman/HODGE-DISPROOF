@@ -33,4 +33,6 @@ lean_lib Hodge where
     `Hodge.FourfoldMissType, `Hodge.RealProjectiveFourfold, `Hodge.SchemeSpec,
     `Hodge.ProjectiveFourfoldSpace, `Hodge.SchemaRegression,
     -- former native_decide modules, now decide +kernel
-    `Hodge.X5, `Hodge.Lexicon, `Hodge.Fields123]
+    `Hodge.X5, `Hodge.Lexicon, `Hodge.Fields123,
+    -- Truth Gate lock for the paper (see TRUTH_GATE.md)
+    `Hodge.Semantics]

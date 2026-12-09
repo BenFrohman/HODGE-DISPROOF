@@ -1,0 +1,78 @@
+# Copyright (c) 2026 Benjamin Stanley Frohman. Licensed under Apache-2.0.
+name: Paper CI
+
+# Builds the paper PDF from its tex source with Tectonic (XeTeX). Fails on any LaTeX error, any undefined
+# reference or citation, and any failure of scripts/check_paper.py. Uploads the PDF and its sha256.
+# There is no `|| true` and no skip list.
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  paper:
+    name: Build PDF (Tectonic) and run paper checks
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      SOURCE_DATE_EPOCH: "1796802000"
+      PAPER: HODGE_DISPROOF_Technical_Monograph_2026
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Install poppler (pdfinfo / pdftotext)
+        run: sudo apt-get update && sudo apt-get install -y poppler-utils
+
+      - name: Set up Tectonic
+        uses: wtfjoke/setup-tectonic@v3
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Build paper
+        working-directory: paper
+        run: tectonic -k --keep-logs --print "$PAPER.tex"
+
+      - name: Fail on LaTeX errors, undefined references or reruns
+        working-directory: paper
+        run: |
+          test -s "$PAPER.log"
+          if grep -nE '^!' "$PAPER.log"; then echo "::error::LaTeX errors found"; exit 1; fi
+          if grep -nE '(Reference|Citation) .* undefined|There were undefined|Label\(s\) may have changed|Rerun to get' "$PAPER.log"; then
+            echo "::error::Undefined references/citations or unstable labels"; exit 1
+          fi
+
+      - name: Run paper checks (names, counts and file table against the Lean sources)
+        run: python3 scripts/check_paper.py
+
+      - name: Sanity-check the PDF text
+        working-directory: paper
+        run: |
+          pdfinfo "$PAPER.pdf"
+          pdftotext "$PAPER.pdf" out.txt
+          grep -q "CC BY 4.0" out.txt
+          grep -q "OPEN" out.txt
+          if grep -q "Main.lean" out.txt; then echo "::error::PDF mentions Main.lean"; exit 1; fi
+          if grep -q "EVIDENCE_LEDGER" out.txt; then echo "::error::PDF mentions EVIDENCE_LEDGER"; exit 1; fi
+          rm out.txt
+
+      - name: Record hashes
+        run: |
+          mkdir -p paper-out
+          cp "paper/$PAPER.pdf" paper-out/
+          cp "paper/$PAPER.tex" paper-out/
+          cd paper-out
+          sha256sum "$PAPER.pdf" "$PAPER.tex" | tee SHA256SUMS.txt
+          echo "commit: $GITHUB_SHA" | tee -a SHA256SUMS.txt
+
+      - name: Upload PDF
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: hodge-disproof-paper-pdf
+          path: paper-out/
+          if-no-files-found: error
