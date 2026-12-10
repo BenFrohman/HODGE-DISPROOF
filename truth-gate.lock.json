@@ -5,7 +5,7 @@
   "semantics": "Hodge/Semantics.lean",
   "approval": {
     "status": "PENDING AUTHOR APPROVAL",
-    "note": "Every paper_claim transcription awaits the author's sign-off (TRUTH_GATE.md). This lock has nine entries (gadget, cl_easy_arrow, easy_arrow_converse, low_dim, l_iso_cl_zero, no_uniform_miss_term, filter_rat, x5_label, thom_sebastiani) that replace former True markers; cl_easy_arrow now locks the linear algebra F^k ∩ conj(F^k) = H^{k,k} in weight 2k instead of an assumed interface field, and cor12_blocks_miss (a restatement of a cited corollary) was removed. The paper is re-pinned. The kernel certifies only that the Lean development inhabits the locked, independently transcribed statements."
+    "note": "Every paper_claim transcription awaits the author's sign-off (TRUTH_GATE.md). This lock has nine entries (gadget, cl_easy_arrow, easy_arrow_converse, low_dim, l_iso_cl_zero, no_uniform_miss_term, filter_rat, x5_label, thom_sebastiani) that replace former True markers; cl_easy_arrow now locks the linear algebra F^k ∩ conj(F^k) = H^{k,k} in weight 2k instead of an assumed interface field, and cor12_blocks_miss (a restatement of a cited corollary) was removed. The paper is re-pinned. The kernel certifies only that the Lean development inhabits the locked, independently transcribed statements. This revision adds three entries (h0_components, exp_germs, sl2_lefschetz) that lock the parts of the three named hypotheses of low_dim that Mathlib can state; the hypotheses themselves are not proved, and the paper is re-pinned."
   },
   "standard_axioms": [
     "propext",
@@ -14,10 +14,10 @@
   ],
   "paper": {
     "path": "paper/HODGE_DISPROOF_Technical_Monograph_2026.tex",
-    "sha256": "4702ddf5c8b3a846b61d1fb0d22017a57fbe049bd18c50397d9dcc19f17ed83a",
+    "sha256": "faf75ba1fc73c4d9e4de6d218c850077f5ec1aa841530fc72102acf79c55b87b",
     "section": "Section 3 (What Is Lean-Checked), The formal theorem statements"
   },
-  "transcriptionRegionSha256": "9256f44c20f701b6db5b6b458e319c54a71391a72fd996cdb6ad60ee25495ad3",
+  "transcriptionRegionSha256": "b9be0245665112ddbb4b633964c24ade5c2ba6cf2a47d8de7fd26742879277c9",
   "entries": [
     {
       "id": "algebraic_le_hodge",
@@ -261,6 +261,42 @@
       "formalClaimSha256": "8396270cccb7551d0dfd17d7b89f08d4b004027f7604061a5cfc87e380476fd5",
       "correspondenceSha256": "ead2264fa02a936953e7018f514fe080ee4629c18f7cf724e7abfe53ef2c776a",
       "publicTheoremSha256": "6ab8d1bd645801e7cb5fe1e3fb34731c574d849bb74ed5e30cf2afa06942f2f1"
+    },
+    {
+      "id": "h0_components",
+      "leanTheorem": "Hodge.LowDimensionCores.locallyConstant_eq_sum_components",
+      "publicTheorem": "Hodge.Semantics.h0_components_locked",
+      "quotes": [
+        "Let $X$ be a compact, locally connected topological space and $f\\colon X\\to\\mathbb{Q}$ a locally constant function. Then there is a finite set $S\\subseteq X$ of points lying in pairwise distinct connected components, such that the components $C(y)$, $y\\in S$, cover $X$ and $f=\\sum_{y\\in S}f(y)\\,\\mathbf{1}_{C(y)}$, where $\\mathbf{1}_C$ is the indicator function of $C$."
+      ],
+      "paperClaimSha256": "606eb4707a94b0f95fbd8e1ea6b7dcaa10cc0264b726aae40878ba11090aab78",
+      "formalClaimSha256": "43fbd02fce00afbdc1017b8900d0b09ff11ad588b8fc89bd36f204c7de365aad",
+      "correspondenceSha256": "41f73810f34b79281bff55b5e454610a2daf3802599493937a7fde7c41105216",
+      "publicTheoremSha256": "8815b80aa42f86c6a6ef59082a02b10c3810818a9800a5216eb8bd31a3321312"
+    },
+    {
+      "id": "exp_germs",
+      "leanTheorem": "Hodge.LowDimensionCores.exp_surjective_on_nonvanishing_germs",
+      "publicTheorem": "Hodge.Semantics.exp_germs_locked",
+      "quotes": [
+        "Let $E$ be a normed space over $\\mathbb{C}$, $z_0\\in E$, and $g\\colon E\\to\\mathbb{C}$ analytic at $z_0$ with $g(z_0)\\neq0$. Then there is $h\\colon E\\to\\mathbb{C}$, analytic at $z_0$, with $\\exp(h(z))=g(z)$ for all $z$ in a neighbourhood of $z_0$."
+      ],
+      "paperClaimSha256": "45712f5e6a0ce00d419efba5f1f0137549ebc9217f3712043eb69f2cc4f6fbaf",
+      "formalClaimSha256": "e5c1d4296a0062d745052f718e69ece5141f35b75fccc7cbda8d3c38837185a6",
+      "correspondenceSha256": "9ae70cffb91d5278e4835b3e5c8be674c0b4a2f1f16007b053caa6e285ab9e8e",
+      "publicTheoremSha256": "1dc2d08dd94795015850939616f47081a1c574c5bbd197d7348dbc01c8df2e82"
+    },
+    {
+      "id": "sl2_lefschetz",
+      "leanTheorem": "Hodge.LowDimensionCores.hard_lefschetz_of_sl2",
+      "publicTheorem": "Hodge.Semantics.sl2_lefschetz_locked",
+      "quotes": [
+        "Let $K$ be a field of characteristic $0$, $V$ a finite-dimensional $K$-vector space, and $H,L,\\Lambda$ linear endomorphisms of $V$ with $HL-LH=2L$, $H\\Lambda-\\Lambda H=-2\\Lambda$ and $L\\Lambda-\\Lambda L=H$. For $\\mu\\in K$ let $V_\\mu=\\{v\\in V: Hv=\\mu v\\}$. Then for every $k\\in\\mathbb{N}$ the map $L^k$ sends $V_{-k}$ into $V_k$, and this map $V_{-k}\\to V_k$ is bijective."
+      ],
+      "paperClaimSha256": "782d9a52fc641b7fb127c6a306a0108bac3f5da89abdf71d9e7d7e553b3b1c5b",
+      "formalClaimSha256": "c474a00f0b93466443dda20bcc41692a0843a28b00dd76c78f92d67850255e1a",
+      "correspondenceSha256": "c3794bbda530b039006e3e87b5ad4a2e8befdc142e3a62560e7df001132e7524",
+      "publicTheoremSha256": "764ba2b8aa5aa416682b7ec4867abab01d1f11e60cdd08daad4671c5782fbd01"
     }
   ],
   "priorApproval": {
