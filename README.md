@@ -38,7 +38,7 @@ It is **not** a Clay close. The rational Hodge conjecture remains **open**.
 | `Hodge/GeometricHost.lean` | named fourfolds as labels |
 | `Hodge/GeometricDictionary.lean` | Z/V/N/cl → Chow/Betti/OffDiag/cl_X |
 | `Hodge/ClayStructure.lean` | typeclass gate; no gadget instance |
-| `Hodge/ClaySpec.lean` | `ClayDisproofTerm`: no inhabitant is supplied |
+| `Hodge/ClaySpec.lean` | `ClayDisproofTerm`: inhabited by labelled rational data (`clayDisproofTerm_interface_inhabited`), so it is not uninhabited; that inhabitant is not a counterexample, and no term with the geometric cycle-class map of a variety is supplied |
 | `Hodge/ClayBlueprint.lean` | Clay Σ-sentence over the explicit structure `BlueprintData` (its fields are hypotheses, not axioms); no miss axiom |
 
 ## No `True` statements
@@ -49,9 +49,11 @@ The three named hypotheses of `low_dimension_is_not_a_counterexample_host` (Hodg
 
 Open status (prose, not theorems): no term of any counterexample target in this repository (`ClayDisproofStatement`, `ClayFourfoldNegation`, `ClayHodgeConjectureDisproof`, `RationalHodgeConjectureIsFalse`, `ClayFourfoldDisproofOnSchemes`, or `ClayDisproof` with the geometric cycle-class map of a variety) is supplied. The analytic interface, the Lefschetz index identities, the primitive decomposition and the period interface construct no such term. There is no global closure of the fourfold case and no miss axiom. The Lin-Zhang family is a positive family; outside it the fourfold case is open. The Noether-Lefschetz theorem is cited from the literature and is not formalized here. The rational Hodge conjecture remains **open**.
 
+`ClayDisproofTerm` is not uninhabited (proved, not conditional): `Hodge.InterfaceObstructions.clayDisproofTerm_interface_inhabited : Nonempty Geometric.ClayDisproofTerm` builds a term from the label P4 in degree 2 with `CH = H2k = ℚ`, `hdg = ⊤`, `cl = 0` and `γ = 1` (lock entry `clay_term`, PENDING AUTHOR APPROVAL). That term is not a counterexample: no field of `CycleClassData` ties it to the Chow group, the cohomology, the Hodge classes or the cycle-class map of the variety the label names, so the structure does not faithfully encode a counterexample to the Hodge conjecture. A faithful encoding needs those geometric objects, which Mathlib 4.22 does not provide; with them, proving the type empty would be the Hodge conjecture itself, which remains open.
+
 ## Paper PDF
 
-The current PDF of the paper is the official artifact of the Paper CI workflow (`hodge-disproof-paper-pdf`), built from `paper/HODGE_DISPROOF_Technical_Monograph_2026.tex` with Tectonic. The superseded edition of October 25, 2026 (the "31-Module" title; its DOI is recorded in `paper/archive/README.md`) is kept for the record in `paper/archive/`; see `paper/archive/README.md`.
+`paper/HODGE_DISPROOF_Technical_Monograph_2026.pdf` is the official artifact (`hodge-disproof-paper-pdf`) of a successful run of the Paper CI workflow, which builds `paper/HODGE_DISPROOF_Technical_Monograph_2026.tex` with Tectonic and `paper/frohman-paper.sty`; it is committed byte for byte, not built by hand. The paper's version DOI is [10.5281/zenodo.25010711](https://doi.org/10.5281/zenodo.25010711) (reserved for the Zenodo version in preparation). The superseded edition of October 25, 2026, with the old "31-Module" title and its old DOI, is kept for the record in `paper/archive/` (see `paper/archive/README.md`).
 
 ## Docs
 

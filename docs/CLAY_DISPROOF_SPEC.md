@@ -4,7 +4,7 @@
 **Author:** Benjamin Stanley Frohman (@BenFrohman)
 **Date:** 23 September 2026
 **License:** Apache-2.0
-**Status:** specification. Not inhabited. Clay Hodge remains **open**.
+**Status:** specification. No geometric inhabitant is supplied. Clay Hodge remains **open**.
 
 To close the actual Hodge conjecture, a proof term must inhabit the
 geometric negation. The term is the nested Σ-tuple
@@ -51,7 +51,14 @@ This lemma cannot evaluate by δ-reduction to a numeral (`0 = 1`, `2n = 5`).
 `isHodgeDisproof` / `HodgeDisproof` on `Datum` is the *shape* of the pack.
 `zeroCycleDisproof` inhabits that shape with `cl = 0` and `γ = 1`.
 `Clay_Disproof_Term` is the same shape with the geometric constraints
-above. No inhabitant is supplied.
+above. No inhabitant with those geometric constraints is supplied. The Lean
+structure `Hodge.Geometric.ClayDisproofTerm` does not enforce them: it is
+inhabited by labelled rational data
+(`Hodge.InterfaceObstructions.clayDisproofTerm_interface_inhabited`), and the
+Σ-target `Hodge.Geometric.ClayDisproof` is inhabited the same way
+(`abstractClayDisproof_interface_inhabited`). Neither inhabitant is a
+counterexample.
 
-See `Hodge/GeometricHost.lean` (`ClayDisproof`, uninhabited) and
+See `Hodge/GeometricHost.lean`, `Hodge/ClaySpec.lean`,
+`Hodge/InterfaceObstructions.lean` and
 `papers/PREPRINT.md`.

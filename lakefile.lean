@@ -23,7 +23,7 @@ require mathlib from git
 -- The legacy repository as a whole is not claimed to build.
 @[default_target]
 lean_lib Hodge where
-  roots := #[`Hodge.Basic, `Hodge.Disproof, `Hodge.GeometricHost,
+  roots := #[`Hodge.Basic, `Hodge.Disproof, `Hodge.GeometricHost, `Hodge.ClaySpec,
     `Hodge.InterfaceObstructions,
     -- interface modules whose former global axioms are now structure fields
     `Hodge.AnalyticInterface, `Hodge.ClayBlueprint, `Hodge.ConjugateFiltration,

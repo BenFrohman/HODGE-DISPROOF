@@ -19,7 +19,7 @@ would pass anything. That is forbidden.
 ## The lock
 
 `Hodge/Semantics.lean` holds, **for every theorem that Section 3 of the paper states as Lean-checked**
-(11 entries, one per theorem, listed in `truth-gate.lock.json`):
+(one entry per theorem, listed in `truth-gate.lock.json`):
 
 * `paper_claim_<id>`: an independent transcription of the quoted statement. Its doc comment carries the
   quote(s) verbatim from `paper/HODGE_DISPROOF_Technical_Monograph_2026.tex`, the paper path and its sha256,
@@ -84,7 +84,10 @@ See the `approval` block of `truth-gate.lock.json`. The lock was regenerated whe
 until the author signs off on the transcriptions. The approval recorded for the previous lock (11 entries, under
 the author's standing rule) is kept, unchanged, in its `priorApproval` block; it does not cover the new lock.
 The kernel certifies only that the Lean development proves the locked, independently transcribed statements;
-whether a transcription is the right reading of the English is the author's call.
+whether a transcription is the right reading of the English is the author's call. The entry `clay_term`
+(`Hodge.InterfaceObstructions.clayDisproofTerm_interface_inhabited`: the structure `ClayDisproofTerm` is
+inhabited by labelled rational data, so it is not uninhabited and its inhabitant is not a counterexample) was
+added later and is also PENDING AUTHOR APPROVAL.
 
 ## Running the gate locally
 

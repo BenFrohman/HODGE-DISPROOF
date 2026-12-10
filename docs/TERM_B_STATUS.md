@@ -12,7 +12,10 @@ or, on a geometric fourfold,
     ⟨ X, γ, λ Z_s a. γ ≠ ∑_{z ∈ Z_s} a_z cl_X(z) ⟩
 
 Lean: `Hodge.Geometric.ClayDisproofTerm` in `Hodge/ClaySpec.lean`.
-That structure is a type. It has no constructor term.
+That structure is inhabited by labelled rational data that is not geometric
+(`Hodge.InterfaceObstructions.clayDisproofTerm_interface_inhabited`), so an
+inhabitant is not a counterexample. No term with the geometric cycle-class map
+of the fourfold below is written.
 
 ## Fields
 

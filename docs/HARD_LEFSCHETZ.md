@@ -18,7 +18,7 @@ Lefschetz decomposition: `H^m ≃ ⊕_r L^r P^{m-2r}`.
 
 Consequences that are already theorems:
 
-- Hodge in dimension `≤ 3` (Lefschetz (1,1) plus duality via Hard Lefschetz).
+- Hodge in dimension `≤ 3` (Hodge in degree 0, Lefschetz (1,1) in degree 1, and hard Lefschetz with Lefschetz (1,1), point classes and vanishing in degrees `k ≥ n - 1`). In this repository these three inputs are named hypotheses of `low_dimension_is_not_a_counterexample_host`, not theorems.
 - On many hypersurfaces, Hodge reduces to *primitive* classes of middle degree.
 
 What this does not do:

@@ -6,6 +6,7 @@ Authors: Benjamin Stanley Frohman
 
 import Mathlib.Tactic.Ring
 import Hodge.GeometricHost
+import Hodge.ClaySpec
 
 /-!
 # Abstract-interface obstructions (not geometric counterexamples)
@@ -44,6 +45,16 @@ theorem labelledP4_has_abstract_miss :
 by arbitrary labelled data. This is interface insufficiency, not Hodge being false. -/
 theorem abstractClayDisproof_interface_inhabited : Geometric.ClayDisproof :=
   ⟨P4, 2, labelledP4ZeroMapData, (1 : ℚ), labelledP4_has_abstract_miss⟩
+
+/-- `Geometric.ClayDisproofTerm` (`Hodge/ClaySpec.lean`) is inhabited: the labelled P4 data above,
+in degree 2, with the class `1`, fills every field. So the structure is not uninhabited, and an
+inhabitant is not a counterexample to the Hodge conjecture: no field of `CycleClassData` ties
+`CH`, `H2k`, `hdg` or `cl` to the Chow group, the cohomology, the Hodge classes or the cycle-class
+map of the variety the label names. This is interface insufficiency, not Hodge being false. -/
+theorem clayDisproofTerm_interface_inhabited : Nonempty Geometric.ClayDisproofTerm :=
+  ⟨{ X := P4, k := 2, C := labelledP4ZeroMapData, γ_Hdg := (1 : ℚ),
+     γ_isHodge := labelledP4_has_abstract_miss.1,
+     false_of_geometric_miss := labelledP4_has_abstract_miss.2 }⟩
 
 /-- The integer parity obstruction disappears after passing to rational coefficients. -/
 theorem rational_two_mul_surjective : Function.Surjective (fun q : ℚ => q * 2) := by
