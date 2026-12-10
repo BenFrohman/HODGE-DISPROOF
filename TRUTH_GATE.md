@@ -93,6 +93,19 @@ only that the Lean development proves the locked, independently transcribed stat
 a transcription says what the author meant. The rational Hodge conjecture remains open. A change to a locked
 statement needs the author's explicit approval again and a new lock.
 
+### Pending entries (graded Weil interface)
+
+The ten entries `weil_ch0`, `weil_cl_comm`, `weil_dim_le_three`, `weil_low_dim_empty`, `weil_min_bounds`,
+`weil_fourfold_model`, `weil_dim4_not_forced`, `weil_sharp_threshold`, `weil_zero_alg` and `weil_hyperplane_alg`
+(theorems of `Hodge/WeilInterface.lean`; paper Section 3, "Sharp Threshold of the Graded Weil Interface") were added
+after that sign-off and are **PENDING AUTHOR APPROVAL** (`approval` field of each entry and the `pendingApproval` block
+of the lock). Their `paper_claim`s quantify over the paper-side structure `WeilDatum`, written from the paper's
+definition inside the transcription region; the correspondences read `GradedCycleData` into `WeilDatum` and back.
+They are theorems about the interface only: its four fields `hodge_deg0`, `lefschetz_1_1`, `lefschetz_inv_le_one` and
+`hard_lefschetz` are hypotheses, the model `fakeCycleData` is non-geometric (not a variety, not a counterexample, not an
+inhabitant of `ClayDisproofTerm`), and the Hodge conjecture remains open. `scripts/verify-lock.sh` prints the approval
+status of every entry and rejects any entry whose status is hand-set to `VERIFIED`.
+
 ## Running the gate locally
 
 ```
