@@ -108,6 +108,13 @@ They are theorems about the interface only: its four fields `hodge_deg0`, `lefsc
 inhabitant of `ClayDisproofTerm`), and the Hodge conjecture remains open. `scripts/verify-lock.sh` prints the approval
 status of every entry and rejects any entry whose status is hand-set to `VERIFIED`.
 
+### Pending entries (Bloch–Srinivas factorization field)
+
+The four entries `bs_fourfold`, `bs_no_data`, `bs_surviving` and `bs_nonempty` (theorems of `Hodge/BlochSrinivas.lean`;
+paper Section 3, "The Bloch–Srinivas Factorization Field") are **PENDING AUTHOR APPROVAL**. Their `paper_claim`s
+quantify over the paper-side structures `WeilDatum` and `WeilBSData`. The field `bloch_srinivas_decomp` (paper: condition
+(BS)) is assumed, not proved.
+
 ## Running the gate locally
 
 ```

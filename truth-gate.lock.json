@@ -25,10 +25,10 @@
   ],
   "paper": {
     "path": "paper/HODGE_DISPROOF_Technical_Monograph_2026.tex",
-    "sha256": "967c623e6e0ab9d477058e025aa8974d085a4a496d6b565c295d9d80dfa5d9ba",
+    "sha256": "016982b4561fbdd466274aebe2a0217b8d328a148923d878b34a588f152640e6",
     "section": "Section 3 (What Is Lean-Checked), The formal theorem statements"
   },
-  "transcriptionRegionSha256": "84501a01ed839955e714e23107e42fffdf02088e4c575e190d741453ee7fdcd7",
+  "transcriptionRegionSha256": "bc26f5002107504ec882d07a1010683c07a8bec163605ebdda3430a3b2c5df54",
   "entries": [
     {
       "id": "algebraic_le_hodge",
@@ -585,6 +585,74 @@
       "formalClaimSha256": "312fe9fc935ed419462301cccff159e322a92c47ae9c6de656cfca7b50a44595",
       "correspondenceSha256": "de521239ee3044fd110328a372fb6b9e989aae9eff1e9b6a7a80dabdc18c8f81",
       "publicTheoremSha256": "87cf6d96bae18695cafbe402606b88c66eb88e30a93928a092a1ec677f058bf7"
+    },
+    {
+      "id": "bs_fourfold",
+      "approval": {
+        "status": "PENDING AUTHOR APPROVAL",
+        "evidence": "none yet: added after the 2026-12-10 10:38 CT sign-off, which covered only the 24 earlier entries"
+      },
+      "leanTheorem": "Hodge.Interface.hodge_fourfold_of_trivial_ch0",
+      "publicTheorem": "Hodge.Semantics.bs_fourfold_locked",
+      "quotes": [
+        "A Bloch--Srinivas datum on a graded Weil datum $D$ of dimension $n$ consists of $\\mathbb{Q}$-vector spaces $P^k$ and $Q^k$ ($k\\in\\mathbb{N}$, in Lean's lowest universe) with linear maps $P^k\\to Q^k$, a linear map $\\deg\\colon\\mathrm{CH}^n\\to\\mathbb{Q}$ with $\\deg(z)$ equal to the image of $\\cl_n(z)$ under $H^n\\cong\\mathbb{Q}$, a class $\\Delta\\in P^n$, and linear maps $a_k\\colon P^n\\to\\mathrm{Hom}(H^k,H^k)$ with $a_k(\\Delta)$ the identity, satisfying the assumed condition (BS): if $\\deg$ is injective then for every $k$ with $1\\le k\\le n$ there are a graded Weil datum $E$ of some dimension $m<n$ and linear maps $p_*\\colon\\mathrm{CH}^{k-1}_E\\to\\mathrm{CH}^k$, $p_*\\colon H^{k-1}_E\\to H^k$ and $p^*\\colon H^k\\to H^{k-1}_E$ with $\\cl_k\\circ p_*=p_*\\circ\\cl^E_{k-1}$, $p^*(\\Hdg^k)\\subseteq\\Hdg^{k-1}_E$ and $p_*\\circ p^*=a_k(\\Delta)$.",
+        "Assuming the Bloch--Srinivas factorization condition (BS): for every graded Weil datum of dimension $4$ with a Bloch--Srinivas datum whose map $\\deg$ is injective, every $\\gamma\\in\\Hdg^2$ equals $\\cl_2(z)$ for some $z$."
+      ],
+      "paperClaimSha256": "f972ad00a2725c5ff16b0f044b91a941d57b3c5b58e3036b6b1e073f3a76995a",
+      "formalClaimSha256": "73ddcdb9bc4b35c04df1f88da650471054b6e9415990f016cad3472a3b90d483",
+      "correspondenceSha256": "b4b9cffdf5a8093ba6aa054f43a93d0c7f59471ecf33b04bcdc5f0538cadfc91",
+      "publicTheoremSha256": "267eb381a35e6a25ea4160ec70103f11d61ae61c5f163a51ed41c77ba7504f99"
+    },
+    {
+      "id": "bs_no_data",
+      "approval": {
+        "status": "PENDING AUTHOR APPROVAL",
+        "evidence": "none yet: added after the 2026-12-10 10:38 CT sign-off, which covered only the 24 earlier entries"
+      },
+      "leanTheorem": "Hodge.Interface.no_bloch_srinivas_of_missed_class",
+      "publicTheorem": "Hodge.Semantics.bs_no_data_locked",
+      "quotes": [
+        "A Bloch--Srinivas datum on a graded Weil datum $D$ of dimension $n$ consists of $\\mathbb{Q}$-vector spaces $P^k$ and $Q^k$ ($k\\in\\mathbb{N}$, in Lean's lowest universe) with linear maps $P^k\\to Q^k$, a linear map $\\deg\\colon\\mathrm{CH}^n\\to\\mathbb{Q}$ with $\\deg(z)$ equal to the image of $\\cl_n(z)$ under $H^n\\cong\\mathbb{Q}$, a class $\\Delta\\in P^n$, and linear maps $a_k\\colon P^n\\to\\mathrm{Hom}(H^k,H^k)$ with $a_k(\\Delta)$ the identity, satisfying the assumed condition (BS): if $\\deg$ is injective then for every $k$ with $1\\le k\\le n$ there are a graded Weil datum $E$ of some dimension $m<n$ and linear maps $p_*\\colon\\mathrm{CH}^{k-1}_E\\to\\mathrm{CH}^k$, $p_*\\colon H^{k-1}_E\\to H^k$ and $p^*\\colon H^k\\to H^{k-1}_E$ with $\\cl_k\\circ p_*=p_*\\circ\\cl^E_{k-1}$, $p^*(\\Hdg^k)\\subseteq\\Hdg^{k-1}_E$ and $p_*\\circ p^*=a_k(\\Delta)$.",
+        "A graded Weil datum of dimension $4$ for which $z\\mapsto(\\text{image of }\\cl_4(z)\\text{ under }H^4\\cong\\mathbb{Q})$ is injective and which has a class $\\gamma\\in\\Hdg^2$ with $\\cl_2(z)\\neq\\gamma$ for all $z$ carries no Bloch--Srinivas datum."
+      ],
+      "paperClaimSha256": "fb6fae9da1c6b14a276794547876532b04760ec2bbf24d53ecb3f90973c77641",
+      "formalClaimSha256": "22798d2a4557dd43229ccfeb3fa27af75f7264a929cb2004655f1cfc00bee0fc",
+      "correspondenceSha256": "04f2e54e6d1b6b98331fcd9cf7bdb5d52db763df7b63d722b8733432ce1c4d81",
+      "publicTheoremSha256": "4171de6e0ae4df68864ced46d9e12ed7a4bb73b8445a3438d1f342131e966731"
+    },
+    {
+      "id": "bs_surviving",
+      "approval": {
+        "status": "PENDING AUTHOR APPROVAL",
+        "evidence": "none yet: added after the 2026-12-10 10:38 CT sign-off, which covered only the 24 earlier entries"
+      },
+      "leanTheorem": "Hodge.Interface.surviving_fourfold_has_nontrivial_ch0",
+      "publicTheorem": "Hodge.Semantics.bs_surviving_locked",
+      "quotes": [
+        "A Bloch--Srinivas datum on a graded Weil datum $D$ of dimension $n$ consists of $\\mathbb{Q}$-vector spaces $P^k$ and $Q^k$ ($k\\in\\mathbb{N}$, in Lean's lowest universe) with linear maps $P^k\\to Q^k$, a linear map $\\deg\\colon\\mathrm{CH}^n\\to\\mathbb{Q}$ with $\\deg(z)$ equal to the image of $\\cl_n(z)$ under $H^n\\cong\\mathbb{Q}$, a class $\\Delta\\in P^n$, and linear maps $a_k\\colon P^n\\to\\mathrm{Hom}(H^k,H^k)$ with $a_k(\\Delta)$ the identity, satisfying the assumed condition (BS): if $\\deg$ is injective then for every $k$ with $1\\le k\\le n$ there are a graded Weil datum $E$ of some dimension $m<n$ and linear maps $p_*\\colon\\mathrm{CH}^{k-1}_E\\to\\mathrm{CH}^k$, $p_*\\colon H^{k-1}_E\\to H^k$ and $p^*\\colon H^k\\to H^{k-1}_E$ with $\\cl_k\\circ p_*=p_*\\circ\\cl^E_{k-1}$, $p^*(\\Hdg^k)\\subseteq\\Hdg^{k-1}_E$ and $p_*\\circ p^*=a_k(\\Delta)$.",
+        "If a graded Weil datum of dimension $4$ has a class $\\gamma\\in\\Hdg^2$ with $\\cl_2(z)\\neq\\gamma$ for all $z$, then for every Bloch--Srinivas datum on it the map $\\deg$ is not injective."
+      ],
+      "paperClaimSha256": "1d6a17e402bbd884e4899e3dfe49ba8cccea7dfe4c3cba98b7025cdbc1947596",
+      "formalClaimSha256": "70705aed6aa76bea7f4f4d4d93a6b710d399ce9a16c717184ad1ec70284c673f",
+      "correspondenceSha256": "608b6248365c5b0f6ee50167fdfa95650f0d43f9043715c585b1fe65eb8c51ff",
+      "publicTheoremSha256": "a797c2d27b8c026d8a4171eb777551553e0bc0b054a1905d838e5cdf04aa8568"
+    },
+    {
+      "id": "bs_nonempty",
+      "approval": {
+        "status": "PENDING AUTHOR APPROVAL",
+        "evidence": "none yet: added after the 2026-12-10 10:38 CT sign-off, which covered only the 24 earlier entries"
+      },
+      "leanTheorem": "Hodge.Interface.blochSrinivasData_nonempty_example",
+      "publicTheorem": "Hodge.Semantics.bs_nonempty_locked",
+      "quotes": [
+        "A Bloch--Srinivas datum on a graded Weil datum $D$ of dimension $n$ consists of $\\mathbb{Q}$-vector spaces $P^k$ and $Q^k$ ($k\\in\\mathbb{N}$, in Lean's lowest universe) with linear maps $P^k\\to Q^k$, a linear map $\\deg\\colon\\mathrm{CH}^n\\to\\mathbb{Q}$ with $\\deg(z)$ equal to the image of $\\cl_n(z)$ under $H^n\\cong\\mathbb{Q}$, a class $\\Delta\\in P^n$, and linear maps $a_k\\colon P^n\\to\\mathrm{Hom}(H^k,H^k)$ with $a_k(\\Delta)$ the identity, satisfying the assumed condition (BS): if $\\deg$ is injective then for every $k$ with $1\\le k\\le n$ there are a graded Weil datum $E$ of some dimension $m<n$ and linear maps $p_*\\colon\\mathrm{CH}^{k-1}_E\\to\\mathrm{CH}^k$, $p_*\\colon H^{k-1}_E\\to H^k$ and $p^*\\colon H^k\\to H^{k-1}_E$ with $\\cl_k\\circ p_*=p_*\\circ\\cl^E_{k-1}$, $p^*(\\Hdg^k)\\subseteq\\Hdg^{k-1}_E$ and $p_*\\circ p^*=a_k(\\Delta)$.",
+        "There are a graded Weil datum and a Bloch--Srinivas datum on it whose map $\\deg$ is injective."
+      ],
+      "paperClaimSha256": "1f34d5a03e7a28651d81a883b4c9e961e106daca3bb4ea805bac49ae62e45d99",
+      "formalClaimSha256": "c39972d742e3171f6319dea3707d887d544d3f7dc03020eb498fece1c373e26b",
+      "correspondenceSha256": "4df7263db31be69a5015d94b7be4a46174548123fc75d7e6063b70ea4d12a522",
+      "publicTheoremSha256": "33a722e1b182674245d1a3aff96324b9d90738eca8721cfde402d7c52f10df2c"
     }
   ],
   "priorApproval": {
