@@ -3,7 +3,7 @@
 **Author:** Benjamin Stanley Frohman
 **Copyright:** © 2026 Benjamin Stanley Frohman
 **License:** Apache-2.0
-**Status:** implication written; premise uninhabited; ¬HC not obtained.
+**Status:** implication written; no geometric premise (term of CE) supplied; ¬HC not obtained.
 
 ---
 

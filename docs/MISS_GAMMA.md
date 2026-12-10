@@ -3,7 +3,7 @@
 **Author:** Benjamin Stanley Frohman  
 **Copyright:** © 2026 Benjamin Stanley Frohman  
 **License:** Apache-2.0  
-**Status:** definition + closed negative theorems. Field 3 of CE uninhabited.
+**Status:** definition + closed negative theorems. No geometric field 3 of CE is supplied.
 
 ---
 

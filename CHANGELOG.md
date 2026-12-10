@@ -8,7 +8,12 @@ Author: Benjamin Stanley Frohman (@BenFrohman). Apache-2.0.
 - Analytic interface, conjugate filtration, Hard Lefschetz, primitive (2,2)
   fourfold case.
 - Local trichotomy note promoted to `docs/TRICHOTOMY.md`.
-- `ClayHodgeConjectureDisproof` remains uninhabited.
+- `ClayHodgeConjectureDisproof` (both definitions, `Hodge/IntegratedGeometry.lean` and
+  `Hodge/IntegratedSpec.lean`) is parameterized by a projectivity predicate and a rational-(2,2)
+  predicate, and nothing ties its carriers to geometry. No theorem proves it empty for every choice
+  of these predicates. `no_disproof_without_projectivity` proves it empty when the projectivity
+  predicate holds of no manifold; with a predicate that holds of a manifold, dummy carriers
+  (cohomology `Unit`, Chow group `Empty`) inhabit it. No geometric witness is supplied.
 - Clay tag `clay-statement-open`. Authorship © 2026 Benjamin Stanley Frohman.
 
 ## v1.0.0-schema — 23 September 2026

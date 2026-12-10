@@ -28,12 +28,15 @@ The Lean *type* of (2), plus a geometric API of structures:
 - `HodgeTheory` — `H^•`, `F^•`, conjugation, graded pieces
 - `PolarizedKaehlerStructure` — `L`, Hard Lefschetz, primitives
 - `TranscendentalChowSystem` — `CH^•` and the easy arrow
-- `ClayHodgeConjectureDisproof` — an uninhabited `∃`
+- `ClayHodgeConjectureDisproof` — an `∃` parameterized by a projectivity predicate and a
+  rational-(2,2) predicate; no geometric witness is supplied
 
 The only closed inhabitant is the linear-algebra sentinel `zeroCycle`.
 That inhabitant is not (1) and is not a geometric (2).
 
-There is no constructor for `ClayHodgeConjectureDisproof`.
+No geometric constructor for `ClayHodgeConjectureDisproof` is supplied. For some choices of the
+projectivity predicate the `∃` is inhabited by dummy carriers, so "uninhabited" would be false;
+`no_disproof_without_projectivity` shows it is empty when no manifold is projective.
 Sealing the API means the field list is complete. It does not mean the
 `∃` is filled.
 

@@ -49,7 +49,7 @@ def ClayDisproofStatement : Prop :=
       B.IsHodgeClass gamma ∧
         ∀ z : B.RationalChowGroup X k, B.geometric_cl X k z = gamma → False
 
--- Open status (prose, not a theorem): there is no constructor. A future term would have to supply
+-- Open status (prose, not a theorem): no geometric constructor is supplied. A future term would have to supply
 -- X, smoothness, a Hodge class, and a host-specific miss lemma, not a global axiom of False.
 
 /-- No interface-free gadget inhabits the blueprint target uniformly: there is a blueprint (one
