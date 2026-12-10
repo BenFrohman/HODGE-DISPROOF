@@ -4,7 +4,7 @@ Module: `Hodge/WeilInterface.lean` (namespace `Hodge.Interface`), built by lake 
 kernel-certificate workflow (every theorem of every built module is audited; no skip lists).
 Paper: Section 3, subsection "Sharp Threshold of the Graded Weil Interface".
 Lock: ten entries `weil_*` in `truth-gate.lock.json` / `Hodge/Semantics.lean`, all
-**PENDING AUTHOR APPROVAL**.
+approved by the author on 2026-12-10 ("approve it all! i do.", 2026-12-10 3:41 PM CT).
 
 ## Firewall (read this first)
 

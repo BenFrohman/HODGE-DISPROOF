@@ -25,10 +25,10 @@
   ],
   "paper": {
     "path": "paper/HODGE_DISPROOF_Technical_Monograph_2026.tex",
-    "sha256": "2984969e5ba7c7bf8ebc965f311d809ffc883b792f599cf3abfa3582bdd4b353",
+    "sha256": "016982b4561fbdd466274aebe2a0217b8d328a148923d878b34a588f152640e6",
     "section": "Section 3 (What Is Lean-Checked), The formal theorem statements"
   },
-  "transcriptionRegionSha256": "46dac7e9522776b59ba7a68fa9ba20f17b78c7de4c7e193db1aa1e68c1b72eab",
+  "transcriptionRegionSha256": "bc26f5002107504ec882d07a1010683c07a8bec163605ebdda3430a3b2c5df54",
   "entries": [
     {
       "id": "algebraic_le_hodge",
@@ -420,8 +420,8 @@
     {
       "id": "weil_ch0",
       "approval": {
-        "status": "PENDING AUTHOR APPROVAL",
-        "evidence": "none yet: added after the 2026-12-10 10:38 CT sign-off, which covered only the 24 earlier entries"
+        "status": "APPROVED",
+        "evidence": "\"approve it all! i do.\" (Benjamin Stanley Frohman, 2026-12-10 3:41 PM CT; direct reply in the Zenodo Depositor chat quoting the message that listed the 10 pending Weil-interface results in Sections 3.2-3.3 of the paper)"
       },
       "leanTheorem": "Hodge.Interface.ch0_nontrivial",
       "publicTheorem": "Hodge.Semantics.weil_ch0_locked",
@@ -437,8 +437,8 @@
     {
       "id": "weil_cl_comm",
       "approval": {
-        "status": "PENDING AUTHOR APPROVAL",
-        "evidence": "none yet: added after the 2026-12-10 10:38 CT sign-off, which covered only the 24 earlier entries"
+        "status": "APPROVED",
+        "evidence": "\"approve it all! i do.\" (Benjamin Stanley Frohman, 2026-12-10 3:41 PM CT; direct reply in the Zenodo Depositor chat quoting the message that listed the 10 pending Weil-interface results in Sections 3.2-3.3 of the paper)"
       },
       "leanTheorem": "Hodge.Interface.cl_comm_iterL",
       "publicTheorem": "Hodge.Semantics.weil_cl_comm_locked",
@@ -453,8 +453,8 @@
     {
       "id": "weil_dim_le_three",
       "approval": {
-        "status": "PENDING AUTHOR APPROVAL",
-        "evidence": "none yet: added after the 2026-12-10 10:38 CT sign-off, which covered only the 24 earlier entries"
+        "status": "APPROVED",
+        "evidence": "\"approve it all! i do.\" (Benjamin Stanley Frohman, 2026-12-10 3:41 PM CT; direct reply in the Zenodo Depositor chat quoting the message that listed the 10 pending Weil-interface results in Sections 3.2-3.3 of the paper)"
       },
       "leanTheorem": "Hodge.Interface.hodge_true_in_dim_le_three",
       "publicTheorem": "Hodge.Semantics.weil_dim_le_three_locked",
@@ -470,8 +470,8 @@
     {
       "id": "weil_low_dim_empty",
       "approval": {
-        "status": "PENDING AUTHOR APPROVAL",
-        "evidence": "none yet: added after the 2026-12-10 10:38 CT sign-off, which covered only the 24 earlier entries"
+        "status": "APPROVED",
+        "evidence": "\"approve it all! i do.\" (Benjamin Stanley Frohman, 2026-12-10 3:41 PM CT; direct reply in the Zenodo Depositor chat quoting the message that listed the 10 pending Weil-interface results in Sections 3.2-3.3 of the paper)"
       },
       "leanTheorem": "Hodge.Interface.low_dim_disproof_isEmpty",
       "publicTheorem": "Hodge.Semantics.weil_low_dim_empty_locked",
@@ -487,8 +487,8 @@
     {
       "id": "weil_min_bounds",
       "approval": {
-        "status": "PENDING AUTHOR APPROVAL",
-        "evidence": "none yet: added after the 2026-12-10 10:38 CT sign-off, which covered only the 24 earlier entries"
+        "status": "APPROVED",
+        "evidence": "\"approve it all! i do.\" (Benjamin Stanley Frohman, 2026-12-10 3:41 PM CT; direct reply in the Zenodo Depositor chat quoting the message that listed the 10 pending Weil-interface results in Sections 3.2-3.3 of the paper)"
       },
       "leanTheorem": "Hodge.Interface.min_counterexample_bounds",
       "publicTheorem": "Hodge.Semantics.weil_min_bounds_locked",
@@ -504,8 +504,8 @@
     {
       "id": "weil_fourfold_model",
       "approval": {
-        "status": "PENDING AUTHOR APPROVAL",
-        "evidence": "none yet: added after the 2026-12-10 10:38 CT sign-off, which covered only the 24 earlier entries"
+        "status": "APPROVED",
+        "evidence": "\"approve it all! i do.\" (Benjamin Stanley Frohman, 2026-12-10 3:41 PM CT; direct reply in the Zenodo Depositor chat quoting the message that listed the 10 pending Weil-interface results in Sections 3.2-3.3 of the paper)"
       },
       "leanTheorem": "Hodge.Interface.fourfold_codim2_inhabited_under_weil_axioms",
       "publicTheorem": "Hodge.Semantics.weil_fourfold_model_locked",
@@ -521,8 +521,8 @@
     {
       "id": "weil_dim4_not_forced",
       "approval": {
-        "status": "PENDING AUTHOR APPROVAL",
-        "evidence": "none yet: added after the 2026-12-10 10:38 CT sign-off, which covered only the 24 earlier entries"
+        "status": "APPROVED",
+        "evidence": "\"approve it all! i do.\" (Benjamin Stanley Frohman, 2026-12-10 3:41 PM CT; direct reply in the Zenodo Depositor chat quoting the message that listed the 10 pending Weil-interface results in Sections 3.2-3.3 of the paper)"
       },
       "leanTheorem": "Hodge.Interface.dim4_codim2_not_forced_by_interface",
       "publicTheorem": "Hodge.Semantics.weil_dim4_not_forced_locked",
@@ -538,8 +538,8 @@
     {
       "id": "weil_sharp_threshold",
       "approval": {
-        "status": "PENDING AUTHOR APPROVAL",
-        "evidence": "none yet: added after the 2026-12-10 10:38 CT sign-off, which covered only the 24 earlier entries"
+        "status": "APPROVED",
+        "evidence": "\"approve it all! i do.\" (Benjamin Stanley Frohman, 2026-12-10 3:41 PM CT; direct reply in the Zenodo Depositor chat quoting the message that listed the 10 pending Weil-interface results in Sections 3.2-3.3 of the paper)"
       },
       "leanTheorem": "Hodge.Interface.weil_axioms_sharp_threshold",
       "publicTheorem": "Hodge.Semantics.weil_sharp_threshold_locked",
@@ -555,8 +555,8 @@
     {
       "id": "weil_zero_alg",
       "approval": {
-        "status": "PENDING AUTHOR APPROVAL",
-        "evidence": "none yet: added after the 2026-12-10 10:38 CT sign-off, which covered only the 24 earlier entries"
+        "status": "APPROVED",
+        "evidence": "\"approve it all! i do.\" (Benjamin Stanley Frohman, 2026-12-10 3:41 PM CT; direct reply in the Zenodo Depositor chat quoting the message that listed the 10 pending Weil-interface results in Sections 3.2-3.3 of the paper)"
       },
       "leanTheorem": "Hodge.Interface.zero_is_algebraic",
       "publicTheorem": "Hodge.Semantics.weil_zero_alg_locked",
@@ -572,8 +572,8 @@
     {
       "id": "weil_hyperplane_alg",
       "approval": {
-        "status": "PENDING AUTHOR APPROVAL",
-        "evidence": "none yet: added after the 2026-12-10 10:38 CT sign-off, which covered only the 24 earlier entries"
+        "status": "APPROVED",
+        "evidence": "\"approve it all! i do.\" (Benjamin Stanley Frohman, 2026-12-10 3:41 PM CT; direct reply in the Zenodo Depositor chat quoting the message that listed the 10 pending Weil-interface results in Sections 3.2-3.3 of the paper)"
       },
       "leanTheorem": "Hodge.Interface.hyperplane_power_is_algebraic",
       "publicTheorem": "Hodge.Semantics.weil_hyperplane_alg_locked",
@@ -675,7 +675,7 @@
     "scope": "The 11 entries of the previous lock (algebraic_le_hodge, to_neg, disproof_pair, zero_sentinel, geometric_disproof, labelled_p4, clay_interface, two_mul, cycle_map_ne_zero, rank_one_surj, field1_string) at paper sha256 669c072213063a8ddc14ca7fa6fcc4ad9926cf5e167b6de6f2a9de1bc16463a0. It does not cover this lock."
   },
   "pendingApproval": {
-    "status": "PENDING AUTHOR APPROVAL",
+    "status": "APPROVED",
     "entries": [
       "weil_ch0",
       "weil_cl_comm",
@@ -686,12 +686,17 @@
       "weil_dim4_not_forced",
       "weil_sharp_threshold",
       "weil_zero_alg",
-      "weil_hyperplane_alg",
-      "bs_fourfold",
-      "bs_no_data",
-      "bs_surviving",
-      "bs_nonempty"
+      "weil_hyperplane_alg"
     ],
-    "note": "The ten graded Weil interface entries (Hodge/WeilInterface.lean; paper Section 3, Sharp Threshold of the Graded Weil Interface) and the four Bloch-Srinivas entries (Hodge/BlochSrinivas.lean; paper Section 3, The Bloch--Srinivas Factorization Field) were added after the author's 2026-12-10 sign-off and await his sign-off in his own words. The top-level approval block covers only the 24 entries it names."
+    "note": "The ten graded Weil interface entries (Hodge/WeilInterface.lean; paper Section 3, Sharp Threshold of the Graded Weil Interface) were added after the author's 2026-12-10 10:38 CT sign-off. They were approved by the author on 2026-12-10, in Benjamin Stanley Frohman's own typed words: \"approve it all! i do.\" at 2026-12-10 3:41 PM CT. The approval covers the transcriptions only: the kernel certifies that the Lean development inhabits the locked, independently transcribed statements; it cannot check that a transcription says what the author meant. These are theorems about the interface only; the four fields hodge_deg0, lefschetz_1_1, lefschetz_inv_le_one and hard_lefschetz are hypotheses. The rational Hodge conjecture remains open.",
+    "approvedBy": "Benjamin Stanley Frohman",
+    "approvedAt": "2026-12-10 3:41 PM CT",
+    "quotes": [
+      {
+        "date": "2026-12-10 3:41 PM CT",
+        "quote": "approve it all! i do.",
+        "context": "Direct reply in the Zenodo Depositor chat quoting the message that listed the 10 pending Weil-interface results in Sections 3.2-3.3 of the paper (\"Sections 3.2-3.3 of the paper state 10 Weil-interface results whose locks are still pending your approval, and your 10:38 AM sign-off only covered the earlier 24. They include low_dim_disproof_isEmpty, min_counterexample_bounds, weil_axioms_sharp_threshold, hodge_true_in_dim_le_three, zero_is_algebraic and hyperplane_power_is_algebraic.\")."
+      }
+    ]
   }
 }

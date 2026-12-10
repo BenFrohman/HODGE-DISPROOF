@@ -52,7 +52,7 @@ universe u v w
 -- BEGIN PAPER TRANSCRIPTION
 /-- Paper statement for `Hodge.Datum.algebraicClasses_le_hodgeClasses`.
 @paper: paper/HODGE_DISPROOF_Technical_Monograph_2026.tex
-@sha256: 2984969e5ba7c7bf8ebc965f311d809ffc883b792f599cf3abfa3582bdd4b353
+@sha256: 016982b4561fbdd466274aebe2a0217b8d328a148923d878b34a588f152640e6
 @section: Section 3 (What Is Lean-Checked), The formal theorem statements
 @quote: "Throughout, $Z$, $V$, $N$ are vector spaces over $\mathbb{Q}$, $\obs\colon V\to N$ and $\cl\colon Z\to V$ are $\mathbb{Q}$-linear, and a \emph{datum} is such a pair with $\obs(\cl(z))=0$ for all $z$."
 @quote: "For every datum, every algebraic class is a Hodge class: if $v=\cl(z)$ for some $z$, then $\obs(v)=0$."
@@ -65,7 +65,7 @@ def paper_claim_algebraic_le_hodge : Prop :=
 
 /-- Paper statement for `Hodge.HodgeDisproof.to_neg`.
 @paper: paper/HODGE_DISPROOF_Technical_Monograph_2026.tex
-@sha256: 2984969e5ba7c7bf8ebc965f311d809ffc883b792f599cf3abfa3582bdd4b353
+@sha256: 016982b4561fbdd466274aebe2a0217b8d328a148923d878b34a588f152640e6
 @section: Section 3 (What Is Lean-Checked), The formal theorem statements
 @quote: "Throughout, $Z$, $V$, $N$ are vector spaces over $\mathbb{Q}$, $\obs\colon V\to N$ and $\cl\colon Z\to V$ are $\mathbb{Q}$-linear, and a \emph{datum} is such a pair with $\obs(\cl(z))=0$ for all $z$."
 @quote: "For every datum and every class $\gamma$ with $\obs(\gamma)=0$ and $\cl(z)\neq\gamma$ for all $z$, the Hodge statement for that datum fails: it is not true that every $v$ with $\obs(v)=0$ equals $\cl(z)$ for some $z$."
@@ -79,7 +79,7 @@ def paper_claim_to_neg : Prop :=
 
 /-- Paper statement for `Hodge.isHodgeDisproof.not_hodgeConjecture`.
 @paper: paper/HODGE_DISPROOF_Technical_Monograph_2026.tex
-@sha256: 2984969e5ba7c7bf8ebc965f311d809ffc883b792f599cf3abfa3582bdd4b353
+@sha256: 016982b4561fbdd466274aebe2a0217b8d328a148923d878b34a588f152640e6
 @section: Section 3 (What Is Lean-Checked), The formal theorem statements
 @quote: "Throughout, $Z$, $V$, $N$ are vector spaces over $\mathbb{Q}$, $\obs\colon V\to N$ and $\cl\colon Z\to V$ are $\mathbb{Q}$-linear, and a \emph{datum} is such a pair with $\obs(\cl(z))=0$ for all $z$."
 @quote: "For every datum, if $\gamma$ satisfies $\obs(\gamma)=0$ and $\cl(z)\neq\gamma$ for all $z$ (a disproof pair), then there is a Hodge class that is not algebraic: some $v$ satisfies $\obs(v)=0$ and $\cl(z)\neq v$ for all $z$."
@@ -93,7 +93,7 @@ def paper_claim_disproof_pair : Prop :=
 
 /-- Paper statement for `Hodge.zeroCycle_isHodgeDisproof`.
 @paper: paper/HODGE_DISPROOF_Technical_Monograph_2026.tex
-@sha256: 2984969e5ba7c7bf8ebc965f311d809ffc883b792f599cf3abfa3582bdd4b353
+@sha256: 016982b4561fbdd466274aebe2a0217b8d328a148923d878b34a588f152640e6
 @section: Section 3 (What Is Lean-Checked), The formal theorem statements
 @quote: "For $Z=V=N=\mathbb{Q}$ with $\obs=0$ and $\cl=0$ (the sentinel datum, which is not a variety), the class $1$ satisfies $\obs(1)=0$ and $\cl(z)\neq1$ for all $z\in\mathbb{Q}$."
 -/
@@ -102,7 +102,7 @@ def paper_claim_zero_sentinel : Prop :=
 
 /-- Paper statement for `Hodge.Geometric.isGeometricDisproof.not_hodge`.
 @paper: paper/HODGE_DISPROOF_Technical_Monograph_2026.tex
-@sha256: 2984969e5ba7c7bf8ebc965f311d809ffc883b792f599cf3abfa3582bdd4b353
+@sha256: 016982b4561fbdd466274aebe2a0217b8d328a148923d878b34a588f152640e6
 @section: Section 3 (What Is Lean-Checked), The formal theorem statements
 @quote: "Let $\mathrm{CH}$ and $H$ be $\mathbb{Q}$-vector spaces in Lean's lowest universe, $\cl\colon\mathrm{CH}\to H$ linear and $\Hdg\subseteq H$ a subspace with $\cl(z)\in\Hdg$ for all $z$. If $\gamma\in\Hdg$ and $\cl(z)\neq\gamma$ for all $z$, then $\Hdg\not\subseteq\cl(\mathrm{CH})$."
 -/
@@ -113,7 +113,7 @@ def paper_claim_geometric_disproof : Prop :=
 
 /-- Paper statement for `Hodge.InterfaceObstructions.labelledP4_has_abstract_miss`.
 @paper: paper/HODGE_DISPROOF_Technical_Monograph_2026.tex
-@sha256: 2984969e5ba7c7bf8ebc965f311d809ffc883b792f599cf3abfa3582bdd4b353
+@sha256: 016982b4561fbdd466274aebe2a0217b8d328a148923d878b34a588f152640e6
 @section: Section 3 (What Is Lean-Checked), The formal theorem statements
 @quote: "For $H=\mathbb{Q}$ with $\Hdg=\mathbb{Q}$ and $\cl=0\colon\mathbb{Q}\to\mathbb{Q}$ (data that the interface accepts under the label P4), $\Hdg\not\subseteq\cl(\mathbb{Q})$."
 -/
@@ -122,7 +122,7 @@ def paper_claim_labelled_p4 : Prop :=
 
 /-- Paper statement for `Hodge.InterfaceObstructions.abstractClayDisproof_interface_inhabited`.
 @paper: paper/HODGE_DISPROOF_Technical_Monograph_2026.tex
-@sha256: 2984969e5ba7c7bf8ebc965f311d809ffc883b792f599cf3abfa3582bdd4b353
+@sha256: 016982b4561fbdd466274aebe2a0217b8d328a148923d878b34a588f152640e6
 @section: Section 3 (What Is Lean-Checked), The formal theorem statements
 @quote: "There are $\mathbb{Q}$-vector spaces $\mathrm{CH}$ and $H$ in Lean's lowest universe, a linear map $\cl\colon\mathrm{CH}\to H$, a subspace $\Hdg\subseteq H$ with $\cl(z)\in\Hdg$ for all $z$, and a class $\gamma\in\Hdg$ with $\cl(z)\neq\gamma$ for all $z$."
 -/
@@ -133,7 +133,7 @@ def paper_claim_clay_interface : Prop :=
 
 /-- Paper statement for `Hodge.InterfaceObstructions.clayDisproofTerm_interface_inhabited`.
 @paper: paper/HODGE_DISPROOF_Technical_Monograph_2026.tex
-@sha256: 2984969e5ba7c7bf8ebc965f311d809ffc883b792f599cf3abfa3582bdd4b353
+@sha256: 016982b4561fbdd466274aebe2a0217b8d328a148923d878b34a588f152640e6
 @section: Section 3 (What Is Lean-Checked), The formal theorem statements
 @quote: "There are strings $s$ and $t$, natural numbers $n$ and $k$, $\mathbb{Q}$-vector spaces $\mathrm{CH}$ and $H$ in Lean's lowest universe, a linear map $\cl\colon\mathrm{CH}\to H$, a subspace $\Hdg\subseteq H$ with $\cl(z)\in\Hdg$ for all $z$, and a class $\gamma\in\Hdg$ with $\cl(z)\neq\gamma$ for all $z$."
 -/
@@ -144,7 +144,7 @@ def paper_claim_clay_term : Prop :=
 
 /-- Paper statement for `Hodge.InterfaceObstructions.rational_two_mul_surjective`.
 @paper: paper/HODGE_DISPROOF_Technical_Monograph_2026.tex
-@sha256: 2984969e5ba7c7bf8ebc965f311d809ffc883b792f599cf3abfa3582bdd4b353
+@sha256: 016982b4561fbdd466274aebe2a0217b8d328a148923d878b34a588f152640e6
 @section: Section 3 (What Is Lean-Checked), The formal theorem statements
 @quote: "For every $y\in\mathbb{Q}$ there is $x\in\mathbb{Q}$ with $x\cdot2=y$."
 -/
@@ -153,7 +153,7 @@ def paper_claim_two_mul : Prop :=
 
 /-- Paper statement for `Hodge.InterfaceObstructions.cycle_map_ne_zero_of_nonzero_class`.
 @paper: paper/HODGE_DISPROOF_Technical_Monograph_2026.tex
-@sha256: 2984969e5ba7c7bf8ebc965f311d809ffc883b792f599cf3abfa3582bdd4b353
+@sha256: 016982b4561fbdd466274aebe2a0217b8d328a148923d878b34a588f152640e6
 @section: Section 3 (What Is Lean-Checked), The formal theorem statements
 @quote: "If $\cl\colon Z\to V$ is $\mathbb{Q}$-linear and $\cl(z)\neq0$ for some $z$, then it is not the case that $\cl(w)=0$ for all $w$."
 -/
@@ -163,7 +163,7 @@ def paper_claim_cycle_map_ne_zero : Prop :=
 
 /-- Paper statement for `Hodge.InterfaceObstructions.rational_cycle_map_surjective_of_nonzero_class`.
 @paper: paper/HODGE_DISPROOF_Technical_Monograph_2026.tex
-@sha256: 2984969e5ba7c7bf8ebc965f311d809ffc883b792f599cf3abfa3582bdd4b353
+@sha256: 016982b4561fbdd466274aebe2a0217b8d328a148923d878b34a588f152640e6
 @section: Section 3 (What Is Lean-Checked), The formal theorem statements
 @quote: "If $\cl\colon Z\to\mathbb{Q}$ is $\mathbb{Q}$-linear and $\cl(z)\neq0$ for some $z$, then for every $y\in\mathbb{Q}$ there is $w$ with $\cl(w)=y$."
 -/
@@ -173,7 +173,7 @@ def paper_claim_rank_one_surj : Prop :=
 
 /-- Paper statement for `Hodge.Fields123.field1_string`.
 @paper: paper/HODGE_DISPROOF_Technical_Monograph_2026.tex
-@sha256: 2984969e5ba7c7bf8ebc965f311d809ffc883b792f599cf3abfa3582bdd4b353
+@sha256: 016982b4561fbdd466274aebe2a0217b8d328a148923d878b34a588f152640e6
 @section: Section 3 (What Is Lean-Checked), The formal theorem statements
 @quote: "The Field-1 label string \texttt{X = V(F) subset P\textasciicircum 5} has 19 characters."
 -/
@@ -182,7 +182,7 @@ def paper_claim_field1_string : Prop :=
 
 /-- Paper statement for `Hodge.ClayBlueprint.gadget_does_not_unify`.
 @paper: paper/HODGE_DISPROOF_Technical_Monograph_2026.tex
-@sha256: 2984969e5ba7c7bf8ebc965f311d809ffc883b792f599cf3abfa3582bdd4b353
+@sha256: 016982b4561fbdd466274aebe2a0217b8d328a148923d878b34a588f152640e6
 @section: Section 3 (What Is Lean-Checked), The formal theorem statements
 @quote: "There is an \emph{interface} (a type of hosts with a smoothness predicate and, for every host $X$ and degree $k$, types $\mathrm{CH}$ and $H$, a predicate \emph{Hodge} on $H$ and a map $\cl\colon\mathrm{CH}\to H$ all of whose values are Hodge) in which no smooth host carries, in any degree, a Hodge class $\gamma$ with $\cl(z)\neq\gamma$ for all $z$."
 -/
@@ -193,7 +193,7 @@ def paper_claim_gadget : Prop :=
 
 /-- Paper statement for `Hodge.ConjugateFiltration.cl_image_in_hodge_filtration`.
 @paper: paper/HODGE_DISPROOF_Technical_Monograph_2026.tex
-@sha256: 2984969e5ba7c7bf8ebc965f311d809ffc883b792f599cf3abfa3582bdd4b353
+@sha256: 016982b4561fbdd466274aebe2a0217b8d328a148923d878b34a588f152640e6
 @section: Section 3 (What Is Lean-Checked), The formal theorem statements
 @quote: "Let $W$ be a set with an element $0$ and a map $w\mapsto\overline{w}$ of $W$ to itself with $\overline{0}=0$, let $k\in\mathbb{N}$, and let $c_p\in W$ ($p\in\mathbb{N}$) be the components of a class of weight $2k$, the component $c_p$ being of type $(p,q)$ with $p+q=2k$. If $c_p=0$ for every $p<k$ (the class lies in $F^k$) and $c_q=\overline{c_p}$ whenever $p+q=2k$ (the class is fixed by complex conjugation), then $c_p=0$ for every type $(p,q)$ with $p+q=2k$ and $p\neq k$: the class is of type $(k,k)$."
 -/
@@ -205,7 +205,7 @@ def paper_claim_cl_easy_arrow : Prop :=
 
 /-- Paper statement for `Hodge.ConjugateFiltration.easy_arrow_is_not_the_conjecture`.
 @paper: paper/HODGE_DISPROOF_Technical_Monograph_2026.tex
-@sha256: 2984969e5ba7c7bf8ebc965f311d809ffc883b792f599cf3abfa3582bdd4b353
+@sha256: 016982b4561fbdd466274aebe2a0217b8d328a148923d878b34a588f152640e6
 @section: Section 3 (What Is Lean-Checked), The formal theorem statements
 @quote: "There are types $\mathrm{CH}$ and $H$, a predicate \emph{Hodge} on $H$ and a map $\cl\colon\mathrm{CH}\to H$ all of whose values are Hodge, such that not every Hodge class equals $\cl(z)$ for some $z$."
 -/
@@ -215,7 +215,7 @@ def paper_claim_easy_arrow_converse : Prop :=
 
 /-- Paper statement for `Hodge.HardLefschetz.low_dimension_is_not_a_counterexample_host`.
 @paper: paper/HODGE_DISPROOF_Technical_Monograph_2026.tex
-@sha256: 2984969e5ba7c7bf8ebc965f311d809ffc883b792f599cf3abfa3582bdd4b353
+@sha256: 016982b4561fbdd466274aebe2a0217b8d328a148923d878b34a588f152640e6
 @section: Section 3 (What Is Lean-Checked), The formal theorem statements
 @quote: "Let hosts carry a smoothness predicate and a dimension $n(X)\in\mathbb{N}$, and let $P(X,k)$ be any property of a host and a degree. If $P(X,0)$ and $P(X,1)$ hold for every smooth $X$, and $P(X,k)$ holds for every smooth $X$ and every $k$ with $n(X)\le k+1$, then $P(X,k)$ holds for every smooth $X$ with $n(X)\le3$ and every $k$."
 -/
@@ -226,7 +226,7 @@ def paper_claim_low_dim : Prop :=
 
 /-- Paper statement for `Hodge.Integrated.L_iso_does_not_block_cl_zero`.
 @paper: paper/HODGE_DISPROOF_Technical_Monograph_2026.tex
-@sha256: 2984969e5ba7c7bf8ebc965f311d809ffc883b792f599cf3abfa3582bdd4b353
+@sha256: 016982b4561fbdd466274aebe2a0217b8d328a148923d878b34a588f152640e6
 @section: Section 3 (What Is Lean-Checked), The formal theorem statements
 @quote: "There are families of types $H^m$ and $\mathrm{CH}^k$ ($m,k\in\mathbb{N}$), maps $\cl\colon\mathrm{CH}^k\to H^{2k}$ and bijective maps $L\colon H^m\to H^{m+2}$, and classes $0_m\in H^m$, such that $\cl(z)=0_{2k}$ for all $k$ and $z$, and there is a class $\gamma\in H^4$ with $\gamma\neq0_4$ and $\cl(z)\neq\gamma$ for all $z\in\mathrm{CH}^2$."
 -/
@@ -238,7 +238,7 @@ def paper_claim_l_iso_cl_zero : Prop :=
 
 /-- Paper statement for `Hodge.FourfoldMiss.no_constructor`.
 @paper: paper/HODGE_DISPROOF_Technical_Monograph_2026.tex
-@sha256: 2984969e5ba7c7bf8ebc965f311d809ffc883b792f599cf3abfa3582bdd4b353
+@sha256: 016982b4561fbdd466274aebe2a0217b8d328a148923d878b34a588f152640e6
 @section: Section 3 (What Is Lean-Checked), The formal theorem statements
 @quote: "There are a type of fourfolds and, for every fourfold $X$, a type of classes and a type of surfaces, a surface-class map $[\cdot]$, an addition of classes, a multiplication of classes by rationals $a$ (Lean's \texttt{Std.Internal.Rat}) and a zero class, such that every class of every fourfold equals a finite combination $a_1[S_1]+(a_2[S_2]+(\cdots+(a_r[S_r]+0)))$ of surface classes."
 -/
@@ -250,7 +250,7 @@ def paper_claim_no_uniform_miss_term : Prop :=
 
 /-- Paper statement for `Hodge.FourfoldFilter.nontrivial_does_not_kill_Rat`.
 @paper: paper/HODGE_DISPROOF_Technical_Monograph_2026.tex
-@sha256: 2984969e5ba7c7bf8ebc965f311d809ffc883b792f599cf3abfa3582bdd4b353
+@sha256: 016982b4561fbdd466274aebe2a0217b8d328a148923d878b34a588f152640e6
 @section: Section 3 (What Is Lean-Checked), The formal theorem statements
 @quote: "Over the rationals $Q$ (Lean's \texttt{Std.Internal.Rat}) there are a predicate \emph{Hodge} on $Q$ and a map $\cl\colon Q\to Q$ such that two distinct elements of $Q$ are Hodge, $\cl(z)=0$ for all $z$, and some Hodge class $\gamma$ satisfies $\cl(z)\neq\gamma$ for all $z$."
 -/
@@ -260,7 +260,7 @@ def paper_claim_filter_rat : Prop :=
 
 /-- Paper statement for `Hodge.Geometric.X5_is_a_label`.
 @paper: paper/HODGE_DISPROOF_Technical_Monograph_2026.tex
-@sha256: 2984969e5ba7c7bf8ebc965f311d809ffc883b792f599cf3abfa3582bdd4b353
+@sha256: 016982b4561fbdd466274aebe2a0217b8d328a148923d878b34a588f152640e6
 @section: Section 3 (What Is Lean-Checked), The formal theorem statements
 @quote: "There are $\mathbb{Q}$-vector spaces $\mathrm{CH}$ and $H$ in Lean's lowest universe, a linear map $\cl\colon\mathrm{CH}\to H$ and a subspace $\Hdg\subseteq H$ with $\cl(z)\in\Hdg$ for all $z$ and $\Hdg\subseteq\cl(\mathrm{CH})$; and there are such data with $\Hdg\not\subseteq\cl(\mathrm{CH})$."
 -/
@@ -272,7 +272,7 @@ def paper_claim_x5_label : Prop :=
 
 /-- Paper statement for `Hodge.ThomSebastiani.thom_sebastiani_tensor`.
 @paper: paper/HODGE_DISPROOF_Technical_Monograph_2026.tex
-@sha256: 2984969e5ba7c7bf8ebc965f311d809ffc883b792f599cf3abfa3582bdd4b353
+@sha256: 016982b4561fbdd466274aebe2a0217b8d328a148923d878b34a588f152640e6
 @section: Section 3 (What Is Lean-Checked), The formal theorem statements
 @quote: "Let $R$ be a commutative ring, $f,g\in R$, $A_1,B_1$ square matrices over $R$ (indexed by a finite type) with $A_1B_1=B_1A_1=f\cdot1$, and $A_2,B_2$ square matrices with $A_2B_2=B_2A_2=g\cdot1$. With $\otimes$ the Kronecker product, the block matrices $D=\begin{pmatrix}A_1\otimes1&1\otimes A_2\\-(1\otimes B_2)&B_1\otimes1\end{pmatrix}$ and $E=\begin{pmatrix}B_1\otimes1&-(1\otimes A_2)\\1\otimes B_2&A_1\otimes1\end{pmatrix}$ satisfy $DE=(f+g)\cdot1$ and $ED=(f+g)\cdot1$."
 -/
@@ -292,7 +292,7 @@ def paper_claim_thom_sebastiani : Prop :=
 
 /-- Paper statement for `Hodge.LowDimensionCores.locallyConstant_eq_sum_components`.
 @paper: paper/HODGE_DISPROOF_Technical_Monograph_2026.tex
-@sha256: 2984969e5ba7c7bf8ebc965f311d809ffc883b792f599cf3abfa3582bdd4b353
+@sha256: 016982b4561fbdd466274aebe2a0217b8d328a148923d878b34a588f152640e6
 @section: Section 3 (What Is Lean-Checked), The formal theorem statements
 @quote: "Let $X$ be a compact, locally connected topological space and $f\colon X\to\mathbb{Q}$ a locally constant function. Then there is a finite set $S\subseteq X$ of points lying in pairwise distinct connected components, such that the components $C(y)$, $y\in S$, cover $X$ and $f=\sum_{y\in S}f(y)\,\mathbf{1}_{C(y)}$, where $\mathbf{1}_C$ is the indicator function of $C$."
 -/
@@ -305,7 +305,7 @@ def paper_claim_h0_components : Prop :=
 
 /-- Paper statement for `Hodge.LowDimensionCores.exp_surjective_on_nonvanishing_germs`.
 @paper: paper/HODGE_DISPROOF_Technical_Monograph_2026.tex
-@sha256: 2984969e5ba7c7bf8ebc965f311d809ffc883b792f599cf3abfa3582bdd4b353
+@sha256: 016982b4561fbdd466274aebe2a0217b8d328a148923d878b34a588f152640e6
 @section: Section 3 (What Is Lean-Checked), The formal theorem statements
 @quote: "Let $E$ be a normed space over $\mathbb{C}$, $z_0\in E$, and $g\colon E\to\mathbb{C}$ analytic at $z_0$ with $g(z_0)\neq0$. Then there is $h\colon E\to\mathbb{C}$, analytic at $z_0$, with $\exp(h(z))=g(z)$ for all $z$ in a neighbourhood of $z_0$."
 -/
@@ -316,7 +316,7 @@ def paper_claim_exp_germs : Prop :=
 
 /-- Paper statement for `Hodge.LowDimensionCores.hard_lefschetz_of_sl2`.
 @paper: paper/HODGE_DISPROOF_Technical_Monograph_2026.tex
-@sha256: 2984969e5ba7c7bf8ebc965f311d809ffc883b792f599cf3abfa3582bdd4b353
+@sha256: 016982b4561fbdd466274aebe2a0217b8d328a148923d878b34a588f152640e6
 @section: Section 3 (What Is Lean-Checked), The formal theorem statements
 @quote: "Let $K$ be a field of characteristic $0$, $V$ a finite-dimensional $K$-vector space, and $H,L,\Lambda$ linear endomorphisms of $V$ with $HL-LH=2L$, $H\Lambda-\Lambda H=-2\Lambda$ and $L\Lambda-\Lambda L=H$. For $\mu\in K$ let $V_\mu=\{v\in V: Hv=\mu v\}$. Then for every $k\in\mathbb{N}$ the map $L^k$ sends $V_{-k}$ into $V_k$, and this map $V_{-k}\to V_k$ is bijective."
 -/
@@ -376,7 +376,7 @@ attribute [instance] WeilDatum.addCH WeilDatum.modCH WeilDatum.addH WeilDatum.mo
 
 /-- Paper statement for `Hodge.Interface.ch0_nontrivial`.
 @paper: paper/HODGE_DISPROOF_Technical_Monograph_2026.tex
-@sha256: 2984969e5ba7c7bf8ebc965f311d809ffc883b792f599cf3abfa3582bdd4b353
+@sha256: 016982b4561fbdd466274aebe2a0217b8d328a148923d878b34a588f152640e6
 @section: Section 3 (What Is Lean-Checked), The formal theorem statements
 @quote: "A graded Weil datum of dimension $n\in\mathbb{N}$ consists of $\mathbb{Q}$-vector spaces $\mathrm{CH}^k$ and $H^k$ ($k\in\mathbb{N}$, all in Lean's lowest universe, each $H^k$ finite-dimensional), subspaces $\Hdg^k\subseteq H^k$, linear maps $\cl_k\colon\mathrm{CH}^k\to H^k$ with values in $\Hdg^k$, linear maps $L_k\colon H^k\to H^{k+1}$ and $L'_k\colon\mathrm{CH}^k\to\mathrm{CH}^{k+1}$ with $\cl_{k+1}\circ L'_k=L_k\circ\cl_k$ and $L_k(\Hdg^k)\subseteq\Hdg^{k+1}$, such that $H^k$ and $\mathrm{CH}^k$ have at most one element for $k>n$, together with a class $[X]\in\mathrm{CH}^0$ with $\cl_0[X]\neq0$, a class $h\in\mathrm{CH}^1$, a linear isomorphism $H^n\cong\mathbb{Q}$ and, for $k\le n$, an injective linear map $H^k\to\mathrm{Hom}(H^{n-k},\mathbb{Q})$, satisfying four assumed conditions: (HL) for $2k\le n$ the iterate $L^{n-2k}\colon H^k\to H^{n-k}$ is a linear isomorphism; (IL) for $k\le1$ and $2k\le n$ every class of $\Hdg^{n-k}$ is $L^{n-2k}(\alpha)$ for some $\alpha\in\Hdg^k$; (D0) every class of $\Hdg^0$ is $\cl_0(z)$ for some $z$; (D1) every class of $\Hdg^1$ is $\cl_1(z)$ for some $z$. Here $L^m\colon H^k\to H^{k+m}$ is the $m$-fold composite $L_{k+m-1}\circ\cdots\circ L_k$ ($L^0$ is the identity), $L'^m$ is defined in the same way, and $H^{k+m}$ is read as $H^{n-k}$ when $k+m=n-k$."
 @quote: "In every graded Weil datum, $\mathrm{CH}^0$ is nontrivial."
@@ -386,7 +386,7 @@ def paper_claim_weil_ch0 : Prop :=
 
 /-- Paper statement for `Hodge.Interface.cl_comm_iterL`.
 @paper: paper/HODGE_DISPROOF_Technical_Monograph_2026.tex
-@sha256: 2984969e5ba7c7bf8ebc965f311d809ffc883b792f599cf3abfa3582bdd4b353
+@sha256: 016982b4561fbdd466274aebe2a0217b8d328a148923d878b34a588f152640e6
 @section: Section 3 (What Is Lean-Checked), The formal theorem statements
 @quote: "Let $E^k$ and $F^k$ ($k\in\mathbb{N}$) be $\mathbb{Q}$-vector spaces in Lean's lowest universe with linear maps $L_k\colon E^k\to E^{k+1}$, $L'_k\colon F^k\to F^{k+1}$ and $c_k\colon F^k\to E^k$ such that $c_{k+1}\circ L'_k=L_k\circ c_k$ for all $k$. Then $c_{k+m}(L'^m z)=L^m(c_k z)$ for all $k$, $m$ and $z\in F^k$, where $L^m$ and $L'^m$ are the $m$-fold composites."
 -/
@@ -399,7 +399,7 @@ def paper_claim_weil_cl_comm : Prop :=
 
 /-- Paper statement for `Hodge.Interface.hodge_true_in_dim_le_three`.
 @paper: paper/HODGE_DISPROOF_Technical_Monograph_2026.tex
-@sha256: 2984969e5ba7c7bf8ebc965f311d809ffc883b792f599cf3abfa3582bdd4b353
+@sha256: 016982b4561fbdd466274aebe2a0217b8d328a148923d878b34a588f152640e6
 @section: Section 3 (What Is Lean-Checked), The formal theorem statements
 @quote: "A graded Weil datum of dimension $n\in\mathbb{N}$ consists of $\mathbb{Q}$-vector spaces $\mathrm{CH}^k$ and $H^k$ ($k\in\mathbb{N}$, all in Lean's lowest universe, each $H^k$ finite-dimensional), subspaces $\Hdg^k\subseteq H^k$, linear maps $\cl_k\colon\mathrm{CH}^k\to H^k$ with values in $\Hdg^k$, linear maps $L_k\colon H^k\to H^{k+1}$ and $L'_k\colon\mathrm{CH}^k\to\mathrm{CH}^{k+1}$ with $\cl_{k+1}\circ L'_k=L_k\circ\cl_k$ and $L_k(\Hdg^k)\subseteq\Hdg^{k+1}$, such that $H^k$ and $\mathrm{CH}^k$ have at most one element for $k>n$, together with a class $[X]\in\mathrm{CH}^0$ with $\cl_0[X]\neq0$, a class $h\in\mathrm{CH}^1$, a linear isomorphism $H^n\cong\mathbb{Q}$ and, for $k\le n$, an injective linear map $H^k\to\mathrm{Hom}(H^{n-k},\mathbb{Q})$, satisfying four assumed conditions: (HL) for $2k\le n$ the iterate $L^{n-2k}\colon H^k\to H^{n-k}$ is a linear isomorphism; (IL) for $k\le1$ and $2k\le n$ every class of $\Hdg^{n-k}$ is $L^{n-2k}(\alpha)$ for some $\alpha\in\Hdg^k$; (D0) every class of $\Hdg^0$ is $\cl_0(z)$ for some $z$; (D1) every class of $\Hdg^1$ is $\cl_1(z)$ for some $z$. Here $L^m\colon H^k\to H^{k+m}$ is the $m$-fold composite $L_{k+m-1}\circ\cdots\circ L_k$ ($L^0$ is the identity), $L'^m$ is defined in the same way, and $H^{k+m}$ is read as $H^{n-k}$ when $k+m=n-k$."
 @quote: "For every graded Weil datum of dimension $n\le3$, every $k\le n$ and every $\gamma\in\Hdg^k$ there is $z\in\mathrm{CH}^k$ with $\cl_k(z)=\gamma$."
@@ -409,7 +409,7 @@ def paper_claim_weil_dim_le_three : Prop :=
 
 /-- Paper statement for `Hodge.Interface.low_dim_disproof_isEmpty`.
 @paper: paper/HODGE_DISPROOF_Technical_Monograph_2026.tex
-@sha256: 2984969e5ba7c7bf8ebc965f311d809ffc883b792f599cf3abfa3582bdd4b353
+@sha256: 016982b4561fbdd466274aebe2a0217b8d328a148923d878b34a588f152640e6
 @section: Section 3 (What Is Lean-Checked), The formal theorem statements
 @quote: "A graded Weil datum of dimension $n\in\mathbb{N}$ consists of $\mathbb{Q}$-vector spaces $\mathrm{CH}^k$ and $H^k$ ($k\in\mathbb{N}$, all in Lean's lowest universe, each $H^k$ finite-dimensional), subspaces $\Hdg^k\subseteq H^k$, linear maps $\cl_k\colon\mathrm{CH}^k\to H^k$ with values in $\Hdg^k$, linear maps $L_k\colon H^k\to H^{k+1}$ and $L'_k\colon\mathrm{CH}^k\to\mathrm{CH}^{k+1}$ with $\cl_{k+1}\circ L'_k=L_k\circ\cl_k$ and $L_k(\Hdg^k)\subseteq\Hdg^{k+1}$, such that $H^k$ and $\mathrm{CH}^k$ have at most one element for $k>n$, together with a class $[X]\in\mathrm{CH}^0$ with $\cl_0[X]\neq0$, a class $h\in\mathrm{CH}^1$, a linear isomorphism $H^n\cong\mathbb{Q}$ and, for $k\le n$, an injective linear map $H^k\to\mathrm{Hom}(H^{n-k},\mathbb{Q})$, satisfying four assumed conditions: (HL) for $2k\le n$ the iterate $L^{n-2k}\colon H^k\to H^{n-k}$ is a linear isomorphism; (IL) for $k\le1$ and $2k\le n$ every class of $\Hdg^{n-k}$ is $L^{n-2k}(\alpha)$ for some $\alpha\in\Hdg^k$; (D0) every class of $\Hdg^0$ is $\cl_0(z)$ for some $z$; (D1) every class of $\Hdg^1$ is $\cl_1(z)$ for some $z$. Here $L^m\colon H^k\to H^{k+m}$ is the $m$-fold composite $L_{k+m-1}\circ\cdots\circ L_k$ ($L^0$ is the identity), $L'^m$ is defined in the same way, and $H^{k+m}$ is read as $H^{n-k}$ when $k+m=n-k$."
 @quote: "There is no graded Weil datum of dimension $n\le3$ with a degree $k\le n$ and a class $\gamma\in\Hdg^k$ with $\cl_k(z)\neq\gamma$ for all $z$."
@@ -420,7 +420,7 @@ def paper_claim_weil_low_dim_empty : Prop :=
 
 /-- Paper statement for `Hodge.Interface.min_counterexample_bounds`.
 @paper: paper/HODGE_DISPROOF_Technical_Monograph_2026.tex
-@sha256: 2984969e5ba7c7bf8ebc965f311d809ffc883b792f599cf3abfa3582bdd4b353
+@sha256: 016982b4561fbdd466274aebe2a0217b8d328a148923d878b34a588f152640e6
 @section: Section 3 (What Is Lean-Checked), The formal theorem statements
 @quote: "A graded Weil datum of dimension $n\in\mathbb{N}$ consists of $\mathbb{Q}$-vector spaces $\mathrm{CH}^k$ and $H^k$ ($k\in\mathbb{N}$, all in Lean's lowest universe, each $H^k$ finite-dimensional), subspaces $\Hdg^k\subseteq H^k$, linear maps $\cl_k\colon\mathrm{CH}^k\to H^k$ with values in $\Hdg^k$, linear maps $L_k\colon H^k\to H^{k+1}$ and $L'_k\colon\mathrm{CH}^k\to\mathrm{CH}^{k+1}$ with $\cl_{k+1}\circ L'_k=L_k\circ\cl_k$ and $L_k(\Hdg^k)\subseteq\Hdg^{k+1}$, such that $H^k$ and $\mathrm{CH}^k$ have at most one element for $k>n$, together with a class $[X]\in\mathrm{CH}^0$ with $\cl_0[X]\neq0$, a class $h\in\mathrm{CH}^1$, a linear isomorphism $H^n\cong\mathbb{Q}$ and, for $k\le n$, an injective linear map $H^k\to\mathrm{Hom}(H^{n-k},\mathbb{Q})$, satisfying four assumed conditions: (HL) for $2k\le n$ the iterate $L^{n-2k}\colon H^k\to H^{n-k}$ is a linear isomorphism; (IL) for $k\le1$ and $2k\le n$ every class of $\Hdg^{n-k}$ is $L^{n-2k}(\alpha)$ for some $\alpha\in\Hdg^k$; (D0) every class of $\Hdg^0$ is $\cl_0(z)$ for some $z$; (D1) every class of $\Hdg^1$ is $\cl_1(z)$ for some $z$. Here $L^m\colon H^k\to H^{k+m}$ is the $m$-fold composite $L_{k+m-1}\circ\cdots\circ L_k$ ($L^0$ is the identity), $L'^m$ is defined in the same way, and $H^{k+m}$ is read as $H^{n-k}$ when $k+m=n-k$."
 @quote: "If a graded Weil datum of dimension $n$ has a degree $k\le n$ and a class $\gamma\in\Hdg^k$ with $\cl_k(z)\neq\gamma$ for all $z$, then $4\le n$, $2\le k$ and $k+2\le n$."
@@ -431,7 +431,7 @@ def paper_claim_weil_min_bounds : Prop :=
 
 /-- Paper statement for `Hodge.Interface.fourfold_codim2_inhabited_under_weil_axioms`.
 @paper: paper/HODGE_DISPROOF_Technical_Monograph_2026.tex
-@sha256: 2984969e5ba7c7bf8ebc965f311d809ffc883b792f599cf3abfa3582bdd4b353
+@sha256: 016982b4561fbdd466274aebe2a0217b8d328a148923d878b34a588f152640e6
 @section: Section 3 (What Is Lean-Checked), The formal theorem statements
 @quote: "A graded Weil datum of dimension $n\in\mathbb{N}$ consists of $\mathbb{Q}$-vector spaces $\mathrm{CH}^k$ and $H^k$ ($k\in\mathbb{N}$, all in Lean's lowest universe, each $H^k$ finite-dimensional), subspaces $\Hdg^k\subseteq H^k$, linear maps $\cl_k\colon\mathrm{CH}^k\to H^k$ with values in $\Hdg^k$, linear maps $L_k\colon H^k\to H^{k+1}$ and $L'_k\colon\mathrm{CH}^k\to\mathrm{CH}^{k+1}$ with $\cl_{k+1}\circ L'_k=L_k\circ\cl_k$ and $L_k(\Hdg^k)\subseteq\Hdg^{k+1}$, such that $H^k$ and $\mathrm{CH}^k$ have at most one element for $k>n$, together with a class $[X]\in\mathrm{CH}^0$ with $\cl_0[X]\neq0$, a class $h\in\mathrm{CH}^1$, a linear isomorphism $H^n\cong\mathbb{Q}$ and, for $k\le n$, an injective linear map $H^k\to\mathrm{Hom}(H^{n-k},\mathbb{Q})$, satisfying four assumed conditions: (HL) for $2k\le n$ the iterate $L^{n-2k}\colon H^k\to H^{n-k}$ is a linear isomorphism; (IL) for $k\le1$ and $2k\le n$ every class of $\Hdg^{n-k}$ is $L^{n-2k}(\alpha)$ for some $\alpha\in\Hdg^k$; (D0) every class of $\Hdg^0$ is $\cl_0(z)$ for some $z$; (D1) every class of $\Hdg^1$ is $\cl_1(z)$ for some $z$. Here $L^m\colon H^k\to H^{k+m}$ is the $m$-fold composite $L_{k+m-1}\circ\cdots\circ L_k$ ($L^0$ is the identity), $L'^m$ is defined in the same way, and $H^{k+m}$ is read as $H^{n-k}$ when $k+m=n-k$."
 @quote: "There is a graded Weil datum of dimension $4$ with a class $\gamma\in\Hdg^2$ such that $\cl_2(z)\neq\gamma$ for all $z\in\mathrm{CH}^2$."
@@ -441,7 +441,7 @@ def paper_claim_weil_fourfold_model : Prop :=
 
 /-- Paper statement for `Hodge.Interface.dim4_codim2_not_forced_by_interface`.
 @paper: paper/HODGE_DISPROOF_Technical_Monograph_2026.tex
-@sha256: 2984969e5ba7c7bf8ebc965f311d809ffc883b792f599cf3abfa3582bdd4b353
+@sha256: 016982b4561fbdd466274aebe2a0217b8d328a148923d878b34a588f152640e6
 @section: Section 3 (What Is Lean-Checked), The formal theorem statements
 @quote: "A graded Weil datum of dimension $n\in\mathbb{N}$ consists of $\mathbb{Q}$-vector spaces $\mathrm{CH}^k$ and $H^k$ ($k\in\mathbb{N}$, all in Lean's lowest universe, each $H^k$ finite-dimensional), subspaces $\Hdg^k\subseteq H^k$, linear maps $\cl_k\colon\mathrm{CH}^k\to H^k$ with values in $\Hdg^k$, linear maps $L_k\colon H^k\to H^{k+1}$ and $L'_k\colon\mathrm{CH}^k\to\mathrm{CH}^{k+1}$ with $\cl_{k+1}\circ L'_k=L_k\circ\cl_k$ and $L_k(\Hdg^k)\subseteq\Hdg^{k+1}$, such that $H^k$ and $\mathrm{CH}^k$ have at most one element for $k>n$, together with a class $[X]\in\mathrm{CH}^0$ with $\cl_0[X]\neq0$, a class $h\in\mathrm{CH}^1$, a linear isomorphism $H^n\cong\mathbb{Q}$ and, for $k\le n$, an injective linear map $H^k\to\mathrm{Hom}(H^{n-k},\mathbb{Q})$, satisfying four assumed conditions: (HL) for $2k\le n$ the iterate $L^{n-2k}\colon H^k\to H^{n-k}$ is a linear isomorphism; (IL) for $k\le1$ and $2k\le n$ every class of $\Hdg^{n-k}$ is $L^{n-2k}(\alpha)$ for some $\alpha\in\Hdg^k$; (D0) every class of $\Hdg^0$ is $\cl_0(z)$ for some $z$; (D1) every class of $\Hdg^1$ is $\cl_1(z)$ for some $z$. Here $L^m\colon H^k\to H^{k+m}$ is the $m$-fold composite $L_{k+m-1}\circ\cdots\circ L_k$ ($L^0$ is the identity), $L'^m$ is defined in the same way, and $H^{k+m}$ is read as $H^{n-k}$ when $k+m=n-k$."
 @quote: "It is not the case that in every graded Weil datum of dimension $4$ every class $\gamma\in\Hdg^2$ equals $\cl_2(z)$ for some $z$."
@@ -451,7 +451,7 @@ def paper_claim_weil_dim4_not_forced : Prop :=
 
 /-- Paper statement for `Hodge.Interface.weil_axioms_sharp_threshold`.
 @paper: paper/HODGE_DISPROOF_Technical_Monograph_2026.tex
-@sha256: 2984969e5ba7c7bf8ebc965f311d809ffc883b792f599cf3abfa3582bdd4b353
+@sha256: 016982b4561fbdd466274aebe2a0217b8d328a148923d878b34a588f152640e6
 @section: Section 3 (What Is Lean-Checked), The formal theorem statements
 @quote: "A graded Weil datum of dimension $n\in\mathbb{N}$ consists of $\mathbb{Q}$-vector spaces $\mathrm{CH}^k$ and $H^k$ ($k\in\mathbb{N}$, all in Lean's lowest universe, each $H^k$ finite-dimensional), subspaces $\Hdg^k\subseteq H^k$, linear maps $\cl_k\colon\mathrm{CH}^k\to H^k$ with values in $\Hdg^k$, linear maps $L_k\colon H^k\to H^{k+1}$ and $L'_k\colon\mathrm{CH}^k\to\mathrm{CH}^{k+1}$ with $\cl_{k+1}\circ L'_k=L_k\circ\cl_k$ and $L_k(\Hdg^k)\subseteq\Hdg^{k+1}$, such that $H^k$ and $\mathrm{CH}^k$ have at most one element for $k>n$, together with a class $[X]\in\mathrm{CH}^0$ with $\cl_0[X]\neq0$, a class $h\in\mathrm{CH}^1$, a linear isomorphism $H^n\cong\mathbb{Q}$ and, for $k\le n$, an injective linear map $H^k\to\mathrm{Hom}(H^{n-k},\mathbb{Q})$, satisfying four assumed conditions: (HL) for $2k\le n$ the iterate $L^{n-2k}\colon H^k\to H^{n-k}$ is a linear isomorphism; (IL) for $k\le1$ and $2k\le n$ every class of $\Hdg^{n-k}$ is $L^{n-2k}(\alpha)$ for some $\alpha\in\Hdg^k$; (D0) every class of $\Hdg^0$ is $\cl_0(z)$ for some $z$; (D1) every class of $\Hdg^1$ is $\cl_1(z)$ for some $z$. Here $L^m\colon H^k\to H^{k+m}$ is the $m$-fold composite $L_{k+m-1}\circ\cdots\circ L_k$ ($L^0$ is the identity), $L'^m$ is defined in the same way, and $H^{k+m}$ is read as $H^{n-k}$ when $k+m=n-k$."
 @quote: "The following three statements hold together: if a graded Weil datum of dimension $n$ has a degree $k\le n$ and a class $\gamma\in\Hdg^k$ with $\cl_k(z)\neq\gamma$ for all $z$, then $4\le n$, $2\le k$ and $k+2\le n$; for no $m\le3$ is there a graded Weil datum of dimension $m$ with a degree $k\le m$ and a class $\gamma\in\Hdg^k$ with $\cl_k(z)\neq\gamma$ for all $z$; and there is a graded Weil datum of dimension $4$ with a class $\gamma\in\Hdg^2$ such that $\cl_2(z)\neq\gamma$ for all $z$."
@@ -465,7 +465,7 @@ def paper_claim_weil_sharp_threshold : Prop :=
 
 /-- Paper statement for `Hodge.Interface.zero_is_algebraic`.
 @paper: paper/HODGE_DISPROOF_Technical_Monograph_2026.tex
-@sha256: 2984969e5ba7c7bf8ebc965f311d809ffc883b792f599cf3abfa3582bdd4b353
+@sha256: 016982b4561fbdd466274aebe2a0217b8d328a148923d878b34a588f152640e6
 @section: Section 3 (What Is Lean-Checked), The formal theorem statements
 @quote: "A graded Weil datum of dimension $n\in\mathbb{N}$ consists of $\mathbb{Q}$-vector spaces $\mathrm{CH}^k$ and $H^k$ ($k\in\mathbb{N}$, all in Lean's lowest universe, each $H^k$ finite-dimensional), subspaces $\Hdg^k\subseteq H^k$, linear maps $\cl_k\colon\mathrm{CH}^k\to H^k$ with values in $\Hdg^k$, linear maps $L_k\colon H^k\to H^{k+1}$ and $L'_k\colon\mathrm{CH}^k\to\mathrm{CH}^{k+1}$ with $\cl_{k+1}\circ L'_k=L_k\circ\cl_k$ and $L_k(\Hdg^k)\subseteq\Hdg^{k+1}$, such that $H^k$ and $\mathrm{CH}^k$ have at most one element for $k>n$, together with a class $[X]\in\mathrm{CH}^0$ with $\cl_0[X]\neq0$, a class $h\in\mathrm{CH}^1$, a linear isomorphism $H^n\cong\mathbb{Q}$ and, for $k\le n$, an injective linear map $H^k\to\mathrm{Hom}(H^{n-k},\mathbb{Q})$, satisfying four assumed conditions: (HL) for $2k\le n$ the iterate $L^{n-2k}\colon H^k\to H^{n-k}$ is a linear isomorphism; (IL) for $k\le1$ and $2k\le n$ every class of $\Hdg^{n-k}$ is $L^{n-2k}(\alpha)$ for some $\alpha\in\Hdg^k$; (D0) every class of $\Hdg^0$ is $\cl_0(z)$ for some $z$; (D1) every class of $\Hdg^1$ is $\cl_1(z)$ for some $z$. Here $L^m\colon H^k\to H^{k+m}$ is the $m$-fold composite $L_{k+m-1}\circ\cdots\circ L_k$ ($L^0$ is the identity), $L'^m$ is defined in the same way, and $H^{k+m}$ is read as $H^{n-k}$ when $k+m=n-k$."
 @quote: "In every graded Weil datum, for every $k$ there is $z\in\mathrm{CH}^k$ with $\cl_k(z)=0$."
@@ -475,7 +475,7 @@ def paper_claim_weil_zero_alg : Prop :=
 
 /-- Paper statement for `Hodge.Interface.hyperplane_power_is_algebraic`.
 @paper: paper/HODGE_DISPROOF_Technical_Monograph_2026.tex
-@sha256: 2984969e5ba7c7bf8ebc965f311d809ffc883b792f599cf3abfa3582bdd4b353
+@sha256: 016982b4561fbdd466274aebe2a0217b8d328a148923d878b34a588f152640e6
 @section: Section 3 (What Is Lean-Checked), The formal theorem statements
 @quote: "A graded Weil datum of dimension $n\in\mathbb{N}$ consists of $\mathbb{Q}$-vector spaces $\mathrm{CH}^k$ and $H^k$ ($k\in\mathbb{N}$, all in Lean's lowest universe, each $H^k$ finite-dimensional), subspaces $\Hdg^k\subseteq H^k$, linear maps $\cl_k\colon\mathrm{CH}^k\to H^k$ with values in $\Hdg^k$, linear maps $L_k\colon H^k\to H^{k+1}$ and $L'_k\colon\mathrm{CH}^k\to\mathrm{CH}^{k+1}$ with $\cl_{k+1}\circ L'_k=L_k\circ\cl_k$ and $L_k(\Hdg^k)\subseteq\Hdg^{k+1}$, such that $H^k$ and $\mathrm{CH}^k$ have at most one element for $k>n$, together with a class $[X]\in\mathrm{CH}^0$ with $\cl_0[X]\neq0$, a class $h\in\mathrm{CH}^1$, a linear isomorphism $H^n\cong\mathbb{Q}$ and, for $k\le n$, an injective linear map $H^k\to\mathrm{Hom}(H^{n-k},\mathbb{Q})$, satisfying four assumed conditions: (HL) for $2k\le n$ the iterate $L^{n-2k}\colon H^k\to H^{n-k}$ is a linear isomorphism; (IL) for $k\le1$ and $2k\le n$ every class of $\Hdg^{n-k}$ is $L^{n-2k}(\alpha)$ for some $\alpha\in\Hdg^k$; (D0) every class of $\Hdg^0$ is $\cl_0(z)$ for some $z$; (D1) every class of $\Hdg^1$ is $\cl_1(z)$ for some $z$. Here $L^m\colon H^k\to H^{k+m}$ is the $m$-fold composite $L_{k+m-1}\circ\cdots\circ L_k$ ($L^0$ is the identity), $L'^m$ is defined in the same way, and $H^{k+m}$ is read as $H^{n-k}$ when $k+m=n-k$."
 @quote: "In every graded Weil datum, for every $k$ there is $z\in\mathrm{CH}^k$ with $\cl_k(z)=L^k(\cl_0[X])$, where $L^k(\cl_0[X])\in H^{0+k}$ is read in $H^k$."
@@ -509,7 +509,7 @@ attribute [instance] WeilBSData.addP WeilBSData.modP WeilBSData.addQ WeilBSData.
 
 /-- Paper statement for `Hodge.Interface.hodge_fourfold_of_trivial_ch0`.
 @paper: paper/HODGE_DISPROOF_Technical_Monograph_2026.tex
-@sha256: 2984969e5ba7c7bf8ebc965f311d809ffc883b792f599cf3abfa3582bdd4b353
+@sha256: 016982b4561fbdd466274aebe2a0217b8d328a148923d878b34a588f152640e6
 @section: Section 3 (What Is Lean-Checked), The formal theorem statements
 @quote: "A Bloch--Srinivas datum on a graded Weil datum $D$ of dimension $n$ consists of $\mathbb{Q}$-vector spaces $P^k$ and $Q^k$ ($k\in\mathbb{N}$, in Lean's lowest universe) with linear maps $P^k\to Q^k$, a linear map $\deg\colon\mathrm{CH}^n\to\mathbb{Q}$ with $\deg(z)$ equal to the image of $\cl_n(z)$ under $H^n\cong\mathbb{Q}$, a class $\Delta\in P^n$, and linear maps $a_k\colon P^n\to\mathrm{Hom}(H^k,H^k)$ with $a_k(\Delta)$ the identity, satisfying the assumed condition (BS): if $\deg$ is injective then for every $k$ with $1\le k\le n$ there are a graded Weil datum $E$ of some dimension $m<n$ and linear maps $p_*\colon\mathrm{CH}^{k-1}_E\to\mathrm{CH}^k$, $p_*\colon H^{k-1}_E\to H^k$ and $p^*\colon H^k\to H^{k-1}_E$ with $\cl_k\circ p_*=p_*\circ\cl^E_{k-1}$, $p^*(\Hdg^k)\subseteq\Hdg^{k-1}_E$ and $p_*\circ p^*=a_k(\Delta)$."
 @quote: "Assuming the Bloch--Srinivas factorization condition (BS): for every graded Weil datum of dimension $4$ with a Bloch--Srinivas datum whose map $\deg$ is injective, every $\gamma\in\Hdg^2$ equals $\cl_2(z)$ for some $z$."
@@ -520,7 +520,7 @@ def paper_claim_bs_fourfold : Prop :=
 
 /-- Paper statement for `Hodge.Interface.no_bloch_srinivas_of_missed_class`.
 @paper: paper/HODGE_DISPROOF_Technical_Monograph_2026.tex
-@sha256: 2984969e5ba7c7bf8ebc965f311d809ffc883b792f599cf3abfa3582bdd4b353
+@sha256: 016982b4561fbdd466274aebe2a0217b8d328a148923d878b34a588f152640e6
 @section: Section 3 (What Is Lean-Checked), The formal theorem statements
 @quote: "A Bloch--Srinivas datum on a graded Weil datum $D$ of dimension $n$ consists of $\mathbb{Q}$-vector spaces $P^k$ and $Q^k$ ($k\in\mathbb{N}$, in Lean's lowest universe) with linear maps $P^k\to Q^k$, a linear map $\deg\colon\mathrm{CH}^n\to\mathbb{Q}$ with $\deg(z)$ equal to the image of $\cl_n(z)$ under $H^n\cong\mathbb{Q}$, a class $\Delta\in P^n$, and linear maps $a_k\colon P^n\to\mathrm{Hom}(H^k,H^k)$ with $a_k(\Delta)$ the identity, satisfying the assumed condition (BS): if $\deg$ is injective then for every $k$ with $1\le k\le n$ there are a graded Weil datum $E$ of some dimension $m<n$ and linear maps $p_*\colon\mathrm{CH}^{k-1}_E\to\mathrm{CH}^k$, $p_*\colon H^{k-1}_E\to H^k$ and $p^*\colon H^k\to H^{k-1}_E$ with $\cl_k\circ p_*=p_*\circ\cl^E_{k-1}$, $p^*(\Hdg^k)\subseteq\Hdg^{k-1}_E$ and $p_*\circ p^*=a_k(\Delta)$."
 @quote: "A graded Weil datum of dimension $4$ for which $z\mapsto(\text{image of }\cl_4(z)\text{ under }H^4\cong\mathbb{Q})$ is injective and which has a class $\gamma\in\Hdg^2$ with $\cl_2(z)\neq\gamma$ for all $z$ carries no Bloch--Srinivas datum."
@@ -531,7 +531,7 @@ def paper_claim_bs_no_data : Prop :=
 
 /-- Paper statement for `Hodge.Interface.surviving_fourfold_has_nontrivial_ch0`.
 @paper: paper/HODGE_DISPROOF_Technical_Monograph_2026.tex
-@sha256: 2984969e5ba7c7bf8ebc965f311d809ffc883b792f599cf3abfa3582bdd4b353
+@sha256: 016982b4561fbdd466274aebe2a0217b8d328a148923d878b34a588f152640e6
 @section: Section 3 (What Is Lean-Checked), The formal theorem statements
 @quote: "A Bloch--Srinivas datum on a graded Weil datum $D$ of dimension $n$ consists of $\mathbb{Q}$-vector spaces $P^k$ and $Q^k$ ($k\in\mathbb{N}$, in Lean's lowest universe) with linear maps $P^k\to Q^k$, a linear map $\deg\colon\mathrm{CH}^n\to\mathbb{Q}$ with $\deg(z)$ equal to the image of $\cl_n(z)$ under $H^n\cong\mathbb{Q}$, a class $\Delta\in P^n$, and linear maps $a_k\colon P^n\to\mathrm{Hom}(H^k,H^k)$ with $a_k(\Delta)$ the identity, satisfying the assumed condition (BS): if $\deg$ is injective then for every $k$ with $1\le k\le n$ there are a graded Weil datum $E$ of some dimension $m<n$ and linear maps $p_*\colon\mathrm{CH}^{k-1}_E\to\mathrm{CH}^k$, $p_*\colon H^{k-1}_E\to H^k$ and $p^*\colon H^k\to H^{k-1}_E$ with $\cl_k\circ p_*=p_*\circ\cl^E_{k-1}$, $p^*(\Hdg^k)\subseteq\Hdg^{k-1}_E$ and $p_*\circ p^*=a_k(\Delta)$."
 @quote: "If a graded Weil datum of dimension $4$ has a class $\gamma\in\Hdg^2$ with $\cl_2(z)\neq\gamma$ for all $z$, then for every Bloch--Srinivas datum on it the map $\deg$ is not injective."
@@ -542,7 +542,7 @@ def paper_claim_bs_surviving : Prop :=
 
 /-- Paper statement for `Hodge.Interface.blochSrinivasData_nonempty_example`.
 @paper: paper/HODGE_DISPROOF_Technical_Monograph_2026.tex
-@sha256: 2984969e5ba7c7bf8ebc965f311d809ffc883b792f599cf3abfa3582bdd4b353
+@sha256: 016982b4561fbdd466274aebe2a0217b8d328a148923d878b34a588f152640e6
 @section: Section 3 (What Is Lean-Checked), The formal theorem statements
 @quote: "A Bloch--Srinivas datum on a graded Weil datum $D$ of dimension $n$ consists of $\mathbb{Q}$-vector spaces $P^k$ and $Q^k$ ($k\in\mathbb{N}$, in Lean's lowest universe) with linear maps $P^k\to Q^k$, a linear map $\deg\colon\mathrm{CH}^n\to\mathbb{Q}$ with $\deg(z)$ equal to the image of $\cl_n(z)$ under $H^n\cong\mathbb{Q}$, a class $\Delta\in P^n$, and linear maps $a_k\colon P^n\to\mathrm{Hom}(H^k,H^k)$ with $a_k(\Delta)$ the identity, satisfying the assumed condition (BS): if $\deg$ is injective then for every $k$ with $1\le k\le n$ there are a graded Weil datum $E$ of some dimension $m<n$ and linear maps $p_*\colon\mathrm{CH}^{k-1}_E\to\mathrm{CH}^k$, $p_*\colon H^{k-1}_E\to H^k$ and $p^*\colon H^k\to H^{k-1}_E$ with $\cl_k\circ p_*=p_*\circ\cl^E_{k-1}$, $p^*(\Hdg^k)\subseteq\Hdg^{k-1}_E$ and $p_*\circ p^*=a_k(\Delta)$."
 @quote: "There are a graded Weil datum and a Bloch--Srinivas datum on it whose map $\deg$ is injective."
