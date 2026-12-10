@@ -90,7 +90,10 @@ for n in locked:
     short = n.split(".")[-1]
     if not re.search(r"^theorem\s+(\S+\.)?%s\b" % re.escape(short), allsrc, re.M): die("locked-name-is-not-a-theorem-" + n)
 print("static checks: PASS (%d entries; %d theorems stated in Section 3, all locked)" % (len(lock["entries"]), len(set(listed))))
-print("approval status: " + lock["approval"]["status"])
+from collections import Counter
+tally = Counter(e.get("approval", {}).get("status", lock["approval"]["status"]) for e in lock["entries"])
+if any(st == "VERIFIED" for st in tally): die("approval-status-VERIFIED-is-not-an-author-approval")
+print("approval status: " + "; ".join("%s (%d entries)" % (st, c) for st, c in sorted(tally.items())))
 PY
 
 stage "paper checks (names, counts and file table against the Lean sources)"

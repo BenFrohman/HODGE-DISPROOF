@@ -25,10 +25,10 @@
   ],
   "paper": {
     "path": "paper/HODGE_DISPROOF_Technical_Monograph_2026.tex",
-    "sha256": "7c0e11d7b1ef39f9a009ed8c6ed874bc0635babfde2018371285ea5f5e10a635",
+    "sha256": "e7a5812f2dd2494d250f3d0c97a7c792115d363abb97fda78985a77385ffa046",
     "section": "Section 3 (What Is Lean-Checked), The formal theorem statements"
   },
-  "transcriptionRegionSha256": "14bdcc12afc7c2feed461f7824911e64009aab9f05c0b996cb14e0ceac745dc0",
+  "transcriptionRegionSha256": "b51e5b6577d425180b66bd2d3d3f074d91ec7efd474304986d3184fc71d485fb",
   "entries": [
     {
       "id": "algebraic_le_hodge",
@@ -416,6 +416,175 @@
       "formalClaimSha256": "c474a00f0b93466443dda20bcc41692a0843a28b00dd76c78f92d67850255e1a",
       "correspondenceSha256": "c3794bbda530b039006e3e87b5ad4a2e8befdc142e3a62560e7df001132e7524",
       "publicTheoremSha256": "764ba2b8aa5aa416682b7ec4867abab01d1f11e60cdd08daad4671c5782fbd01"
+    },
+    {
+      "id": "weil_ch0",
+      "approval": {
+        "status": "PENDING AUTHOR APPROVAL",
+        "evidence": "none yet: added after the 2026-12-10 10:38 CT sign-off, which covered only the 24 earlier entries"
+      },
+      "leanTheorem": "Hodge.Interface.ch0_nontrivial",
+      "publicTheorem": "Hodge.Semantics.weil_ch0_locked",
+      "quotes": [
+        "A graded Weil datum of dimension $n\\in\\mathbb{N}$ consists of $\\mathbb{Q}$-vector spaces $\\mathrm{CH}^k$ and $H^k$ ($k\\in\\mathbb{N}$, all in Lean's lowest universe, each $H^k$ finite-dimensional), subspaces $\\Hdg^k\\subseteq H^k$, linear maps $\\cl_k\\colon\\mathrm{CH}^k\\to H^k$ with values in $\\Hdg^k$, linear maps $L_k\\colon H^k\\to H^{k+1}$ and $L'_k\\colon\\mathrm{CH}^k\\to\\mathrm{CH}^{k+1}$ with $\\cl_{k+1}\\circ L'_k=L_k\\circ\\cl_k$ and $L_k(\\Hdg^k)\\subseteq\\Hdg^{k+1}$, such that $H^k$ and $\\mathrm{CH}^k$ have at most one element for $k>n$, together with a class $[X]\\in\\mathrm{CH}^0$ with $\\cl_0[X]\\neq0$, a class $h\\in\\mathrm{CH}^1$, a linear isomorphism $H^n\\cong\\mathbb{Q}$ and, for $k\\le n$, an injective linear map $H^k\\to\\mathrm{Hom}(H^{n-k},\\mathbb{Q})$, satisfying four assumed conditions: (HL) for $2k\\le n$ the iterate $L^{n-2k}\\colon H^k\\to H^{n-k}$ is a linear isomorphism; (IL) for $k\\le1$ and $2k\\le n$ every class of $\\Hdg^{n-k}$ is $L^{n-2k}(\\alpha)$ for some $\\alpha\\in\\Hdg^k$; (D0) every class of $\\Hdg^0$ is $\\cl_0(z)$ for some $z$; (D1) every class of $\\Hdg^1$ is $\\cl_1(z)$ for some $z$. Here $L^m\\colon H^k\\to H^{k+m}$ is the $m$-fold composite $L_{k+m-1}\\circ\\cdots\\circ L_k$ ($L^0$ is the identity), $L'^m$ is defined in the same way, and $H^{k+m}$ is read as $H^{n-k}$ when $k+m=n-k$.",
+        "In every graded Weil datum, $\\mathrm{CH}^0$ is nontrivial."
+      ],
+      "paperClaimSha256": "e256f7fdb02504430bfc22998dc157c4c05a45cbaf3cb5115fd43b7b12bb8718",
+      "formalClaimSha256": "e0e4d06789f2507ced6bdde72e37d4028f57105f2dffb9df050ed099f7fcf994",
+      "correspondenceSha256": "3320eb805dfa6dd1725bb16dd7bd7c9bb0b5b268e2993109460afa5c0fac1218",
+      "publicTheoremSha256": "82fc03a360d38ec4ab8fd66515f53a6a233441819a075fa5e32c4efd20b2aaa6"
+    },
+    {
+      "id": "weil_cl_comm",
+      "approval": {
+        "status": "PENDING AUTHOR APPROVAL",
+        "evidence": "none yet: added after the 2026-12-10 10:38 CT sign-off, which covered only the 24 earlier entries"
+      },
+      "leanTheorem": "Hodge.Interface.cl_comm_iterL",
+      "publicTheorem": "Hodge.Semantics.weil_cl_comm_locked",
+      "quotes": [
+        "Let $E^k$ and $F^k$ ($k\\in\\mathbb{N}$) be $\\mathbb{Q}$-vector spaces in Lean's lowest universe with linear maps $L_k\\colon E^k\\to E^{k+1}$, $L'_k\\colon F^k\\to F^{k+1}$ and $c_k\\colon F^k\\to E^k$ such that $c_{k+1}\\circ L'_k=L_k\\circ c_k$ for all $k$. Then $c_{k+m}(L'^m z)=L^m(c_k z)$ for all $k$, $m$ and $z\\in F^k$, where $L^m$ and $L'^m$ are the $m$-fold composites."
+      ],
+      "paperClaimSha256": "ae7015c4ae5f2e43391485372f0fa6cf1d89a1ab4c968f1e1c624f04654213eb",
+      "formalClaimSha256": "9c449c31ec883d325487f2e53b25941e0096e1e1fa94cbafd037d4f67457092e",
+      "correspondenceSha256": "237c10a2ae239eee0673c2e94b16c456ff97f6427551ab32fde5829002edc585",
+      "publicTheoremSha256": "4a6c714bf5823a2d2f535e2888abd4da91a2e15a2a8327e2c98555668094bc98"
+    },
+    {
+      "id": "weil_dim_le_three",
+      "approval": {
+        "status": "PENDING AUTHOR APPROVAL",
+        "evidence": "none yet: added after the 2026-12-10 10:38 CT sign-off, which covered only the 24 earlier entries"
+      },
+      "leanTheorem": "Hodge.Interface.hodge_true_in_dim_le_three",
+      "publicTheorem": "Hodge.Semantics.weil_dim_le_three_locked",
+      "quotes": [
+        "A graded Weil datum of dimension $n\\in\\mathbb{N}$ consists of $\\mathbb{Q}$-vector spaces $\\mathrm{CH}^k$ and $H^k$ ($k\\in\\mathbb{N}$, all in Lean's lowest universe, each $H^k$ finite-dimensional), subspaces $\\Hdg^k\\subseteq H^k$, linear maps $\\cl_k\\colon\\mathrm{CH}^k\\to H^k$ with values in $\\Hdg^k$, linear maps $L_k\\colon H^k\\to H^{k+1}$ and $L'_k\\colon\\mathrm{CH}^k\\to\\mathrm{CH}^{k+1}$ with $\\cl_{k+1}\\circ L'_k=L_k\\circ\\cl_k$ and $L_k(\\Hdg^k)\\subseteq\\Hdg^{k+1}$, such that $H^k$ and $\\mathrm{CH}^k$ have at most one element for $k>n$, together with a class $[X]\\in\\mathrm{CH}^0$ with $\\cl_0[X]\\neq0$, a class $h\\in\\mathrm{CH}^1$, a linear isomorphism $H^n\\cong\\mathbb{Q}$ and, for $k\\le n$, an injective linear map $H^k\\to\\mathrm{Hom}(H^{n-k},\\mathbb{Q})$, satisfying four assumed conditions: (HL) for $2k\\le n$ the iterate $L^{n-2k}\\colon H^k\\to H^{n-k}$ is a linear isomorphism; (IL) for $k\\le1$ and $2k\\le n$ every class of $\\Hdg^{n-k}$ is $L^{n-2k}(\\alpha)$ for some $\\alpha\\in\\Hdg^k$; (D0) every class of $\\Hdg^0$ is $\\cl_0(z)$ for some $z$; (D1) every class of $\\Hdg^1$ is $\\cl_1(z)$ for some $z$. Here $L^m\\colon H^k\\to H^{k+m}$ is the $m$-fold composite $L_{k+m-1}\\circ\\cdots\\circ L_k$ ($L^0$ is the identity), $L'^m$ is defined in the same way, and $H^{k+m}$ is read as $H^{n-k}$ when $k+m=n-k$.",
+        "For every graded Weil datum of dimension $n\\le3$, every $k\\le n$ and every $\\gamma\\in\\Hdg^k$ there is $z\\in\\mathrm{CH}^k$ with $\\cl_k(z)=\\gamma$."
+      ],
+      "paperClaimSha256": "ea4f8a5e0635e41b2ac10e809fd011c8ca7227e8769c3b01034641d7ec310891",
+      "formalClaimSha256": "c1278fbe05d07984e326744efb46bfd0151280475ba63078dda6ae79bf41542f",
+      "correspondenceSha256": "19d77a244fadf819ce8c74e6f345c4c8323930dff4b13fdaf9906e9ca10d4af2",
+      "publicTheoremSha256": "3767496609c13936838d461e8c5efafdeffb0b3e87192da98115ed6d921f3c96"
+    },
+    {
+      "id": "weil_low_dim_empty",
+      "approval": {
+        "status": "PENDING AUTHOR APPROVAL",
+        "evidence": "none yet: added after the 2026-12-10 10:38 CT sign-off, which covered only the 24 earlier entries"
+      },
+      "leanTheorem": "Hodge.Interface.low_dim_disproof_isEmpty",
+      "publicTheorem": "Hodge.Semantics.weil_low_dim_empty_locked",
+      "quotes": [
+        "A graded Weil datum of dimension $n\\in\\mathbb{N}$ consists of $\\mathbb{Q}$-vector spaces $\\mathrm{CH}^k$ and $H^k$ ($k\\in\\mathbb{N}$, all in Lean's lowest universe, each $H^k$ finite-dimensional), subspaces $\\Hdg^k\\subseteq H^k$, linear maps $\\cl_k\\colon\\mathrm{CH}^k\\to H^k$ with values in $\\Hdg^k$, linear maps $L_k\\colon H^k\\to H^{k+1}$ and $L'_k\\colon\\mathrm{CH}^k\\to\\mathrm{CH}^{k+1}$ with $\\cl_{k+1}\\circ L'_k=L_k\\circ\\cl_k$ and $L_k(\\Hdg^k)\\subseteq\\Hdg^{k+1}$, such that $H^k$ and $\\mathrm{CH}^k$ have at most one element for $k>n$, together with a class $[X]\\in\\mathrm{CH}^0$ with $\\cl_0[X]\\neq0$, a class $h\\in\\mathrm{CH}^1$, a linear isomorphism $H^n\\cong\\mathbb{Q}$ and, for $k\\le n$, an injective linear map $H^k\\to\\mathrm{Hom}(H^{n-k},\\mathbb{Q})$, satisfying four assumed conditions: (HL) for $2k\\le n$ the iterate $L^{n-2k}\\colon H^k\\to H^{n-k}$ is a linear isomorphism; (IL) for $k\\le1$ and $2k\\le n$ every class of $\\Hdg^{n-k}$ is $L^{n-2k}(\\alpha)$ for some $\\alpha\\in\\Hdg^k$; (D0) every class of $\\Hdg^0$ is $\\cl_0(z)$ for some $z$; (D1) every class of $\\Hdg^1$ is $\\cl_1(z)$ for some $z$. Here $L^m\\colon H^k\\to H^{k+m}$ is the $m$-fold composite $L_{k+m-1}\\circ\\cdots\\circ L_k$ ($L^0$ is the identity), $L'^m$ is defined in the same way, and $H^{k+m}$ is read as $H^{n-k}$ when $k+m=n-k$.",
+        "There is no graded Weil datum of dimension $n\\le3$ with a degree $k\\le n$ and a class $\\gamma\\in\\Hdg^k$ with $\\cl_k(z)\\neq\\gamma$ for all $z$."
+      ],
+      "paperClaimSha256": "8b7ba8caf9c41cc2ff18daec8f4e4f5d9ffb7561932f59f1329862b4d12f1557",
+      "formalClaimSha256": "5d9e4209dd09968b39d4b92aea83aa7459bd76abe0eea9f3358ce2a17f7c5109",
+      "correspondenceSha256": "d365448253c66ccdb019971567b21194e3a98754ce2295652272957ade80e2ea",
+      "publicTheoremSha256": "b4b7a386585c7afca094176f33d021c6fe38a2d294b3c58467f8d244f019f76a"
+    },
+    {
+      "id": "weil_min_bounds",
+      "approval": {
+        "status": "PENDING AUTHOR APPROVAL",
+        "evidence": "none yet: added after the 2026-12-10 10:38 CT sign-off, which covered only the 24 earlier entries"
+      },
+      "leanTheorem": "Hodge.Interface.min_counterexample_bounds",
+      "publicTheorem": "Hodge.Semantics.weil_min_bounds_locked",
+      "quotes": [
+        "A graded Weil datum of dimension $n\\in\\mathbb{N}$ consists of $\\mathbb{Q}$-vector spaces $\\mathrm{CH}^k$ and $H^k$ ($k\\in\\mathbb{N}$, all in Lean's lowest universe, each $H^k$ finite-dimensional), subspaces $\\Hdg^k\\subseteq H^k$, linear maps $\\cl_k\\colon\\mathrm{CH}^k\\to H^k$ with values in $\\Hdg^k$, linear maps $L_k\\colon H^k\\to H^{k+1}$ and $L'_k\\colon\\mathrm{CH}^k\\to\\mathrm{CH}^{k+1}$ with $\\cl_{k+1}\\circ L'_k=L_k\\circ\\cl_k$ and $L_k(\\Hdg^k)\\subseteq\\Hdg^{k+1}$, such that $H^k$ and $\\mathrm{CH}^k$ have at most one element for $k>n$, together with a class $[X]\\in\\mathrm{CH}^0$ with $\\cl_0[X]\\neq0$, a class $h\\in\\mathrm{CH}^1$, a linear isomorphism $H^n\\cong\\mathbb{Q}$ and, for $k\\le n$, an injective linear map $H^k\\to\\mathrm{Hom}(H^{n-k},\\mathbb{Q})$, satisfying four assumed conditions: (HL) for $2k\\le n$ the iterate $L^{n-2k}\\colon H^k\\to H^{n-k}$ is a linear isomorphism; (IL) for $k\\le1$ and $2k\\le n$ every class of $\\Hdg^{n-k}$ is $L^{n-2k}(\\alpha)$ for some $\\alpha\\in\\Hdg^k$; (D0) every class of $\\Hdg^0$ is $\\cl_0(z)$ for some $z$; (D1) every class of $\\Hdg^1$ is $\\cl_1(z)$ for some $z$. Here $L^m\\colon H^k\\to H^{k+m}$ is the $m$-fold composite $L_{k+m-1}\\circ\\cdots\\circ L_k$ ($L^0$ is the identity), $L'^m$ is defined in the same way, and $H^{k+m}$ is read as $H^{n-k}$ when $k+m=n-k$.",
+        "If a graded Weil datum of dimension $n$ has a degree $k\\le n$ and a class $\\gamma\\in\\Hdg^k$ with $\\cl_k(z)\\neq\\gamma$ for all $z$, then $4\\le n$, $2\\le k$ and $k+2\\le n$."
+      ],
+      "paperClaimSha256": "53e65c91f0dca8425c0a3be3f33450d55a3ab24be916e61af7c70faca1750c7d",
+      "formalClaimSha256": "ef30d7a47856ded2395702024b45f471ebfd27263a46d89f05e28029229c6f62",
+      "correspondenceSha256": "3d4f38b63a50ee0e273348b8cf654e63ba5d0733175faaae40e8c0f3007538b8",
+      "publicTheoremSha256": "c75500343f1b4a353f883dc1852bb551e8d8e91d2cfab314c6c69df32684ca4e"
+    },
+    {
+      "id": "weil_fourfold_model",
+      "approval": {
+        "status": "PENDING AUTHOR APPROVAL",
+        "evidence": "none yet: added after the 2026-12-10 10:38 CT sign-off, which covered only the 24 earlier entries"
+      },
+      "leanTheorem": "Hodge.Interface.fourfold_codim2_inhabited_under_weil_axioms",
+      "publicTheorem": "Hodge.Semantics.weil_fourfold_model_locked",
+      "quotes": [
+        "A graded Weil datum of dimension $n\\in\\mathbb{N}$ consists of $\\mathbb{Q}$-vector spaces $\\mathrm{CH}^k$ and $H^k$ ($k\\in\\mathbb{N}$, all in Lean's lowest universe, each $H^k$ finite-dimensional), subspaces $\\Hdg^k\\subseteq H^k$, linear maps $\\cl_k\\colon\\mathrm{CH}^k\\to H^k$ with values in $\\Hdg^k$, linear maps $L_k\\colon H^k\\to H^{k+1}$ and $L'_k\\colon\\mathrm{CH}^k\\to\\mathrm{CH}^{k+1}$ with $\\cl_{k+1}\\circ L'_k=L_k\\circ\\cl_k$ and $L_k(\\Hdg^k)\\subseteq\\Hdg^{k+1}$, such that $H^k$ and $\\mathrm{CH}^k$ have at most one element for $k>n$, together with a class $[X]\\in\\mathrm{CH}^0$ with $\\cl_0[X]\\neq0$, a class $h\\in\\mathrm{CH}^1$, a linear isomorphism $H^n\\cong\\mathbb{Q}$ and, for $k\\le n$, an injective linear map $H^k\\to\\mathrm{Hom}(H^{n-k},\\mathbb{Q})$, satisfying four assumed conditions: (HL) for $2k\\le n$ the iterate $L^{n-2k}\\colon H^k\\to H^{n-k}$ is a linear isomorphism; (IL) for $k\\le1$ and $2k\\le n$ every class of $\\Hdg^{n-k}$ is $L^{n-2k}(\\alpha)$ for some $\\alpha\\in\\Hdg^k$; (D0) every class of $\\Hdg^0$ is $\\cl_0(z)$ for some $z$; (D1) every class of $\\Hdg^1$ is $\\cl_1(z)$ for some $z$. Here $L^m\\colon H^k\\to H^{k+m}$ is the $m$-fold composite $L_{k+m-1}\\circ\\cdots\\circ L_k$ ($L^0$ is the identity), $L'^m$ is defined in the same way, and $H^{k+m}$ is read as $H^{n-k}$ when $k+m=n-k$.",
+        "There is a graded Weil datum of dimension $4$ with a class $\\gamma\\in\\Hdg^2$ such that $\\cl_2(z)\\neq\\gamma$ for all $z\\in\\mathrm{CH}^2$."
+      ],
+      "paperClaimSha256": "3a0576ccbe875c2b35d9f3a6c51640d3a5d5a2b1b5ef67af3a6cbad90d3c9ae4",
+      "formalClaimSha256": "9bde19d778183d730b0d322f7d6fa97935f7249db4c3867c59eb36eac5bd80f1",
+      "correspondenceSha256": "f57f26560c091297a87a8de6dd2f2d1990d73ce015f78908fedf423337ef07f2",
+      "publicTheoremSha256": "02c5cae8bd45746b814203fca910cad0ec5418cffa4471fd9840d66bdbc29468"
+    },
+    {
+      "id": "weil_dim4_not_forced",
+      "approval": {
+        "status": "PENDING AUTHOR APPROVAL",
+        "evidence": "none yet: added after the 2026-12-10 10:38 CT sign-off, which covered only the 24 earlier entries"
+      },
+      "leanTheorem": "Hodge.Interface.dim4_codim2_not_forced_by_interface",
+      "publicTheorem": "Hodge.Semantics.weil_dim4_not_forced_locked",
+      "quotes": [
+        "A graded Weil datum of dimension $n\\in\\mathbb{N}$ consists of $\\mathbb{Q}$-vector spaces $\\mathrm{CH}^k$ and $H^k$ ($k\\in\\mathbb{N}$, all in Lean's lowest universe, each $H^k$ finite-dimensional), subspaces $\\Hdg^k\\subseteq H^k$, linear maps $\\cl_k\\colon\\mathrm{CH}^k\\to H^k$ with values in $\\Hdg^k$, linear maps $L_k\\colon H^k\\to H^{k+1}$ and $L'_k\\colon\\mathrm{CH}^k\\to\\mathrm{CH}^{k+1}$ with $\\cl_{k+1}\\circ L'_k=L_k\\circ\\cl_k$ and $L_k(\\Hdg^k)\\subseteq\\Hdg^{k+1}$, such that $H^k$ and $\\mathrm{CH}^k$ have at most one element for $k>n$, together with a class $[X]\\in\\mathrm{CH}^0$ with $\\cl_0[X]\\neq0$, a class $h\\in\\mathrm{CH}^1$, a linear isomorphism $H^n\\cong\\mathbb{Q}$ and, for $k\\le n$, an injective linear map $H^k\\to\\mathrm{Hom}(H^{n-k},\\mathbb{Q})$, satisfying four assumed conditions: (HL) for $2k\\le n$ the iterate $L^{n-2k}\\colon H^k\\to H^{n-k}$ is a linear isomorphism; (IL) for $k\\le1$ and $2k\\le n$ every class of $\\Hdg^{n-k}$ is $L^{n-2k}(\\alpha)$ for some $\\alpha\\in\\Hdg^k$; (D0) every class of $\\Hdg^0$ is $\\cl_0(z)$ for some $z$; (D1) every class of $\\Hdg^1$ is $\\cl_1(z)$ for some $z$. Here $L^m\\colon H^k\\to H^{k+m}$ is the $m$-fold composite $L_{k+m-1}\\circ\\cdots\\circ L_k$ ($L^0$ is the identity), $L'^m$ is defined in the same way, and $H^{k+m}$ is read as $H^{n-k}$ when $k+m=n-k$.",
+        "It is not the case that in every graded Weil datum of dimension $4$ every class $\\gamma\\in\\Hdg^2$ equals $\\cl_2(z)$ for some $z$."
+      ],
+      "paperClaimSha256": "f7e25e1e227c3b9b0ced49438c3c7730b4d89825a09bef721b4e764bdf5c52c0",
+      "formalClaimSha256": "0ec2f4c8c5e6d0440b11824d36841f0a345b2a567ff97ab8e0a5b1a41ebe235b",
+      "correspondenceSha256": "8005e9abca1c036e07bf8590425a4f475f6eb896ef32b09f0bcf9b658d1ee64b",
+      "publicTheoremSha256": "d31d5717120e50b52092a61416e39ba41fb487b6bfb51e070628f8d19bcd4f87"
+    },
+    {
+      "id": "weil_sharp_threshold",
+      "approval": {
+        "status": "PENDING AUTHOR APPROVAL",
+        "evidence": "none yet: added after the 2026-12-10 10:38 CT sign-off, which covered only the 24 earlier entries"
+      },
+      "leanTheorem": "Hodge.Interface.weil_axioms_sharp_threshold",
+      "publicTheorem": "Hodge.Semantics.weil_sharp_threshold_locked",
+      "quotes": [
+        "A graded Weil datum of dimension $n\\in\\mathbb{N}$ consists of $\\mathbb{Q}$-vector spaces $\\mathrm{CH}^k$ and $H^k$ ($k\\in\\mathbb{N}$, all in Lean's lowest universe, each $H^k$ finite-dimensional), subspaces $\\Hdg^k\\subseteq H^k$, linear maps $\\cl_k\\colon\\mathrm{CH}^k\\to H^k$ with values in $\\Hdg^k$, linear maps $L_k\\colon H^k\\to H^{k+1}$ and $L'_k\\colon\\mathrm{CH}^k\\to\\mathrm{CH}^{k+1}$ with $\\cl_{k+1}\\circ L'_k=L_k\\circ\\cl_k$ and $L_k(\\Hdg^k)\\subseteq\\Hdg^{k+1}$, such that $H^k$ and $\\mathrm{CH}^k$ have at most one element for $k>n$, together with a class $[X]\\in\\mathrm{CH}^0$ with $\\cl_0[X]\\neq0$, a class $h\\in\\mathrm{CH}^1$, a linear isomorphism $H^n\\cong\\mathbb{Q}$ and, for $k\\le n$, an injective linear map $H^k\\to\\mathrm{Hom}(H^{n-k},\\mathbb{Q})$, satisfying four assumed conditions: (HL) for $2k\\le n$ the iterate $L^{n-2k}\\colon H^k\\to H^{n-k}$ is a linear isomorphism; (IL) for $k\\le1$ and $2k\\le n$ every class of $\\Hdg^{n-k}$ is $L^{n-2k}(\\alpha)$ for some $\\alpha\\in\\Hdg^k$; (D0) every class of $\\Hdg^0$ is $\\cl_0(z)$ for some $z$; (D1) every class of $\\Hdg^1$ is $\\cl_1(z)$ for some $z$. Here $L^m\\colon H^k\\to H^{k+m}$ is the $m$-fold composite $L_{k+m-1}\\circ\\cdots\\circ L_k$ ($L^0$ is the identity), $L'^m$ is defined in the same way, and $H^{k+m}$ is read as $H^{n-k}$ when $k+m=n-k$.",
+        "The following three statements hold together: if a graded Weil datum of dimension $n$ has a degree $k\\le n$ and a class $\\gamma\\in\\Hdg^k$ with $\\cl_k(z)\\neq\\gamma$ for all $z$, then $4\\le n$, $2\\le k$ and $k+2\\le n$; for no $m\\le3$ is there a graded Weil datum of dimension $m$ with a degree $k\\le m$ and a class $\\gamma\\in\\Hdg^k$ with $\\cl_k(z)\\neq\\gamma$ for all $z$; and there is a graded Weil datum of dimension $4$ with a class $\\gamma\\in\\Hdg^2$ such that $\\cl_2(z)\\neq\\gamma$ for all $z$."
+      ],
+      "paperClaimSha256": "dc55275fa20896e4621183c600a1269ca3624669ea25661a3b3ebbe2287d94d2",
+      "formalClaimSha256": "54b8076a46abaa336e70442c5be9f77dddba53f94dd345b06c6f5320ec8917c8",
+      "correspondenceSha256": "fbf8666c6a2ff019387177794f2cd680d98a10b0ff99e0b47319ed5369a28c5d",
+      "publicTheoremSha256": "e649a7259df833e9b243eaf50690c01e751fd34cee3dcfa36d4ed5b781e9619c"
+    },
+    {
+      "id": "weil_zero_alg",
+      "approval": {
+        "status": "PENDING AUTHOR APPROVAL",
+        "evidence": "none yet: added after the 2026-12-10 10:38 CT sign-off, which covered only the 24 earlier entries"
+      },
+      "leanTheorem": "Hodge.Interface.zero_is_algebraic",
+      "publicTheorem": "Hodge.Semantics.weil_zero_alg_locked",
+      "quotes": [
+        "A graded Weil datum of dimension $n\\in\\mathbb{N}$ consists of $\\mathbb{Q}$-vector spaces $\\mathrm{CH}^k$ and $H^k$ ($k\\in\\mathbb{N}$, all in Lean's lowest universe, each $H^k$ finite-dimensional), subspaces $\\Hdg^k\\subseteq H^k$, linear maps $\\cl_k\\colon\\mathrm{CH}^k\\to H^k$ with values in $\\Hdg^k$, linear maps $L_k\\colon H^k\\to H^{k+1}$ and $L'_k\\colon\\mathrm{CH}^k\\to\\mathrm{CH}^{k+1}$ with $\\cl_{k+1}\\circ L'_k=L_k\\circ\\cl_k$ and $L_k(\\Hdg^k)\\subseteq\\Hdg^{k+1}$, such that $H^k$ and $\\mathrm{CH}^k$ have at most one element for $k>n$, together with a class $[X]\\in\\mathrm{CH}^0$ with $\\cl_0[X]\\neq0$, a class $h\\in\\mathrm{CH}^1$, a linear isomorphism $H^n\\cong\\mathbb{Q}$ and, for $k\\le n$, an injective linear map $H^k\\to\\mathrm{Hom}(H^{n-k},\\mathbb{Q})$, satisfying four assumed conditions: (HL) for $2k\\le n$ the iterate $L^{n-2k}\\colon H^k\\to H^{n-k}$ is a linear isomorphism; (IL) for $k\\le1$ and $2k\\le n$ every class of $\\Hdg^{n-k}$ is $L^{n-2k}(\\alpha)$ for some $\\alpha\\in\\Hdg^k$; (D0) every class of $\\Hdg^0$ is $\\cl_0(z)$ for some $z$; (D1) every class of $\\Hdg^1$ is $\\cl_1(z)$ for some $z$. Here $L^m\\colon H^k\\to H^{k+m}$ is the $m$-fold composite $L_{k+m-1}\\circ\\cdots\\circ L_k$ ($L^0$ is the identity), $L'^m$ is defined in the same way, and $H^{k+m}$ is read as $H^{n-k}$ when $k+m=n-k$.",
+        "In every graded Weil datum, for every $k$ there is $z\\in\\mathrm{CH}^k$ with $\\cl_k(z)=0$."
+      ],
+      "paperClaimSha256": "39816d32a96e5db06c43a61c9be09a10d287a6bb7af5c77cd132543f4f1327c1",
+      "formalClaimSha256": "b506ade149c8549e8dbb0f7dd68d9e8eef80f04217c3f2fd48850297bb9d57fb",
+      "correspondenceSha256": "3d23465013ea891254fd457c2d65cf1bc009f698a4d700dbad3e3eb19efa0a7f",
+      "publicTheoremSha256": "87826382720e35e0e6cc41a2980fb84dfb70882b5e11a1114358ef82a3848fc7"
+    },
+    {
+      "id": "weil_hyperplane_alg",
+      "approval": {
+        "status": "PENDING AUTHOR APPROVAL",
+        "evidence": "none yet: added after the 2026-12-10 10:38 CT sign-off, which covered only the 24 earlier entries"
+      },
+      "leanTheorem": "Hodge.Interface.hyperplane_power_is_algebraic",
+      "publicTheorem": "Hodge.Semantics.weil_hyperplane_alg_locked",
+      "quotes": [
+        "A graded Weil datum of dimension $n\\in\\mathbb{N}$ consists of $\\mathbb{Q}$-vector spaces $\\mathrm{CH}^k$ and $H^k$ ($k\\in\\mathbb{N}$, all in Lean's lowest universe, each $H^k$ finite-dimensional), subspaces $\\Hdg^k\\subseteq H^k$, linear maps $\\cl_k\\colon\\mathrm{CH}^k\\to H^k$ with values in $\\Hdg^k$, linear maps $L_k\\colon H^k\\to H^{k+1}$ and $L'_k\\colon\\mathrm{CH}^k\\to\\mathrm{CH}^{k+1}$ with $\\cl_{k+1}\\circ L'_k=L_k\\circ\\cl_k$ and $L_k(\\Hdg^k)\\subseteq\\Hdg^{k+1}$, such that $H^k$ and $\\mathrm{CH}^k$ have at most one element for $k>n$, together with a class $[X]\\in\\mathrm{CH}^0$ with $\\cl_0[X]\\neq0$, a class $h\\in\\mathrm{CH}^1$, a linear isomorphism $H^n\\cong\\mathbb{Q}$ and, for $k\\le n$, an injective linear map $H^k\\to\\mathrm{Hom}(H^{n-k},\\mathbb{Q})$, satisfying four assumed conditions: (HL) for $2k\\le n$ the iterate $L^{n-2k}\\colon H^k\\to H^{n-k}$ is a linear isomorphism; (IL) for $k\\le1$ and $2k\\le n$ every class of $\\Hdg^{n-k}$ is $L^{n-2k}(\\alpha)$ for some $\\alpha\\in\\Hdg^k$; (D0) every class of $\\Hdg^0$ is $\\cl_0(z)$ for some $z$; (D1) every class of $\\Hdg^1$ is $\\cl_1(z)$ for some $z$. Here $L^m\\colon H^k\\to H^{k+m}$ is the $m$-fold composite $L_{k+m-1}\\circ\\cdots\\circ L_k$ ($L^0$ is the identity), $L'^m$ is defined in the same way, and $H^{k+m}$ is read as $H^{n-k}$ when $k+m=n-k$.",
+        "In every graded Weil datum, for every $k$ there is $z\\in\\mathrm{CH}^k$ with $\\cl_k(z)=L^k(\\cl_0[X])$, where $L^k(\\cl_0[X])\\in H^{0+k}$ is read in $H^k$."
+      ],
+      "paperClaimSha256": "9673fa3e09d85210c775cdc8c4e7313b6a7a5a5394d19400a8dab17fb815273d",
+      "formalClaimSha256": "312fe9fc935ed419462301cccff159e322a92c47ae9c6de656cfca7b50a44595",
+      "correspondenceSha256": "de521239ee3044fd110328a372fb6b9e989aae9eff1e9b6a7a80dabdc18c8f81",
+      "publicTheoremSha256": "87cf6d96bae18695cafbe402606b88c66eb88e30a93928a092a1ec677f058bf7"
     }
   ],
   "priorApproval": {
@@ -436,5 +605,21 @@
     "condition_checked": "All 11 lock entries: the 11 quoted paper statements are byte-identical to those approved at d99c029 (only the title, DOI wording, counts and the non-results wording of the paper changed), the quoted paper statement matches the Lean theorem (kernel-checked intended_correspondence), and the official kernel-certificate and truth-gate runs are green on commit 1084299 (kernel-certificate 48297488022: 186 checked declarations in 25 modules, 26 of 26 modules replayed; truth-gate 48297488016 and 48297497924; paper-ci 48297488137 and 48297497714), 0 sorry, 0 sorryAx, axioms only propext, Classical.choice, Quot.sound.",
     "note": "Recorded under the author's standing rule: approval applies only to items whose Lean statement matches the paper exactly and passed the official kernel run. Approval covers the transcriptions only; it does not make the Hodge conjecture anything but OPEN.",
     "scope": "The 11 entries of the previous lock (algebraic_le_hodge, to_neg, disproof_pair, zero_sentinel, geometric_disproof, labelled_p4, clay_interface, two_mul, cycle_map_ne_zero, rank_one_surj, field1_string) at paper sha256 669c072213063a8ddc14ca7fa6fcc4ad9926cf5e167b6de6f2a9de1bc16463a0. It does not cover this lock."
+  },
+  "pendingApproval": {
+    "status": "PENDING AUTHOR APPROVAL",
+    "entries": [
+      "weil_ch0",
+      "weil_cl_comm",
+      "weil_dim_le_three",
+      "weil_low_dim_empty",
+      "weil_min_bounds",
+      "weil_fourfold_model",
+      "weil_dim4_not_forced",
+      "weil_sharp_threshold",
+      "weil_zero_alg",
+      "weil_hyperplane_alg"
+    ],
+    "note": "The ten graded Weil interface entries (Hodge/WeilInterface.lean; paper Section 3, Sharp Threshold of the Graded Weil Interface) were added after the author's 2026-12-10 sign-off and await his sign-off in his own words. The top-level approval block covers only the 24 entries it names."
   }
 }

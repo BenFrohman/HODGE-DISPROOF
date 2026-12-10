@@ -38,3 +38,13 @@ Run: `lake env lean TruthGateAudit.lean`. Only `propext`, `Classical.choice`, `Q
 #print axioms Hodge.Semantics.h0_components_locked
 #print axioms Hodge.Semantics.exp_germs_locked
 #print axioms Hodge.Semantics.sl2_lefschetz_locked
+#print axioms Hodge.Semantics.weil_ch0_locked
+#print axioms Hodge.Semantics.weil_cl_comm_locked
+#print axioms Hodge.Semantics.weil_dim_le_three_locked
+#print axioms Hodge.Semantics.weil_low_dim_empty_locked
+#print axioms Hodge.Semantics.weil_min_bounds_locked
+#print axioms Hodge.Semantics.weil_fourfold_model_locked
+#print axioms Hodge.Semantics.weil_dim4_not_forced_locked
+#print axioms Hodge.Semantics.weil_sharp_threshold_locked
+#print axioms Hodge.Semantics.weil_zero_alg_locked
+#print axioms Hodge.Semantics.weil_hyperplane_alg_locked
