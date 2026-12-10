@@ -25,10 +25,10 @@
   ],
   "paper": {
     "path": "paper/HODGE_DISPROOF_Technical_Monograph_2026.tex",
-    "sha256": "a9cf7910618d7438179ab1e92296c7b49cd736d869a0a0e19b5e5e55d741810d",
+    "sha256": "2984969e5ba7c7bf8ebc965f311d809ffc883b792f599cf3abfa3582bdd4b353",
     "section": "Section 3 (What Is Lean-Checked), The formal theorem statements"
   },
-  "transcriptionRegionSha256": "b312ef210d3b0fdffdfb382e60af8a841c0bbaa383932d232ce20069aeb8fdcc",
+  "transcriptionRegionSha256": "46dac7e9522776b59ba7a68fa9ba20f17b78c7de4c7e193db1aa1e68c1b72eab",
   "entries": [
     {
       "id": "algebraic_le_hodge",
