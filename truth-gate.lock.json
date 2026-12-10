@@ -4,8 +4,19 @@
   "toolchain": "leanprover/lean4:v4.22.0",
   "semantics": "Hodge/Semantics.lean",
   "approval": {
-    "status": "PENDING AUTHOR APPROVAL",
-    "note": "Every paper_claim transcription awaits the author's sign-off (TRUTH_GATE.md). This lock has nine entries (gadget, cl_easy_arrow, easy_arrow_converse, low_dim, l_iso_cl_zero, no_uniform_miss_term, filter_rat, x5_label, thom_sebastiani) that replace former True markers; cl_easy_arrow now locks the linear algebra F^k ∩ conj(F^k) = H^{k,k} in weight 2k instead of an assumed interface field, and cor12_blocks_miss (a restatement of a cited corollary) was removed. The paper is re-pinned. The kernel certifies only that the Lean development inhabits the locked, independently transcribed statements. This revision adds three entries (h0_components, exp_germs, sl2_lefschetz) that lock the parts of the three named hypotheses of low_dim that Mathlib can state; the hypotheses themselves are not proved, and the paper is re-pinned. Entry clay_term (ClayDisproofTerm is inhabited by labelled rational data; not a counterexample) was added afterwards and is also pending."
+    "status": "APPROVED",
+    "approvedBy": "Benjamin Stanley Frohman",
+    "orcid": "0009-0006-7068-3718",
+    "approvedAt": "2026-12-10 10:38 CT",
+    "quotes": [
+      {
+        "date": "2026-12-10 10:38 CT",
+        "quote": "i sign off.",
+        "context": "Direct reply in the Zenodo Depositor chat quoting the pending-lock list, which included \"HODGE draft 25010711 can't publish until you sign off on its 24 locked transcriptions.\""
+      }
+    ],
+    "scope": "All 24 lock entries of this lock (algebraic_le_hodge, to_neg, disproof_pair, zero_sentinel, geometric_disproof, labelled_p4, clay_interface, clay_term, two_mul, cycle_map_ne_zero, rank_one_surj, field1_string, gadget, cl_easy_arrow, easy_arrow_converse, low_dim, l_iso_cl_zero, no_uniform_miss_term, filter_rat, x5_label, thom_sebastiani, h0_components, exp_germs, sl2_lefschetz): the paper_claim transcriptions in Hodge/Semantics.lean",
+    "note": "All 24 locked transcriptions were approved by the author on 2026-12-10, in Benjamin Stanley Frohman's own typed words: \"i sign off.\" at 2026-12-10 10:38 CT, a direct reply quoting the pending-lock list that included \"HODGE draft 25010711 can't publish until you sign off on its 24 locked transcriptions.\" The approval covers the transcriptions only: the kernel certifies that the Lean development inhabits the locked, independently transcribed statements; it cannot check that a transcription says what the author meant. No statement, quote, paper_claim, formal_claim or Lean theorem changed when this approval was recorded. The rational Hodge conjecture remains open."
   },
   "standard_axioms": [
     "propext",
@@ -14,13 +25,17 @@
   ],
   "paper": {
     "path": "paper/HODGE_DISPROOF_Technical_Monograph_2026.tex",
-    "sha256": "7286e5046b58743f6423c6dea933174dedfeaf876c8e4adb6d2566e49fdd212c",
+    "sha256": "7c0e11d7b1ef39f9a009ed8c6ed874bc0635babfde2018371285ea5f5e10a635",
     "section": "Section 3 (What Is Lean-Checked), The formal theorem statements"
   },
-  "transcriptionRegionSha256": "82cf257c13c76dde51c1888e441018ea1127921e9ba1d1eef833a75bfe015264",
+  "transcriptionRegionSha256": "14bdcc12afc7c2feed461f7824911e64009aab9f05c0b996cb14e0ceac745dc0",
   "entries": [
     {
       "id": "algebraic_le_hodge",
+      "approval": {
+        "status": "APPROVED",
+        "evidence": "\"i sign off.\" (Benjamin Stanley Frohman, 2026-12-10 10:38 CT; direct reply in the Zenodo Depositor chat quoting the pending-lock list, which included \"HODGE draft 25010711 can't publish until you sign off on its 24 locked transcriptions.\")"
+      },
       "leanTheorem": "Hodge.Datum.algebraicClasses_le_hodgeClasses",
       "publicTheorem": "Hodge.Semantics.algebraic_le_hodge_locked",
       "quotes": [
@@ -34,6 +49,10 @@
     },
     {
       "id": "to_neg",
+      "approval": {
+        "status": "APPROVED",
+        "evidence": "\"i sign off.\" (Benjamin Stanley Frohman, 2026-12-10 10:38 CT; direct reply in the Zenodo Depositor chat quoting the pending-lock list, which included \"HODGE draft 25010711 can't publish until you sign off on its 24 locked transcriptions.\")"
+      },
       "leanTheorem": "Hodge.HodgeDisproof.to_neg",
       "publicTheorem": "Hodge.Semantics.to_neg_locked",
       "quotes": [
@@ -47,6 +66,10 @@
     },
     {
       "id": "disproof_pair",
+      "approval": {
+        "status": "APPROVED",
+        "evidence": "\"i sign off.\" (Benjamin Stanley Frohman, 2026-12-10 10:38 CT; direct reply in the Zenodo Depositor chat quoting the pending-lock list, which included \"HODGE draft 25010711 can't publish until you sign off on its 24 locked transcriptions.\")"
+      },
       "leanTheorem": "Hodge.isHodgeDisproof.not_hodgeConjecture",
       "publicTheorem": "Hodge.Semantics.disproof_pair_locked",
       "quotes": [
@@ -60,6 +83,10 @@
     },
     {
       "id": "zero_sentinel",
+      "approval": {
+        "status": "APPROVED",
+        "evidence": "\"i sign off.\" (Benjamin Stanley Frohman, 2026-12-10 10:38 CT; direct reply in the Zenodo Depositor chat quoting the pending-lock list, which included \"HODGE draft 25010711 can't publish until you sign off on its 24 locked transcriptions.\")"
+      },
       "leanTheorem": "Hodge.zeroCycle_isHodgeDisproof",
       "publicTheorem": "Hodge.Semantics.zero_sentinel_locked",
       "quotes": [
@@ -72,6 +99,10 @@
     },
     {
       "id": "geometric_disproof",
+      "approval": {
+        "status": "APPROVED",
+        "evidence": "\"i sign off.\" (Benjamin Stanley Frohman, 2026-12-10 10:38 CT; direct reply in the Zenodo Depositor chat quoting the pending-lock list, which included \"HODGE draft 25010711 can't publish until you sign off on its 24 locked transcriptions.\")"
+      },
       "leanTheorem": "Hodge.Geometric.isGeometricDisproof.not_hodge",
       "publicTheorem": "Hodge.Semantics.geometric_disproof_locked",
       "quotes": [
@@ -84,6 +115,10 @@
     },
     {
       "id": "labelled_p4",
+      "approval": {
+        "status": "APPROVED",
+        "evidence": "\"i sign off.\" (Benjamin Stanley Frohman, 2026-12-10 10:38 CT; direct reply in the Zenodo Depositor chat quoting the pending-lock list, which included \"HODGE draft 25010711 can't publish until you sign off on its 24 locked transcriptions.\")"
+      },
       "leanTheorem": "Hodge.InterfaceObstructions.labelledP4_has_abstract_miss",
       "publicTheorem": "Hodge.Semantics.labelled_p4_locked",
       "quotes": [
@@ -96,6 +131,10 @@
     },
     {
       "id": "clay_interface",
+      "approval": {
+        "status": "APPROVED",
+        "evidence": "\"i sign off.\" (Benjamin Stanley Frohman, 2026-12-10 10:38 CT; direct reply in the Zenodo Depositor chat quoting the pending-lock list, which included \"HODGE draft 25010711 can't publish until you sign off on its 24 locked transcriptions.\")"
+      },
       "leanTheorem": "Hodge.InterfaceObstructions.abstractClayDisproof_interface_inhabited",
       "publicTheorem": "Hodge.Semantics.clay_interface_locked",
       "quotes": [
@@ -108,6 +147,10 @@
     },
     {
       "id": "clay_term",
+      "approval": {
+        "status": "APPROVED",
+        "evidence": "\"i sign off.\" (Benjamin Stanley Frohman, 2026-12-10 10:38 CT; direct reply in the Zenodo Depositor chat quoting the pending-lock list, which included \"HODGE draft 25010711 can't publish until you sign off on its 24 locked transcriptions.\")"
+      },
       "leanTheorem": "Hodge.InterfaceObstructions.clayDisproofTerm_interface_inhabited",
       "publicTheorem": "Hodge.Semantics.clay_term_locked",
       "quotes": [
@@ -120,6 +163,10 @@
     },
     {
       "id": "two_mul",
+      "approval": {
+        "status": "APPROVED",
+        "evidence": "\"i sign off.\" (Benjamin Stanley Frohman, 2026-12-10 10:38 CT; direct reply in the Zenodo Depositor chat quoting the pending-lock list, which included \"HODGE draft 25010711 can't publish until you sign off on its 24 locked transcriptions.\")"
+      },
       "leanTheorem": "Hodge.InterfaceObstructions.rational_two_mul_surjective",
       "publicTheorem": "Hodge.Semantics.two_mul_locked",
       "quotes": [
@@ -132,6 +179,10 @@
     },
     {
       "id": "cycle_map_ne_zero",
+      "approval": {
+        "status": "APPROVED",
+        "evidence": "\"i sign off.\" (Benjamin Stanley Frohman, 2026-12-10 10:38 CT; direct reply in the Zenodo Depositor chat quoting the pending-lock list, which included \"HODGE draft 25010711 can't publish until you sign off on its 24 locked transcriptions.\")"
+      },
       "leanTheorem": "Hodge.InterfaceObstructions.cycle_map_ne_zero_of_nonzero_class",
       "publicTheorem": "Hodge.Semantics.cycle_map_ne_zero_locked",
       "quotes": [
@@ -144,6 +195,10 @@
     },
     {
       "id": "rank_one_surj",
+      "approval": {
+        "status": "APPROVED",
+        "evidence": "\"i sign off.\" (Benjamin Stanley Frohman, 2026-12-10 10:38 CT; direct reply in the Zenodo Depositor chat quoting the pending-lock list, which included \"HODGE draft 25010711 can't publish until you sign off on its 24 locked transcriptions.\")"
+      },
       "leanTheorem": "Hodge.InterfaceObstructions.rational_cycle_map_surjective_of_nonzero_class",
       "publicTheorem": "Hodge.Semantics.rank_one_surj_locked",
       "quotes": [
@@ -156,6 +211,10 @@
     },
     {
       "id": "field1_string",
+      "approval": {
+        "status": "APPROVED",
+        "evidence": "\"i sign off.\" (Benjamin Stanley Frohman, 2026-12-10 10:38 CT; direct reply in the Zenodo Depositor chat quoting the pending-lock list, which included \"HODGE draft 25010711 can't publish until you sign off on its 24 locked transcriptions.\")"
+      },
       "leanTheorem": "Hodge.Fields123.field1_string",
       "publicTheorem": "Hodge.Semantics.field1_string_locked",
       "quotes": [
@@ -168,6 +227,10 @@
     },
     {
       "id": "gadget",
+      "approval": {
+        "status": "APPROVED",
+        "evidence": "\"i sign off.\" (Benjamin Stanley Frohman, 2026-12-10 10:38 CT; direct reply in the Zenodo Depositor chat quoting the pending-lock list, which included \"HODGE draft 25010711 can't publish until you sign off on its 24 locked transcriptions.\")"
+      },
       "leanTheorem": "Hodge.ClayBlueprint.gadget_does_not_unify",
       "publicTheorem": "Hodge.Semantics.gadget_locked",
       "quotes": [
@@ -180,6 +243,10 @@
     },
     {
       "id": "cl_easy_arrow",
+      "approval": {
+        "status": "APPROVED",
+        "evidence": "\"i sign off.\" (Benjamin Stanley Frohman, 2026-12-10 10:38 CT; direct reply in the Zenodo Depositor chat quoting the pending-lock list, which included \"HODGE draft 25010711 can't publish until you sign off on its 24 locked transcriptions.\")"
+      },
       "leanTheorem": "Hodge.ConjugateFiltration.cl_image_in_hodge_filtration",
       "publicTheorem": "Hodge.Semantics.cl_easy_arrow_locked",
       "quotes": [
@@ -192,6 +259,10 @@
     },
     {
       "id": "easy_arrow_converse",
+      "approval": {
+        "status": "APPROVED",
+        "evidence": "\"i sign off.\" (Benjamin Stanley Frohman, 2026-12-10 10:38 CT; direct reply in the Zenodo Depositor chat quoting the pending-lock list, which included \"HODGE draft 25010711 can't publish until you sign off on its 24 locked transcriptions.\")"
+      },
       "leanTheorem": "Hodge.ConjugateFiltration.easy_arrow_is_not_the_conjecture",
       "publicTheorem": "Hodge.Semantics.easy_arrow_converse_locked",
       "quotes": [
@@ -204,6 +275,10 @@
     },
     {
       "id": "low_dim",
+      "approval": {
+        "status": "APPROVED",
+        "evidence": "\"i sign off.\" (Benjamin Stanley Frohman, 2026-12-10 10:38 CT; direct reply in the Zenodo Depositor chat quoting the pending-lock list, which included \"HODGE draft 25010711 can't publish until you sign off on its 24 locked transcriptions.\")"
+      },
       "leanTheorem": "Hodge.HardLefschetz.low_dimension_is_not_a_counterexample_host",
       "publicTheorem": "Hodge.Semantics.low_dim_locked",
       "quotes": [
@@ -216,6 +291,10 @@
     },
     {
       "id": "l_iso_cl_zero",
+      "approval": {
+        "status": "APPROVED",
+        "evidence": "\"i sign off.\" (Benjamin Stanley Frohman, 2026-12-10 10:38 CT; direct reply in the Zenodo Depositor chat quoting the pending-lock list, which included \"HODGE draft 25010711 can't publish until you sign off on its 24 locked transcriptions.\")"
+      },
       "leanTheorem": "Hodge.Integrated.L_iso_does_not_block_cl_zero",
       "publicTheorem": "Hodge.Semantics.l_iso_cl_zero_locked",
       "quotes": [
@@ -228,6 +307,10 @@
     },
     {
       "id": "no_uniform_miss_term",
+      "approval": {
+        "status": "APPROVED",
+        "evidence": "\"i sign off.\" (Benjamin Stanley Frohman, 2026-12-10 10:38 CT; direct reply in the Zenodo Depositor chat quoting the pending-lock list, which included \"HODGE draft 25010711 can't publish until you sign off on its 24 locked transcriptions.\")"
+      },
       "leanTheorem": "Hodge.FourfoldMiss.no_constructor",
       "publicTheorem": "Hodge.Semantics.no_uniform_miss_term_locked",
       "quotes": [
@@ -240,6 +323,10 @@
     },
     {
       "id": "filter_rat",
+      "approval": {
+        "status": "APPROVED",
+        "evidence": "\"i sign off.\" (Benjamin Stanley Frohman, 2026-12-10 10:38 CT; direct reply in the Zenodo Depositor chat quoting the pending-lock list, which included \"HODGE draft 25010711 can't publish until you sign off on its 24 locked transcriptions.\")"
+      },
       "leanTheorem": "Hodge.FourfoldFilter.nontrivial_does_not_kill_Rat",
       "publicTheorem": "Hodge.Semantics.filter_rat_locked",
       "quotes": [
@@ -252,6 +339,10 @@
     },
     {
       "id": "x5_label",
+      "approval": {
+        "status": "APPROVED",
+        "evidence": "\"i sign off.\" (Benjamin Stanley Frohman, 2026-12-10 10:38 CT; direct reply in the Zenodo Depositor chat quoting the pending-lock list, which included \"HODGE draft 25010711 can't publish until you sign off on its 24 locked transcriptions.\")"
+      },
       "leanTheorem": "Hodge.Geometric.X5_is_a_label",
       "publicTheorem": "Hodge.Semantics.x5_label_locked",
       "quotes": [
@@ -264,6 +355,10 @@
     },
     {
       "id": "thom_sebastiani",
+      "approval": {
+        "status": "APPROVED",
+        "evidence": "\"i sign off.\" (Benjamin Stanley Frohman, 2026-12-10 10:38 CT; direct reply in the Zenodo Depositor chat quoting the pending-lock list, which included \"HODGE draft 25010711 can't publish until you sign off on its 24 locked transcriptions.\")"
+      },
       "leanTheorem": "Hodge.ThomSebastiani.thom_sebastiani_tensor",
       "publicTheorem": "Hodge.Semantics.thom_sebastiani_locked",
       "quotes": [
@@ -276,6 +371,10 @@
     },
     {
       "id": "h0_components",
+      "approval": {
+        "status": "APPROVED",
+        "evidence": "\"i sign off.\" (Benjamin Stanley Frohman, 2026-12-10 10:38 CT; direct reply in the Zenodo Depositor chat quoting the pending-lock list, which included \"HODGE draft 25010711 can't publish until you sign off on its 24 locked transcriptions.\")"
+      },
       "leanTheorem": "Hodge.LowDimensionCores.locallyConstant_eq_sum_components",
       "publicTheorem": "Hodge.Semantics.h0_components_locked",
       "quotes": [
@@ -288,6 +387,10 @@
     },
     {
       "id": "exp_germs",
+      "approval": {
+        "status": "APPROVED",
+        "evidence": "\"i sign off.\" (Benjamin Stanley Frohman, 2026-12-10 10:38 CT; direct reply in the Zenodo Depositor chat quoting the pending-lock list, which included \"HODGE draft 25010711 can't publish until you sign off on its 24 locked transcriptions.\")"
+      },
       "leanTheorem": "Hodge.LowDimensionCores.exp_surjective_on_nonvanishing_germs",
       "publicTheorem": "Hodge.Semantics.exp_germs_locked",
       "quotes": [
@@ -300,6 +403,10 @@
     },
     {
       "id": "sl2_lefschetz",
+      "approval": {
+        "status": "APPROVED",
+        "evidence": "\"i sign off.\" (Benjamin Stanley Frohman, 2026-12-10 10:38 CT; direct reply in the Zenodo Depositor chat quoting the pending-lock list, which included \"HODGE draft 25010711 can't publish until you sign off on its 24 locked transcriptions.\")"
+      },
       "leanTheorem": "Hodge.LowDimensionCores.hard_lefschetz_of_sl2",
       "publicTheorem": "Hodge.Semantics.sl2_lefschetz_locked",
       "quotes": [
