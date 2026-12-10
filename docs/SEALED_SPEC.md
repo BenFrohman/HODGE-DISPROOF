@@ -13,7 +13,7 @@ on the spec is named:
 | HodgeTheory | H^•, F^•, conjugation, graded pieces |
 | PolarizedKaehlerStructure | L, Hard Lefschetz, primitives |
 | TranscendentalChowSystem | CH^• and cl(z) ∈ F^k ∩ F̄^k |
-| ClayHodgeConjectureDisproof | uninhabited ∃ |
+| ClayHodgeConjectureDisproof | ∃ parameterized by projectivity and rational-(2,2) predicates; no geometric witness supplied |
 
 Sealed means: no further mock fields will be added to pretend the
 API is incomplete. It does **not** mean a constructor was supplied.

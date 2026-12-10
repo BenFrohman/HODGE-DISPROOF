@@ -73,4 +73,5 @@ No named fourfold, no named period matrix, and no named pairing value
 in this repository (or in the accepted literature as of 2026) proves
 `cl_X z ≠ γ` for a Hodge class `γ` on a smooth complex projective `X`.
 
-Lean names for the objects, uninhabited: `Hodge/PeriodInterface.lean`.
+Lean names for the objects (no period matrix is computed and no miss lemma is proved; no
+inhabitant is supplied): `Hodge/PeriodInterface.lean`.

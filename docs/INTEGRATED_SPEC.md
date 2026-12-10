@@ -7,7 +7,10 @@ Date: 23 September 2026.
 File: `Hodge/IntegratedSpec.lean`.
 
 The big structure pack names a manifold, filtrations, Lefschetz data, and
-Chow. `ClayHodgeConjectureDisproof` is an uninhabited `∃`.
+Chow. `ClayHodgeConjectureDisproof` is an `∃` parameterized by a projectivity predicate and a
+rational-(2,2) predicate. No geometric witness is supplied. It is empty when no manifold is
+projective (`no_disproof_without_projectivity`), and dummy carriers inhabit it when the
+projectivity predicate holds of a manifold.
 
 ## What is not true of the draft
 

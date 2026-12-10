@@ -62,7 +62,9 @@ On `zeroCycle` (`cl = 0`, `γ = 1`) the third field reduces definitionally
 to `0 = 1`. `rfl` proves `cl z = 0`; it does not prove `0 = 1`.
 
 On `ℝ^4`, the Klein quadric, and `ℝ^2 × ℝ^2` the encoding uses `cl = id`,
-so `rfl` constructs the cycle. `false_of_bad_cl` is uninhabited there.
+so `rfl` constructs the cycle. There, `false_of_bad_cl` has no proof for any γ
+(`no_false_of_bad_cl_on_P4`, `no_false_of_bad_cl_on_klein`, `no_false_of_bad_cl_on_product`
+in `Hodge/FalseOfBadCl.lean`, a legacy module that lake does not build).
 
 ## 4. Host comparison
 
@@ -103,8 +105,9 @@ In the sister encoding they satisfy `HodgeConjecture`.
    `γ`. That implication cannot reduce to a numeral identity and cannot be
    evaluated by `rfl` or `decide`.
 
-None of the three is supplied. `ClayDisproof` in `GeometricHost.lean` is
-an uninhabited Σ-type.
+None of the three is supplied. The Σ-type `ClayDisproof` in `GeometricHost.lean` is inhabited by
+labelled rational data (`Hodge.InterfaceObstructions.abstractClayDisproof_interface_inhabited`);
+that inhabitant is interface insufficiency, not a counterexample.
 
 ## 7. Evidence ledger
 

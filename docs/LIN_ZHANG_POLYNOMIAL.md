@@ -20,8 +20,8 @@ algebraic model of the identity sector in the paper. It is not
 
 If Corollary 1.2 stands, `try_to_construct_miss` on this family is
 false: every rational Hodge class is algebraic. Do not inhabit a miss
-here. Territory outside the family remains the uninhabited fourfold
-`Σ`-type.
+here. Territory outside the family remains the fourfold
+`Σ`-type, for which no geometric term is supplied.
 
 `Hodge/PrimitiveDecomposition.lean` is Lefschetz identities. Do not
 replace it with this polynomial.

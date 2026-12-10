@@ -2,7 +2,8 @@
 
 Author: Benjamin Stanley Frohman (@BenFrohman).
 Copyright (c) 2026 Benjamin Stanley Frohman. Apache-2.0.
-Not a Clay close. Term B uninhabited.
+Not a Clay close. No geometric Term B is supplied; the Lean structure `ClayDisproofTerm` is
+inhabited by labelled rational data (`Hodge.InterfaceObstructions.clayDisproofTerm_interface_inhabited`), and that inhabitant is not a counterexample.
 
 ## Surface combination
 
