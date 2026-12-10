@@ -50,8 +50,11 @@ open ClayBlueprint in
 * `lefschetz_one_one`: Lefschetz (1,1), Hodge classes in `H^2` are algebraic;
 * `hard_lefschetz_high`: Hodge classes in `H^{2k}` with `k ≥ n - 1` are algebraic (`k = n - 1` by
   hard Lefschetz and Lefschetz (1,1), `k = n` by point classes, `k > n` because `H^{2k} = 0`).
-These are classical theorems of complex geometry; Mathlib does not contain them. The Lean content is
-that for `n ≤ 3` every degree `k` is covered: `k ≤ 1` or `n ≤ k + 1`. -/
+These are classical theorems of complex geometry; Mathlib does not contain them, and they are not
+proved here. The Lean content is that for `n ≤ 3` every degree `k` is covered: `k ≤ 1` or
+`n ≤ k + 1`. `Hodge.LowDimensionCores` proves the parts of the three hypotheses that Mathlib can state
+(locally constant functions and connected components; the exponential sequence on germs; hard
+Lefschetz for an `sl₂`-triple); the paper lists what is still missing. -/
 theorem low_dimension_is_not_a_counterexample_host (B : BlueprintData)
     (dim : B.ComplexProjectiveVariety → Nat)
     (degree_zero : ∀ X (hX : B.IsSmooth X), ClayHodge B X hX 0)
