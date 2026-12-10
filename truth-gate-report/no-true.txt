@@ -1,0 +1,2 @@
+scanned 37 tracked .lean files for True statements, True disjuncts and Prop := True definitions
+ok: none found

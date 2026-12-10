@@ -44,9 +44,10 @@ The paper lists, under "The remaining declarations in the package", the declarat
 theorems: the three conditional lemmas `no_disproof_*` whose statements mention the interface structures
 themselves; index arithmetic; and string-label and tag bookkeeping. Earlier editions of the paper also listed,
 in that passage, 28 bookkeeping markers whose statement was `True` and one vacuous `... ∨ True` statement.
-Those were removed: 10 of the 29 are now real proved statements with their own lock entries in Section 3
-(two of them, `low_dimension_is_not_a_counterexample_host` and `miss_blocked_if_corollary`, are conditional
-on named hypotheses that are not proved here), and the other 19, which recorded open or unfilled states,
+Those were removed: 9 of the 29 are now real proved statements with their own lock entries in Section 3
+(two of them, `low_dimension_is_not_a_counterexample_host` and `cl_image_in_hodge_filtration`, are
+derivations from named hypotheses that are not proved here; `miss_blocked_if_corollary`, which only restated
+Lin-Zhang Corollary 1.2, was removed), and the other 20, which recorded open or unfilled states,
 are stated as prose. CI rejects any `True` statement or `True` disjunct: `scripts/check_no_true.py` (run by
 this gate and by the kernel-certificate workflow) checks every tracked Lean file, and the kernel-level audit
 in `certificates/tools/gen_audit.py` checks the elaborated statement of every built theorem. No skip lists.

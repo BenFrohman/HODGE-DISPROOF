@@ -1,0 +1,37 @@
+PASS  no reference to Main.lean
+PASS  no reference to EVIDENCE_LEDGER
+PASS  licence: CC BY 4.0 for the paper and Apache-2.0 for the code
+PASS  no markdown leakage (**, backticks, pipe tables)
+PASS  states that the Clay problem is OPEN
+PASS  states that interface names are explicit structure hypotheses
+PASS  states that the results are conditional
+PASS  states that no counterexample to the Hodge conjecture is claimed
+PASS  Fields123.field1_named literal found
+PASS  Fields123.field1_string states length = 19 in the Lean source
+PASS  Lean string literal really has 19 characters
+PASS  paper states the length 19
+PASS  paper never states 22 as the length
+PASS  every \lean{Hodge....} name in the paper is a declaration in the Lean sources (none missing)
+PASS  paper has the locked-statement subsection
+PASS  every locked theorem is a hand-written theorem of a built module
+PASS  paper has the remaining-declarations passage
+PASS  no theorem of a built module has the statement True (none)
+PASS  no theorem of a built module has a True disjunct (none)
+PASS  paper states that no theorem has the statement True or a True disjunct
+PASS  paper counts match: 25 built modules, 36 theorem declarations
+PASS  paper split matches: 20 locked, 16 unlocked
+PASS  every non-locked, non-True theorem is named in the remaining-declarations passage (unnamed: none)
+PASS  modules built by lake: 25; modules in Hodge/: 33 (as stated in the paper)
+PASS  title states no module count (the counts are in the text)
+PASS  CITATION.cff: no 23653001 'dedicated' DOI
+PASS  README.md: no 23653001 'dedicated' DOI
+PASS  NOTICE: no 23653001 'dedicated' DOI
+PASS  .zenodo.json: no 23653001 'dedicated' DOI
+PASS  paper, CITATION.cff, README and NOTICE use the concept DOI 10.5281/zenodo.23653000
+PASS  CITATION.cff and .zenodo.json titles state no module count
+PASS  README states that no theorem has the statement True and names the check
+PASS  README lists CC BY 4.0 for the paper and Apache-2.0 for the code
+PASS  README does not call ClayBlueprint axiomatic (it is an explicit structure, not axioms)
+PASS  paper file table equals the current Hodge/*.lean sizes and sha256 prefixes (33 rows)
+
+35/35 checks passed

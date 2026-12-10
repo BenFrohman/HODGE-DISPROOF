@@ -5,7 +5,6 @@ Authors: Benjamin Stanley Frohman
 -/
 
 import Hodge.LinZhang
-import Hodge.ClayBlueprint
 
 /-!
 # Variable count for the split polynomial
@@ -26,20 +25,9 @@ def ambientDim (m : Nat) : Nat := 2 * m + 1
 
 theorem ambient_fourfold : ambientDim 2 = 5 := rfl
 
-open ClayBlueprint in
-/-- Conditional on the NAMED HYPOTHESIS `corollary_1_2` (Lin-Zhang, arXiv:2609.03784v1, Cor. 1.2:
-every rational Hodge class on a very general split hypersurface `X_b` is algebraic; cited, not
-proved in Lean), no member of the family, placed in a blueprint by `ι`, carries a miss: there is no
-smooth `ι x`, degree `k` and Hodge class `γ` missed by the cycle-class map. -/
-theorem miss_blocked_if_corollary (B : BlueprintData) (Z : LinZhang.LinZhangData)
-    (p : LinZhang.SplitParams) (ι : Z.SplitHypersurface p → B.ComplexProjectiveVariety)
-    (corollary_1_2 : ∀ x (hX : B.IsSmooth (ι x)) (k : Nat), ClayHodge B (ι x) hX k) :
-    ¬ ∃ (x : Z.SplitHypersurface p) (_ : B.IsSmooth (ι x)) (k : Nat)
-        (γ : B.RationalCohomology (ι x) k),
-        B.IsHodgeClass γ ∧ ∀ z, B.geometric_cl (ι x) k z ≠ γ := by
-  rintro ⟨x, hX, k, γ, hγ, hmiss⟩
-  obtain ⟨z, hz⟩ := corollary_1_2 x hX k γ hγ
-  exact hmiss z hz
+-- Status (prose, not a theorem): Lin-Zhang Corollary 1.2 (rational Hodge on a very general split
+-- hypersurface `X_b`) would exclude a miss on this family. The corollary is cited, not proved here;
+-- the former theorem `miss_blocked_if_corollary` only restated it (modus tollens) and was removed.
 
 end LinZhangPoly
 end Hodge
