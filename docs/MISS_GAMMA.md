@@ -132,7 +132,7 @@ structure ClayDisproofTerm where
   γ_isHodge : γ_Hdg ∈ C.hdg
   false_of_geometric_miss : ∀ z : C.CH, C.cl z = γ_Hdg → False
 
--- Hodge/InterfaceObstructions.lean (built, locked as `clay_term`, PENDING AUTHOR APPROVAL)
+-- Hodge/InterfaceObstructions.lean (built, locked as `clay_term`; approved by the author on 2026-12-10)
 theorem clayDisproofTerm_interface_inhabited : Nonempty Geometric.ClayDisproofTerm
 ```
 

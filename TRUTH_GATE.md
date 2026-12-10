@@ -79,15 +79,19 @@ There are no skip lists and no `|| true`.
 
 ## Approval status
 
-See the `approval` block of `truth-gate.lock.json`. The lock was regenerated when the 28 `True` markers and the
-`P ∨ True` statement were removed and ten real statements were locked, so it reads `PENDING AUTHOR APPROVAL`
-until the author signs off on the transcriptions. The approval recorded for the previous lock (11 entries, under
-the author's standing rule) is kept, unchanged, in its `priorApproval` block; it does not cover the new lock.
-The kernel certifies only that the Lean development proves the locked, independently transcribed statements;
-whether a transcription is the right reading of the English is the author's call. The entry `clay_term`
+See the `approval` block of `truth-gate.lock.json` and the `approval` field of every entry. All 24 locked
+transcriptions were approved by the author on 2026-12-10: Benjamin Stanley Frohman signed off in his own typed
+words, "i sign off.", at 2026-12-10 10:38 CT, as a direct reply quoting the pending-lock list, which included
+"HODGE draft 25010711 can't publish until you sign off on its 24 locked transcriptions." This covers every
+entry of this lock, including the nine entries that replace former `True` markers, the three entries for the
+low-dimension hypotheses and `clay_term`
 (`Hodge.InterfaceObstructions.clayDisproofTerm_interface_inhabited`: the structure `ClayDisproofTerm` is
-inhabited by labelled rational data, so it is not uninhabited and its inhabitant is not a counterexample) was
-added later and is also PENDING AUTHOR APPROVAL.
+inhabited by labelled rational data, so it is not uninhabited and its inhabitant is not a counterexample).
+The earlier approval recorded for the previous lock (11 entries, under the author's standing rule) is kept,
+unchanged, in the `priorApproval` block. The approval covers the transcriptions only. The kernel certifies
+only that the Lean development proves the locked, independently transcribed statements; it cannot check that
+a transcription says what the author meant. The rational Hodge conjecture remains open. A change to a locked
+statement needs the author's explicit approval again and a new lock.
 
 ## Running the gate locally
 

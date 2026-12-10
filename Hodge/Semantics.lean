@@ -50,7 +50,7 @@ universe u v w
 -- BEGIN PAPER TRANSCRIPTION
 /-- Paper statement for `Hodge.Datum.algebraicClasses_le_hodgeClasses`.
 @paper: paper/HODGE_DISPROOF_Technical_Monograph_2026.tex
-@sha256: 7286e5046b58743f6423c6dea933174dedfeaf876c8e4adb6d2566e49fdd212c
+@sha256: 7c0e11d7b1ef39f9a009ed8c6ed874bc0635babfde2018371285ea5f5e10a635
 @section: Section 3 (What Is Lean-Checked), The formal theorem statements
 @quote: "Throughout, $Z$, $V$, $N$ are vector spaces over $\mathbb{Q}$, $\obs\colon V\to N$ and $\cl\colon Z\to V$ are $\mathbb{Q}$-linear, and a \emph{datum} is such a pair with $\obs(\cl(z))=0$ for all $z$."
 @quote: "For every datum, every algebraic class is a Hodge class: if $v=\cl(z)$ for some $z$, then $\obs(v)=0$."
@@ -63,7 +63,7 @@ def paper_claim_algebraic_le_hodge : Prop :=
 
 /-- Paper statement for `Hodge.HodgeDisproof.to_neg`.
 @paper: paper/HODGE_DISPROOF_Technical_Monograph_2026.tex
-@sha256: 7286e5046b58743f6423c6dea933174dedfeaf876c8e4adb6d2566e49fdd212c
+@sha256: 7c0e11d7b1ef39f9a009ed8c6ed874bc0635babfde2018371285ea5f5e10a635
 @section: Section 3 (What Is Lean-Checked), The formal theorem statements
 @quote: "Throughout, $Z$, $V$, $N$ are vector spaces over $\mathbb{Q}$, $\obs\colon V\to N$ and $\cl\colon Z\to V$ are $\mathbb{Q}$-linear, and a \emph{datum} is such a pair with $\obs(\cl(z))=0$ for all $z$."
 @quote: "For every datum and every class $\gamma$ with $\obs(\gamma)=0$ and $\cl(z)\neq\gamma$ for all $z$, the Hodge statement for that datum fails: it is not true that every $v$ with $\obs(v)=0$ equals $\cl(z)$ for some $z$."
@@ -77,7 +77,7 @@ def paper_claim_to_neg : Prop :=
 
 /-- Paper statement for `Hodge.isHodgeDisproof.not_hodgeConjecture`.
 @paper: paper/HODGE_DISPROOF_Technical_Monograph_2026.tex
-@sha256: 7286e5046b58743f6423c6dea933174dedfeaf876c8e4adb6d2566e49fdd212c
+@sha256: 7c0e11d7b1ef39f9a009ed8c6ed874bc0635babfde2018371285ea5f5e10a635
 @section: Section 3 (What Is Lean-Checked), The formal theorem statements
 @quote: "Throughout, $Z$, $V$, $N$ are vector spaces over $\mathbb{Q}$, $\obs\colon V\to N$ and $\cl\colon Z\to V$ are $\mathbb{Q}$-linear, and a \emph{datum} is such a pair with $\obs(\cl(z))=0$ for all $z$."
 @quote: "For every datum, if $\gamma$ satisfies $\obs(\gamma)=0$ and $\cl(z)\neq\gamma$ for all $z$ (a disproof pair), then there is a Hodge class that is not algebraic: some $v$ satisfies $\obs(v)=0$ and $\cl(z)\neq v$ for all $z$."
@@ -91,7 +91,7 @@ def paper_claim_disproof_pair : Prop :=
 
 /-- Paper statement for `Hodge.zeroCycle_isHodgeDisproof`.
 @paper: paper/HODGE_DISPROOF_Technical_Monograph_2026.tex
-@sha256: 7286e5046b58743f6423c6dea933174dedfeaf876c8e4adb6d2566e49fdd212c
+@sha256: 7c0e11d7b1ef39f9a009ed8c6ed874bc0635babfde2018371285ea5f5e10a635
 @section: Section 3 (What Is Lean-Checked), The formal theorem statements
 @quote: "For $Z=V=N=\mathbb{Q}$ with $\obs=0$ and $\cl=0$ (the sentinel datum, which is not a variety), the class $1$ satisfies $\obs(1)=0$ and $\cl(z)\neq1$ for all $z\in\mathbb{Q}$."
 -/
@@ -100,7 +100,7 @@ def paper_claim_zero_sentinel : Prop :=
 
 /-- Paper statement for `Hodge.Geometric.isGeometricDisproof.not_hodge`.
 @paper: paper/HODGE_DISPROOF_Technical_Monograph_2026.tex
-@sha256: 7286e5046b58743f6423c6dea933174dedfeaf876c8e4adb6d2566e49fdd212c
+@sha256: 7c0e11d7b1ef39f9a009ed8c6ed874bc0635babfde2018371285ea5f5e10a635
 @section: Section 3 (What Is Lean-Checked), The formal theorem statements
 @quote: "Let $\mathrm{CH}$ and $H$ be $\mathbb{Q}$-vector spaces in Lean's lowest universe, $\cl\colon\mathrm{CH}\to H$ linear and $\Hdg\subseteq H$ a subspace with $\cl(z)\in\Hdg$ for all $z$. If $\gamma\in\Hdg$ and $\cl(z)\neq\gamma$ for all $z$, then $\Hdg\not\subseteq\cl(\mathrm{CH})$."
 -/
@@ -111,7 +111,7 @@ def paper_claim_geometric_disproof : Prop :=
 
 /-- Paper statement for `Hodge.InterfaceObstructions.labelledP4_has_abstract_miss`.
 @paper: paper/HODGE_DISPROOF_Technical_Monograph_2026.tex
-@sha256: 7286e5046b58743f6423c6dea933174dedfeaf876c8e4adb6d2566e49fdd212c
+@sha256: 7c0e11d7b1ef39f9a009ed8c6ed874bc0635babfde2018371285ea5f5e10a635
 @section: Section 3 (What Is Lean-Checked), The formal theorem statements
 @quote: "For $H=\mathbb{Q}$ with $\Hdg=\mathbb{Q}$ and $\cl=0\colon\mathbb{Q}\to\mathbb{Q}$ (data that the interface accepts under the label P4), $\Hdg\not\subseteq\cl(\mathbb{Q})$."
 -/
@@ -120,7 +120,7 @@ def paper_claim_labelled_p4 : Prop :=
 
 /-- Paper statement for `Hodge.InterfaceObstructions.abstractClayDisproof_interface_inhabited`.
 @paper: paper/HODGE_DISPROOF_Technical_Monograph_2026.tex
-@sha256: 7286e5046b58743f6423c6dea933174dedfeaf876c8e4adb6d2566e49fdd212c
+@sha256: 7c0e11d7b1ef39f9a009ed8c6ed874bc0635babfde2018371285ea5f5e10a635
 @section: Section 3 (What Is Lean-Checked), The formal theorem statements
 @quote: "There are $\mathbb{Q}$-vector spaces $\mathrm{CH}$ and $H$ in Lean's lowest universe, a linear map $\cl\colon\mathrm{CH}\to H$, a subspace $\Hdg\subseteq H$ with $\cl(z)\in\Hdg$ for all $z$, and a class $\gamma\in\Hdg$ with $\cl(z)\neq\gamma$ for all $z$."
 -/
@@ -131,7 +131,7 @@ def paper_claim_clay_interface : Prop :=
 
 /-- Paper statement for `Hodge.InterfaceObstructions.clayDisproofTerm_interface_inhabited`.
 @paper: paper/HODGE_DISPROOF_Technical_Monograph_2026.tex
-@sha256: 7286e5046b58743f6423c6dea933174dedfeaf876c8e4adb6d2566e49fdd212c
+@sha256: 7c0e11d7b1ef39f9a009ed8c6ed874bc0635babfde2018371285ea5f5e10a635
 @section: Section 3 (What Is Lean-Checked), The formal theorem statements
 @quote: "There are strings $s$ and $t$, natural numbers $n$ and $k$, $\mathbb{Q}$-vector spaces $\mathrm{CH}$ and $H$ in Lean's lowest universe, a linear map $\cl\colon\mathrm{CH}\to H$, a subspace $\Hdg\subseteq H$ with $\cl(z)\in\Hdg$ for all $z$, and a class $\gamma\in\Hdg$ with $\cl(z)\neq\gamma$ for all $z$."
 -/
@@ -142,7 +142,7 @@ def paper_claim_clay_term : Prop :=
 
 /-- Paper statement for `Hodge.InterfaceObstructions.rational_two_mul_surjective`.
 @paper: paper/HODGE_DISPROOF_Technical_Monograph_2026.tex
-@sha256: 7286e5046b58743f6423c6dea933174dedfeaf876c8e4adb6d2566e49fdd212c
+@sha256: 7c0e11d7b1ef39f9a009ed8c6ed874bc0635babfde2018371285ea5f5e10a635
 @section: Section 3 (What Is Lean-Checked), The formal theorem statements
 @quote: "For every $y\in\mathbb{Q}$ there is $x\in\mathbb{Q}$ with $x\cdot2=y$."
 -/
@@ -151,7 +151,7 @@ def paper_claim_two_mul : Prop :=
 
 /-- Paper statement for `Hodge.InterfaceObstructions.cycle_map_ne_zero_of_nonzero_class`.
 @paper: paper/HODGE_DISPROOF_Technical_Monograph_2026.tex
-@sha256: 7286e5046b58743f6423c6dea933174dedfeaf876c8e4adb6d2566e49fdd212c
+@sha256: 7c0e11d7b1ef39f9a009ed8c6ed874bc0635babfde2018371285ea5f5e10a635
 @section: Section 3 (What Is Lean-Checked), The formal theorem statements
 @quote: "If $\cl\colon Z\to V$ is $\mathbb{Q}$-linear and $\cl(z)\neq0$ for some $z$, then it is not the case that $\cl(w)=0$ for all $w$."
 -/
@@ -161,7 +161,7 @@ def paper_claim_cycle_map_ne_zero : Prop :=
 
 /-- Paper statement for `Hodge.InterfaceObstructions.rational_cycle_map_surjective_of_nonzero_class`.
 @paper: paper/HODGE_DISPROOF_Technical_Monograph_2026.tex
-@sha256: 7286e5046b58743f6423c6dea933174dedfeaf876c8e4adb6d2566e49fdd212c
+@sha256: 7c0e11d7b1ef39f9a009ed8c6ed874bc0635babfde2018371285ea5f5e10a635
 @section: Section 3 (What Is Lean-Checked), The formal theorem statements
 @quote: "If $\cl\colon Z\to\mathbb{Q}$ is $\mathbb{Q}$-linear and $\cl(z)\neq0$ for some $z$, then for every $y\in\mathbb{Q}$ there is $w$ with $\cl(w)=y$."
 -/
@@ -171,7 +171,7 @@ def paper_claim_rank_one_surj : Prop :=
 
 /-- Paper statement for `Hodge.Fields123.field1_string`.
 @paper: paper/HODGE_DISPROOF_Technical_Monograph_2026.tex
-@sha256: 7286e5046b58743f6423c6dea933174dedfeaf876c8e4adb6d2566e49fdd212c
+@sha256: 7c0e11d7b1ef39f9a009ed8c6ed874bc0635babfde2018371285ea5f5e10a635
 @section: Section 3 (What Is Lean-Checked), The formal theorem statements
 @quote: "The Field-1 label string \texttt{X = V(F) subset P\textasciicircum 5} has 19 characters."
 -/
@@ -180,7 +180,7 @@ def paper_claim_field1_string : Prop :=
 
 /-- Paper statement for `Hodge.ClayBlueprint.gadget_does_not_unify`.
 @paper: paper/HODGE_DISPROOF_Technical_Monograph_2026.tex
-@sha256: 7286e5046b58743f6423c6dea933174dedfeaf876c8e4adb6d2566e49fdd212c
+@sha256: 7c0e11d7b1ef39f9a009ed8c6ed874bc0635babfde2018371285ea5f5e10a635
 @section: Section 3 (What Is Lean-Checked), The formal theorem statements
 @quote: "There is an \emph{interface} (a type of hosts with a smoothness predicate and, for every host $X$ and degree $k$, types $\mathrm{CH}$ and $H$, a predicate \emph{Hodge} on $H$ and a map $\cl\colon\mathrm{CH}\to H$ all of whose values are Hodge) in which no smooth host carries, in any degree, a Hodge class $\gamma$ with $\cl(z)\neq\gamma$ for all $z$."
 -/
@@ -191,7 +191,7 @@ def paper_claim_gadget : Prop :=
 
 /-- Paper statement for `Hodge.ConjugateFiltration.cl_image_in_hodge_filtration`.
 @paper: paper/HODGE_DISPROOF_Technical_Monograph_2026.tex
-@sha256: 7286e5046b58743f6423c6dea933174dedfeaf876c8e4adb6d2566e49fdd212c
+@sha256: 7c0e11d7b1ef39f9a009ed8c6ed874bc0635babfde2018371285ea5f5e10a635
 @section: Section 3 (What Is Lean-Checked), The formal theorem statements
 @quote: "Let $W$ be a set with an element $0$ and a map $w\mapsto\overline{w}$ of $W$ to itself with $\overline{0}=0$, let $k\in\mathbb{N}$, and let $c_p\in W$ ($p\in\mathbb{N}$) be the components of a class of weight $2k$, the component $c_p$ being of type $(p,q)$ with $p+q=2k$. If $c_p=0$ for every $p<k$ (the class lies in $F^k$) and $c_q=\overline{c_p}$ whenever $p+q=2k$ (the class is fixed by complex conjugation), then $c_p=0$ for every type $(p,q)$ with $p+q=2k$ and $p\neq k$: the class is of type $(k,k)$."
 -/
@@ -203,7 +203,7 @@ def paper_claim_cl_easy_arrow : Prop :=
 
 /-- Paper statement for `Hodge.ConjugateFiltration.easy_arrow_is_not_the_conjecture`.
 @paper: paper/HODGE_DISPROOF_Technical_Monograph_2026.tex
-@sha256: 7286e5046b58743f6423c6dea933174dedfeaf876c8e4adb6d2566e49fdd212c
+@sha256: 7c0e11d7b1ef39f9a009ed8c6ed874bc0635babfde2018371285ea5f5e10a635
 @section: Section 3 (What Is Lean-Checked), The formal theorem statements
 @quote: "There are types $\mathrm{CH}$ and $H$, a predicate \emph{Hodge} on $H$ and a map $\cl\colon\mathrm{CH}\to H$ all of whose values are Hodge, such that not every Hodge class equals $\cl(z)$ for some $z$."
 -/
@@ -213,7 +213,7 @@ def paper_claim_easy_arrow_converse : Prop :=
 
 /-- Paper statement for `Hodge.HardLefschetz.low_dimension_is_not_a_counterexample_host`.
 @paper: paper/HODGE_DISPROOF_Technical_Monograph_2026.tex
-@sha256: 7286e5046b58743f6423c6dea933174dedfeaf876c8e4adb6d2566e49fdd212c
+@sha256: 7c0e11d7b1ef39f9a009ed8c6ed874bc0635babfde2018371285ea5f5e10a635
 @section: Section 3 (What Is Lean-Checked), The formal theorem statements
 @quote: "Let hosts carry a smoothness predicate and a dimension $n(X)\in\mathbb{N}$, and let $P(X,k)$ be any property of a host and a degree. If $P(X,0)$ and $P(X,1)$ hold for every smooth $X$, and $P(X,k)$ holds for every smooth $X$ and every $k$ with $n(X)\le k+1$, then $P(X,k)$ holds for every smooth $X$ with $n(X)\le3$ and every $k$."
 -/
@@ -224,7 +224,7 @@ def paper_claim_low_dim : Prop :=
 
 /-- Paper statement for `Hodge.Integrated.L_iso_does_not_block_cl_zero`.
 @paper: paper/HODGE_DISPROOF_Technical_Monograph_2026.tex
-@sha256: 7286e5046b58743f6423c6dea933174dedfeaf876c8e4adb6d2566e49fdd212c
+@sha256: 7c0e11d7b1ef39f9a009ed8c6ed874bc0635babfde2018371285ea5f5e10a635
 @section: Section 3 (What Is Lean-Checked), The formal theorem statements
 @quote: "There are families of types $H^m$ and $\mathrm{CH}^k$ ($m,k\in\mathbb{N}$), maps $\cl\colon\mathrm{CH}^k\to H^{2k}$ and bijective maps $L\colon H^m\to H^{m+2}$, and classes $0_m\in H^m$, such that $\cl(z)=0_{2k}$ for all $k$ and $z$, and there is a class $\gamma\in H^4$ with $\gamma\neq0_4$ and $\cl(z)\neq\gamma$ for all $z\in\mathrm{CH}^2$."
 -/
@@ -236,7 +236,7 @@ def paper_claim_l_iso_cl_zero : Prop :=
 
 /-- Paper statement for `Hodge.FourfoldMiss.no_constructor`.
 @paper: paper/HODGE_DISPROOF_Technical_Monograph_2026.tex
-@sha256: 7286e5046b58743f6423c6dea933174dedfeaf876c8e4adb6d2566e49fdd212c
+@sha256: 7c0e11d7b1ef39f9a009ed8c6ed874bc0635babfde2018371285ea5f5e10a635
 @section: Section 3 (What Is Lean-Checked), The formal theorem statements
 @quote: "There are a type of fourfolds and, for every fourfold $X$, a type of classes and a type of surfaces, a surface-class map $[\cdot]$, an addition of classes, a multiplication of classes by rationals $a$ (Lean's \texttt{Std.Internal.Rat}) and a zero class, such that every class of every fourfold equals a finite combination $a_1[S_1]+(a_2[S_2]+(\cdots+(a_r[S_r]+0)))$ of surface classes."
 -/
@@ -248,7 +248,7 @@ def paper_claim_no_uniform_miss_term : Prop :=
 
 /-- Paper statement for `Hodge.FourfoldFilter.nontrivial_does_not_kill_Rat`.
 @paper: paper/HODGE_DISPROOF_Technical_Monograph_2026.tex
-@sha256: 7286e5046b58743f6423c6dea933174dedfeaf876c8e4adb6d2566e49fdd212c
+@sha256: 7c0e11d7b1ef39f9a009ed8c6ed874bc0635babfde2018371285ea5f5e10a635
 @section: Section 3 (What Is Lean-Checked), The formal theorem statements
 @quote: "Over the rationals $Q$ (Lean's \texttt{Std.Internal.Rat}) there are a predicate \emph{Hodge} on $Q$ and a map $\cl\colon Q\to Q$ such that two distinct elements of $Q$ are Hodge, $\cl(z)=0$ for all $z$, and some Hodge class $\gamma$ satisfies $\cl(z)\neq\gamma$ for all $z$."
 -/
@@ -258,7 +258,7 @@ def paper_claim_filter_rat : Prop :=
 
 /-- Paper statement for `Hodge.Geometric.X5_is_a_label`.
 @paper: paper/HODGE_DISPROOF_Technical_Monograph_2026.tex
-@sha256: 7286e5046b58743f6423c6dea933174dedfeaf876c8e4adb6d2566e49fdd212c
+@sha256: 7c0e11d7b1ef39f9a009ed8c6ed874bc0635babfde2018371285ea5f5e10a635
 @section: Section 3 (What Is Lean-Checked), The formal theorem statements
 @quote: "There are $\mathbb{Q}$-vector spaces $\mathrm{CH}$ and $H$ in Lean's lowest universe, a linear map $\cl\colon\mathrm{CH}\to H$ and a subspace $\Hdg\subseteq H$ with $\cl(z)\in\Hdg$ for all $z$ and $\Hdg\subseteq\cl(\mathrm{CH})$; and there are such data with $\Hdg\not\subseteq\cl(\mathrm{CH})$."
 -/
@@ -270,7 +270,7 @@ def paper_claim_x5_label : Prop :=
 
 /-- Paper statement for `Hodge.ThomSebastiani.thom_sebastiani_tensor`.
 @paper: paper/HODGE_DISPROOF_Technical_Monograph_2026.tex
-@sha256: 7286e5046b58743f6423c6dea933174dedfeaf876c8e4adb6d2566e49fdd212c
+@sha256: 7c0e11d7b1ef39f9a009ed8c6ed874bc0635babfde2018371285ea5f5e10a635
 @section: Section 3 (What Is Lean-Checked), The formal theorem statements
 @quote: "Let $R$ be a commutative ring, $f,g\in R$, $A_1,B_1$ square matrices over $R$ (indexed by a finite type) with $A_1B_1=B_1A_1=f\cdot1$, and $A_2,B_2$ square matrices with $A_2B_2=B_2A_2=g\cdot1$. With $\otimes$ the Kronecker product, the block matrices $D=\begin{pmatrix}A_1\otimes1&1\otimes A_2\\-(1\otimes B_2)&B_1\otimes1\end{pmatrix}$ and $E=\begin{pmatrix}B_1\otimes1&-(1\otimes A_2)\\1\otimes B_2&A_1\otimes1\end{pmatrix}$ satisfy $DE=(f+g)\cdot1$ and $ED=(f+g)\cdot1$."
 -/
@@ -290,7 +290,7 @@ def paper_claim_thom_sebastiani : Prop :=
 
 /-- Paper statement for `Hodge.LowDimensionCores.locallyConstant_eq_sum_components`.
 @paper: paper/HODGE_DISPROOF_Technical_Monograph_2026.tex
-@sha256: 7286e5046b58743f6423c6dea933174dedfeaf876c8e4adb6d2566e49fdd212c
+@sha256: 7c0e11d7b1ef39f9a009ed8c6ed874bc0635babfde2018371285ea5f5e10a635
 @section: Section 3 (What Is Lean-Checked), The formal theorem statements
 @quote: "Let $X$ be a compact, locally connected topological space and $f\colon X\to\mathbb{Q}$ a locally constant function. Then there is a finite set $S\subseteq X$ of points lying in pairwise distinct connected components, such that the components $C(y)$, $y\in S$, cover $X$ and $f=\sum_{y\in S}f(y)\,\mathbf{1}_{C(y)}$, where $\mathbf{1}_C$ is the indicator function of $C$."
 -/
@@ -303,7 +303,7 @@ def paper_claim_h0_components : Prop :=
 
 /-- Paper statement for `Hodge.LowDimensionCores.exp_surjective_on_nonvanishing_germs`.
 @paper: paper/HODGE_DISPROOF_Technical_Monograph_2026.tex
-@sha256: 7286e5046b58743f6423c6dea933174dedfeaf876c8e4adb6d2566e49fdd212c
+@sha256: 7c0e11d7b1ef39f9a009ed8c6ed874bc0635babfde2018371285ea5f5e10a635
 @section: Section 3 (What Is Lean-Checked), The formal theorem statements
 @quote: "Let $E$ be a normed space over $\mathbb{C}$, $z_0\in E$, and $g\colon E\to\mathbb{C}$ analytic at $z_0$ with $g(z_0)\neq0$. Then there is $h\colon E\to\mathbb{C}$, analytic at $z_0$, with $\exp(h(z))=g(z)$ for all $z$ in a neighbourhood of $z_0$."
 -/
@@ -314,7 +314,7 @@ def paper_claim_exp_germs : Prop :=
 
 /-- Paper statement for `Hodge.LowDimensionCores.hard_lefschetz_of_sl2`.
 @paper: paper/HODGE_DISPROOF_Technical_Monograph_2026.tex
-@sha256: 7286e5046b58743f6423c6dea933174dedfeaf876c8e4adb6d2566e49fdd212c
+@sha256: 7c0e11d7b1ef39f9a009ed8c6ed874bc0635babfde2018371285ea5f5e10a635
 @section: Section 3 (What Is Lean-Checked), The formal theorem statements
 @quote: "Let $K$ be a field of characteristic $0$, $V$ a finite-dimensional $K$-vector space, and $H,L,\Lambda$ linear endomorphisms of $V$ with $HL-LH=2L$, $H\Lambda-\Lambda H=-2\Lambda$ and $L\Lambda-\Lambda L=H$. For $\mu\in K$ let $V_\mu=\{v\in V: Hv=\mu v\}$. Then for every $k\in\mathbb{N}$ the map $L^k$ sends $V_{-k}$ into $V_k$, and this map $V_{-k}\to V_k$ is bijective."
 -/
