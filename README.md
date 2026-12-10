@@ -41,6 +41,7 @@ It is **not** a Clay close. The rational Hodge conjecture remains **open**.
 | `Hodge/ClaySpec.lean` | `ClayDisproofTerm`: inhabited by labelled rational data (`clayDisproofTerm_interface_inhabited`), so it is not uninhabited; that inhabitant is not a counterexample, and no term with the geometric cycle-class map of a variety is supplied |
 | `Hodge/ClayBlueprint.lean` | Clay Σ-sentence over the explicit structure `BlueprintData` (its fields are hypotheses, not axioms); no miss axiom |
 | `Hodge/WeilInterface.lean` | graded Weil interface `GradedCycleData` (four assumed fields: hypotheses, not proofs), `GradedClayDisproofTerm`, `weil_axioms_sharp_threshold`: empty for `dim ≤ 3`, inhabited at `dim = 4`, `k = 2` by the non-geometric model `fakeFourfold` / `fakeCycleData` (not a variety, not a Hodge counterexample); see `docs/WEIL_INTERFACE.md` |
+| `Hodge/BlochSrinivas.lean` | `BlochSrinivasData` on `GradedCycleData`; its field `bloch_srinivas_decomp` is assumed (a hypothesis, not a proof). `hodge_fourfold_of_trivial_ch0` holds assuming that field; `fakeFourfold_no_bloch_srinivas` (this fake model only); non-vacuity witness `blochSrinivasData_nonempty_example`; see `docs/BLOCH_SRINIVAS.md` |
 
 ## No `True` statements
 
@@ -58,7 +59,7 @@ Open status (prose, not theorems): no geometric term of any counterexample targe
 
 ## Docs
 
-`docs/CLAY_BLUEPRINT.md`, `docs/CLAY_DISPROOF_SPEC.md`, `docs/CLAY_STRUCTURE.md`, `docs/CLAY_TAG.md`, `docs/GEOMETRIC_REPLACEMENT.md`, `docs/KERNEL_CHECK.md`, `docs/RELEASE.md`, `docs/WEIL_INTERFACE.md`, `papers/PREPRINT.md`.
+`docs/CLAY_BLUEPRINT.md`, `docs/CLAY_DISPROOF_SPEC.md`, `docs/CLAY_STRUCTURE.md`, `docs/CLAY_TAG.md`, `docs/GEOMETRIC_REPLACEMENT.md`, `docs/KERNEL_CHECK.md`, `docs/RELEASE.md`, `docs/WEIL_INTERFACE.md`, `docs/BLOCH_SRINIVAS.md`, `papers/PREPRINT.md`.
 
 ## Firewall
 
@@ -80,6 +81,10 @@ Open status (prose, not theorems): no geometric term of any counterexample targe
 - The original `ClayDisproofTerm` and the general Hodge conjecture stay open. Nothing here proves or disproves Hodge.
 
 The ten lock entries for these theorems are **PENDING AUTHOR APPROVAL**. Details, the geometric dictionary and the design remarks: `docs/WEIL_INTERFACE.md`.
+
+### Bloch–Srinivas factorization field
+
+`Hodge/BlochSrinivas.lean`: assuming the Bloch–Srinivas factorization field `bloch_srinivas_decomp` (an assumed structure field: Bloch–Srinivas plus a Gysin- and Hodge-compatible factorization, not proved), a `dim = 4` datum with injective degree map on 0-cycles has every class of `hdg 2` algebraic within the interface. That is a short consequence of the assumption. The fake model `fakeCycleData` cannot carry this structure, but other non-geometric models might. The structure is satisfiable on an abstract ℙ¹-numbers model (non-vacuity). The surviving frontier is `dim ≥ 4` with non-injective `deg0`. The Hodge conjecture stays open. The four lock entries are **PENDING AUTHOR APPROVAL**.
 
 ### Next layers (FUTURE WORK, not implemented)
 
