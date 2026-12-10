@@ -93,13 +93,15 @@ only that the Lean development proves the locked, independently transcribed stat
 a transcription says what the author meant. The rational Hodge conjecture remains open. A change to a locked
 statement needs the author's explicit approval again and a new lock.
 
-### Pending entries (graded Weil interface)
+### Graded Weil interface entries
 
 The ten entries `weil_ch0`, `weil_cl_comm`, `weil_dim_le_three`, `weil_low_dim_empty`, `weil_min_bounds`,
 `weil_fourfold_model`, `weil_dim4_not_forced`, `weil_sharp_threshold`, `weil_zero_alg` and `weil_hyperplane_alg`
 (theorems of `Hodge/WeilInterface.lean`; paper Section 3, "Sharp Threshold of the Graded Weil Interface") were added
-after that sign-off and are **PENDING AUTHOR APPROVAL** (`approval` field of each entry and the `pendingApproval` block
-of the lock). Their `paper_claim`s quantify over the paper-side structure `WeilDatum`, written from the paper's
+after that sign-off and were approved by the author on 2026-12-10, in Benjamin Stanley Frohman's own typed
+words, "approve it all! i do.", at 2026-12-10 3:41 PM CT, as a direct reply in the Zenodo Depositor chat quoting the
+message that listed the 10 pending Weil-interface results in Sections 3.2-3.3 of the paper (`approval` field of each
+entry and the `pendingApproval` block of the lock, which records this sign-off). Their `paper_claim`s quantify over the paper-side structure `WeilDatum`, written from the paper's
 definition inside the transcription region; the correspondences read `GradedCycleData` into `WeilDatum` and back.
 They are theorems about the interface only: its four fields `hodge_deg0`, `lefschetz_1_1`, `lefschetz_inv_le_one` and
 `hard_lefschetz` are hypotheses, the model `fakeCycleData` is non-geometric (not a variety, not a counterexample, not an

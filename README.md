@@ -79,7 +79,7 @@ Open status (prose, not theorems): no geometric term of any counterexample targe
 - Under these interface axioms the boundary is exactly dimension 4: the non-geometric model `fakeFourfold` (an abstract graded vector space, not a variety, not a Hodge counterexample) inhabits `dim = 4`, `k = 2` (`fourfold_codim2_inhabited_under_weil_axioms`, `weil_axioms_sharp_threshold`).
 - The original `ClayDisproofTerm` and the general Hodge conjecture stay open. Nothing here proves or disproves Hodge.
 
-The ten lock entries for these theorems are **PENDING AUTHOR APPROVAL**. Details, the geometric dictionary and the design remarks: `docs/WEIL_INTERFACE.md`.
+The ten lock entries for these theorems were approved by the author on 2026-12-10 ("approve it all! i do.", 2026-12-10 3:41 PM CT). Details, the geometric dictionary and the design remarks: `docs/WEIL_INTERFACE.md`.
 
 ### Next layers (FUTURE WORK, not implemented)
 
