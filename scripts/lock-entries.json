@@ -169,5 +169,84 @@
   "quotes": [
    "Let $K$ be a field of characteristic $0$, $V$ a finite-dimensional $K$-vector space, and $H,L,\\Lambda$ linear endomorphisms of $V$ with $HL-LH=2L$, $H\\Lambda-\\Lambda H=-2\\Lambda$ and $L\\Lambda-\\Lambda L=H$. For $\\mu\\in K$ let $V_\\mu=\\{v\\in V: Hv=\\mu v\\}$. Then for every $k\\in\\mathbb{N}$ the map $L^k$ sends $V_{-k}$ into $V_k$, and this map $V_{-k}\\to V_k$ is bijective."
   ]
+ },
+ {
+  "id": "weil_ch0",
+  "name": "Hodge.Interface.ch0_nontrivial",
+  "quotes": [
+   "A graded Weil datum of dimension $n\\in\\mathbb{N}$ consists of $\\mathbb{Q}$-vector spaces $\\mathrm{CH}^k$ and $H^k$ ($k\\in\\mathbb{N}$, all in Lean's lowest universe, each $H^k$ finite-dimensional), subspaces $\\Hdg^k\\subseteq H^k$, linear maps $\\cl_k\\colon\\mathrm{CH}^k\\to H^k$ with values in $\\Hdg^k$, linear maps $L_k\\colon H^k\\to H^{k+1}$ and $L'_k\\colon\\mathrm{CH}^k\\to\\mathrm{CH}^{k+1}$ with $\\cl_{k+1}\\circ L'_k=L_k\\circ\\cl_k$ and $L_k(\\Hdg^k)\\subseteq\\Hdg^{k+1}$, such that $H^k$ and $\\mathrm{CH}^k$ have at most one element for $k>n$, together with a class $[X]\\in\\mathrm{CH}^0$ with $\\cl_0[X]\\neq0$, a class $h\\in\\mathrm{CH}^1$, a linear isomorphism $H^n\\cong\\mathbb{Q}$ and, for $k\\le n$, an injective linear map $H^k\\to\\mathrm{Hom}(H^{n-k},\\mathbb{Q})$, satisfying four assumed conditions: (HL) for $2k\\le n$ the iterate $L^{n-2k}\\colon H^k\\to H^{n-k}$ is a linear isomorphism; (IL) for $k\\le1$ and $2k\\le n$ every class of $\\Hdg^{n-k}$ is $L^{n-2k}(\\alpha)$ for some $\\alpha\\in\\Hdg^k$; (D0) every class of $\\Hdg^0$ is $\\cl_0(z)$ for some $z$; (D1) every class of $\\Hdg^1$ is $\\cl_1(z)$ for some $z$. Here $L^m\\colon H^k\\to H^{k+m}$ is the $m$-fold composite $L_{k+m-1}\\circ\\cdots\\circ L_k$ ($L^0$ is the identity), $L'^m$ is defined in the same way, and $H^{k+m}$ is read as $H^{n-k}$ when $k+m=n-k$.",
+   "In every graded Weil datum, $\\mathrm{CH}^0$ is nontrivial."
+  ]
+ },
+ {
+  "id": "weil_cl_comm",
+  "name": "Hodge.Interface.cl_comm_iterL",
+  "quotes": [
+   "Let $E^k$ and $F^k$ ($k\\in\\mathbb{N}$) be $\\mathbb{Q}$-vector spaces in Lean's lowest universe with linear maps $L_k\\colon E^k\\to E^{k+1}$, $L'_k\\colon F^k\\to F^{k+1}$ and $c_k\\colon F^k\\to E^k$ such that $c_{k+1}\\circ L'_k=L_k\\circ c_k$ for all $k$. Then $c_{k+m}(L'^m z)=L^m(c_k z)$ for all $k$, $m$ and $z\\in F^k$, where $L^m$ and $L'^m$ are the $m$-fold composites."
+  ]
+ },
+ {
+  "id": "weil_dim_le_three",
+  "name": "Hodge.Interface.hodge_true_in_dim_le_three",
+  "quotes": [
+   "A graded Weil datum of dimension $n\\in\\mathbb{N}$ consists of $\\mathbb{Q}$-vector spaces $\\mathrm{CH}^k$ and $H^k$ ($k\\in\\mathbb{N}$, all in Lean's lowest universe, each $H^k$ finite-dimensional), subspaces $\\Hdg^k\\subseteq H^k$, linear maps $\\cl_k\\colon\\mathrm{CH}^k\\to H^k$ with values in $\\Hdg^k$, linear maps $L_k\\colon H^k\\to H^{k+1}$ and $L'_k\\colon\\mathrm{CH}^k\\to\\mathrm{CH}^{k+1}$ with $\\cl_{k+1}\\circ L'_k=L_k\\circ\\cl_k$ and $L_k(\\Hdg^k)\\subseteq\\Hdg^{k+1}$, such that $H^k$ and $\\mathrm{CH}^k$ have at most one element for $k>n$, together with a class $[X]\\in\\mathrm{CH}^0$ with $\\cl_0[X]\\neq0$, a class $h\\in\\mathrm{CH}^1$, a linear isomorphism $H^n\\cong\\mathbb{Q}$ and, for $k\\le n$, an injective linear map $H^k\\to\\mathrm{Hom}(H^{n-k},\\mathbb{Q})$, satisfying four assumed conditions: (HL) for $2k\\le n$ the iterate $L^{n-2k}\\colon H^k\\to H^{n-k}$ is a linear isomorphism; (IL) for $k\\le1$ and $2k\\le n$ every class of $\\Hdg^{n-k}$ is $L^{n-2k}(\\alpha)$ for some $\\alpha\\in\\Hdg^k$; (D0) every class of $\\Hdg^0$ is $\\cl_0(z)$ for some $z$; (D1) every class of $\\Hdg^1$ is $\\cl_1(z)$ for some $z$. Here $L^m\\colon H^k\\to H^{k+m}$ is the $m$-fold composite $L_{k+m-1}\\circ\\cdots\\circ L_k$ ($L^0$ is the identity), $L'^m$ is defined in the same way, and $H^{k+m}$ is read as $H^{n-k}$ when $k+m=n-k$.",
+   "For every graded Weil datum of dimension $n\\le3$, every $k\\le n$ and every $\\gamma\\in\\Hdg^k$ there is $z\\in\\mathrm{CH}^k$ with $\\cl_k(z)=\\gamma$."
+  ]
+ },
+ {
+  "id": "weil_low_dim_empty",
+  "name": "Hodge.Interface.low_dim_disproof_isEmpty",
+  "quotes": [
+   "A graded Weil datum of dimension $n\\in\\mathbb{N}$ consists of $\\mathbb{Q}$-vector spaces $\\mathrm{CH}^k$ and $H^k$ ($k\\in\\mathbb{N}$, all in Lean's lowest universe, each $H^k$ finite-dimensional), subspaces $\\Hdg^k\\subseteq H^k$, linear maps $\\cl_k\\colon\\mathrm{CH}^k\\to H^k$ with values in $\\Hdg^k$, linear maps $L_k\\colon H^k\\to H^{k+1}$ and $L'_k\\colon\\mathrm{CH}^k\\to\\mathrm{CH}^{k+1}$ with $\\cl_{k+1}\\circ L'_k=L_k\\circ\\cl_k$ and $L_k(\\Hdg^k)\\subseteq\\Hdg^{k+1}$, such that $H^k$ and $\\mathrm{CH}^k$ have at most one element for $k>n$, together with a class $[X]\\in\\mathrm{CH}^0$ with $\\cl_0[X]\\neq0$, a class $h\\in\\mathrm{CH}^1$, a linear isomorphism $H^n\\cong\\mathbb{Q}$ and, for $k\\le n$, an injective linear map $H^k\\to\\mathrm{Hom}(H^{n-k},\\mathbb{Q})$, satisfying four assumed conditions: (HL) for $2k\\le n$ the iterate $L^{n-2k}\\colon H^k\\to H^{n-k}$ is a linear isomorphism; (IL) for $k\\le1$ and $2k\\le n$ every class of $\\Hdg^{n-k}$ is $L^{n-2k}(\\alpha)$ for some $\\alpha\\in\\Hdg^k$; (D0) every class of $\\Hdg^0$ is $\\cl_0(z)$ for some $z$; (D1) every class of $\\Hdg^1$ is $\\cl_1(z)$ for some $z$. Here $L^m\\colon H^k\\to H^{k+m}$ is the $m$-fold composite $L_{k+m-1}\\circ\\cdots\\circ L_k$ ($L^0$ is the identity), $L'^m$ is defined in the same way, and $H^{k+m}$ is read as $H^{n-k}$ when $k+m=n-k$.",
+   "There is no graded Weil datum of dimension $n\\le3$ with a degree $k\\le n$ and a class $\\gamma\\in\\Hdg^k$ with $\\cl_k(z)\\neq\\gamma$ for all $z$."
+  ]
+ },
+ {
+  "id": "weil_min_bounds",
+  "name": "Hodge.Interface.min_counterexample_bounds",
+  "quotes": [
+   "A graded Weil datum of dimension $n\\in\\mathbb{N}$ consists of $\\mathbb{Q}$-vector spaces $\\mathrm{CH}^k$ and $H^k$ ($k\\in\\mathbb{N}$, all in Lean's lowest universe, each $H^k$ finite-dimensional), subspaces $\\Hdg^k\\subseteq H^k$, linear maps $\\cl_k\\colon\\mathrm{CH}^k\\to H^k$ with values in $\\Hdg^k$, linear maps $L_k\\colon H^k\\to H^{k+1}$ and $L'_k\\colon\\mathrm{CH}^k\\to\\mathrm{CH}^{k+1}$ with $\\cl_{k+1}\\circ L'_k=L_k\\circ\\cl_k$ and $L_k(\\Hdg^k)\\subseteq\\Hdg^{k+1}$, such that $H^k$ and $\\mathrm{CH}^k$ have at most one element for $k>n$, together with a class $[X]\\in\\mathrm{CH}^0$ with $\\cl_0[X]\\neq0$, a class $h\\in\\mathrm{CH}^1$, a linear isomorphism $H^n\\cong\\mathbb{Q}$ and, for $k\\le n$, an injective linear map $H^k\\to\\mathrm{Hom}(H^{n-k},\\mathbb{Q})$, satisfying four assumed conditions: (HL) for $2k\\le n$ the iterate $L^{n-2k}\\colon H^k\\to H^{n-k}$ is a linear isomorphism; (IL) for $k\\le1$ and $2k\\le n$ every class of $\\Hdg^{n-k}$ is $L^{n-2k}(\\alpha)$ for some $\\alpha\\in\\Hdg^k$; (D0) every class of $\\Hdg^0$ is $\\cl_0(z)$ for some $z$; (D1) every class of $\\Hdg^1$ is $\\cl_1(z)$ for some $z$. Here $L^m\\colon H^k\\to H^{k+m}$ is the $m$-fold composite $L_{k+m-1}\\circ\\cdots\\circ L_k$ ($L^0$ is the identity), $L'^m$ is defined in the same way, and $H^{k+m}$ is read as $H^{n-k}$ when $k+m=n-k$.",
+   "If a graded Weil datum of dimension $n$ has a degree $k\\le n$ and a class $\\gamma\\in\\Hdg^k$ with $\\cl_k(z)\\neq\\gamma$ for all $z$, then $4\\le n$, $2\\le k$ and $k+2\\le n$."
+  ]
+ },
+ {
+  "id": "weil_fourfold_model",
+  "name": "Hodge.Interface.fourfold_codim2_inhabited_under_weil_axioms",
+  "quotes": [
+   "A graded Weil datum of dimension $n\\in\\mathbb{N}$ consists of $\\mathbb{Q}$-vector spaces $\\mathrm{CH}^k$ and $H^k$ ($k\\in\\mathbb{N}$, all in Lean's lowest universe, each $H^k$ finite-dimensional), subspaces $\\Hdg^k\\subseteq H^k$, linear maps $\\cl_k\\colon\\mathrm{CH}^k\\to H^k$ with values in $\\Hdg^k$, linear maps $L_k\\colon H^k\\to H^{k+1}$ and $L'_k\\colon\\mathrm{CH}^k\\to\\mathrm{CH}^{k+1}$ with $\\cl_{k+1}\\circ L'_k=L_k\\circ\\cl_k$ and $L_k(\\Hdg^k)\\subseteq\\Hdg^{k+1}$, such that $H^k$ and $\\mathrm{CH}^k$ have at most one element for $k>n$, together with a class $[X]\\in\\mathrm{CH}^0$ with $\\cl_0[X]\\neq0$, a class $h\\in\\mathrm{CH}^1$, a linear isomorphism $H^n\\cong\\mathbb{Q}$ and, for $k\\le n$, an injective linear map $H^k\\to\\mathrm{Hom}(H^{n-k},\\mathbb{Q})$, satisfying four assumed conditions: (HL) for $2k\\le n$ the iterate $L^{n-2k}\\colon H^k\\to H^{n-k}$ is a linear isomorphism; (IL) for $k\\le1$ and $2k\\le n$ every class of $\\Hdg^{n-k}$ is $L^{n-2k}(\\alpha)$ for some $\\alpha\\in\\Hdg^k$; (D0) every class of $\\Hdg^0$ is $\\cl_0(z)$ for some $z$; (D1) every class of $\\Hdg^1$ is $\\cl_1(z)$ for some $z$. Here $L^m\\colon H^k\\to H^{k+m}$ is the $m$-fold composite $L_{k+m-1}\\circ\\cdots\\circ L_k$ ($L^0$ is the identity), $L'^m$ is defined in the same way, and $H^{k+m}$ is read as $H^{n-k}$ when $k+m=n-k$.",
+   "There is a graded Weil datum of dimension $4$ with a class $\\gamma\\in\\Hdg^2$ such that $\\cl_2(z)\\neq\\gamma$ for all $z\\in\\mathrm{CH}^2$."
+  ]
+ },
+ {
+  "id": "weil_dim4_not_forced",
+  "name": "Hodge.Interface.dim4_codim2_not_forced_by_interface",
+  "quotes": [
+   "A graded Weil datum of dimension $n\\in\\mathbb{N}$ consists of $\\mathbb{Q}$-vector spaces $\\mathrm{CH}^k$ and $H^k$ ($k\\in\\mathbb{N}$, all in Lean's lowest universe, each $H^k$ finite-dimensional), subspaces $\\Hdg^k\\subseteq H^k$, linear maps $\\cl_k\\colon\\mathrm{CH}^k\\to H^k$ with values in $\\Hdg^k$, linear maps $L_k\\colon H^k\\to H^{k+1}$ and $L'_k\\colon\\mathrm{CH}^k\\to\\mathrm{CH}^{k+1}$ with $\\cl_{k+1}\\circ L'_k=L_k\\circ\\cl_k$ and $L_k(\\Hdg^k)\\subseteq\\Hdg^{k+1}$, such that $H^k$ and $\\mathrm{CH}^k$ have at most one element for $k>n$, together with a class $[X]\\in\\mathrm{CH}^0$ with $\\cl_0[X]\\neq0$, a class $h\\in\\mathrm{CH}^1$, a linear isomorphism $H^n\\cong\\mathbb{Q}$ and, for $k\\le n$, an injective linear map $H^k\\to\\mathrm{Hom}(H^{n-k},\\mathbb{Q})$, satisfying four assumed conditions: (HL) for $2k\\le n$ the iterate $L^{n-2k}\\colon H^k\\to H^{n-k}$ is a linear isomorphism; (IL) for $k\\le1$ and $2k\\le n$ every class of $\\Hdg^{n-k}$ is $L^{n-2k}(\\alpha)$ for some $\\alpha\\in\\Hdg^k$; (D0) every class of $\\Hdg^0$ is $\\cl_0(z)$ for some $z$; (D1) every class of $\\Hdg^1$ is $\\cl_1(z)$ for some $z$. Here $L^m\\colon H^k\\to H^{k+m}$ is the $m$-fold composite $L_{k+m-1}\\circ\\cdots\\circ L_k$ ($L^0$ is the identity), $L'^m$ is defined in the same way, and $H^{k+m}$ is read as $H^{n-k}$ when $k+m=n-k$.",
+   "It is not the case that in every graded Weil datum of dimension $4$ every class $\\gamma\\in\\Hdg^2$ equals $\\cl_2(z)$ for some $z$."
+  ]
+ },
+ {
+  "id": "weil_sharp_threshold",
+  "name": "Hodge.Interface.weil_axioms_sharp_threshold",
+  "quotes": [
+   "A graded Weil datum of dimension $n\\in\\mathbb{N}$ consists of $\\mathbb{Q}$-vector spaces $\\mathrm{CH}^k$ and $H^k$ ($k\\in\\mathbb{N}$, all in Lean's lowest universe, each $H^k$ finite-dimensional), subspaces $\\Hdg^k\\subseteq H^k$, linear maps $\\cl_k\\colon\\mathrm{CH}^k\\to H^k$ with values in $\\Hdg^k$, linear maps $L_k\\colon H^k\\to H^{k+1}$ and $L'_k\\colon\\mathrm{CH}^k\\to\\mathrm{CH}^{k+1}$ with $\\cl_{k+1}\\circ L'_k=L_k\\circ\\cl_k$ and $L_k(\\Hdg^k)\\subseteq\\Hdg^{k+1}$, such that $H^k$ and $\\mathrm{CH}^k$ have at most one element for $k>n$, together with a class $[X]\\in\\mathrm{CH}^0$ with $\\cl_0[X]\\neq0$, a class $h\\in\\mathrm{CH}^1$, a linear isomorphism $H^n\\cong\\mathbb{Q}$ and, for $k\\le n$, an injective linear map $H^k\\to\\mathrm{Hom}(H^{n-k},\\mathbb{Q})$, satisfying four assumed conditions: (HL) for $2k\\le n$ the iterate $L^{n-2k}\\colon H^k\\to H^{n-k}$ is a linear isomorphism; (IL) for $k\\le1$ and $2k\\le n$ every class of $\\Hdg^{n-k}$ is $L^{n-2k}(\\alpha)$ for some $\\alpha\\in\\Hdg^k$; (D0) every class of $\\Hdg^0$ is $\\cl_0(z)$ for some $z$; (D1) every class of $\\Hdg^1$ is $\\cl_1(z)$ for some $z$. Here $L^m\\colon H^k\\to H^{k+m}$ is the $m$-fold composite $L_{k+m-1}\\circ\\cdots\\circ L_k$ ($L^0$ is the identity), $L'^m$ is defined in the same way, and $H^{k+m}$ is read as $H^{n-k}$ when $k+m=n-k$.",
+   "The following three statements hold together: if a graded Weil datum of dimension $n$ has a degree $k\\le n$ and a class $\\gamma\\in\\Hdg^k$ with $\\cl_k(z)\\neq\\gamma$ for all $z$, then $4\\le n$, $2\\le k$ and $k+2\\le n$; for no $m\\le3$ is there a graded Weil datum of dimension $m$ with a degree $k\\le m$ and a class $\\gamma\\in\\Hdg^k$ with $\\cl_k(z)\\neq\\gamma$ for all $z$; and there is a graded Weil datum of dimension $4$ with a class $\\gamma\\in\\Hdg^2$ such that $\\cl_2(z)\\neq\\gamma$ for all $z$."
+  ]
+ },
+ {
+  "id": "weil_zero_alg",
+  "name": "Hodge.Interface.zero_is_algebraic",
+  "quotes": [
+   "A graded Weil datum of dimension $n\\in\\mathbb{N}$ consists of $\\mathbb{Q}$-vector spaces $\\mathrm{CH}^k$ and $H^k$ ($k\\in\\mathbb{N}$, all in Lean's lowest universe, each $H^k$ finite-dimensional), subspaces $\\Hdg^k\\subseteq H^k$, linear maps $\\cl_k\\colon\\mathrm{CH}^k\\to H^k$ with values in $\\Hdg^k$, linear maps $L_k\\colon H^k\\to H^{k+1}$ and $L'_k\\colon\\mathrm{CH}^k\\to\\mathrm{CH}^{k+1}$ with $\\cl_{k+1}\\circ L'_k=L_k\\circ\\cl_k$ and $L_k(\\Hdg^k)\\subseteq\\Hdg^{k+1}$, such that $H^k$ and $\\mathrm{CH}^k$ have at most one element for $k>n$, together with a class $[X]\\in\\mathrm{CH}^0$ with $\\cl_0[X]\\neq0$, a class $h\\in\\mathrm{CH}^1$, a linear isomorphism $H^n\\cong\\mathbb{Q}$ and, for $k\\le n$, an injective linear map $H^k\\to\\mathrm{Hom}(H^{n-k},\\mathbb{Q})$, satisfying four assumed conditions: (HL) for $2k\\le n$ the iterate $L^{n-2k}\\colon H^k\\to H^{n-k}$ is a linear isomorphism; (IL) for $k\\le1$ and $2k\\le n$ every class of $\\Hdg^{n-k}$ is $L^{n-2k}(\\alpha)$ for some $\\alpha\\in\\Hdg^k$; (D0) every class of $\\Hdg^0$ is $\\cl_0(z)$ for some $z$; (D1) every class of $\\Hdg^1$ is $\\cl_1(z)$ for some $z$. Here $L^m\\colon H^k\\to H^{k+m}$ is the $m$-fold composite $L_{k+m-1}\\circ\\cdots\\circ L_k$ ($L^0$ is the identity), $L'^m$ is defined in the same way, and $H^{k+m}$ is read as $H^{n-k}$ when $k+m=n-k$.",
+   "In every graded Weil datum, for every $k$ there is $z\\in\\mathrm{CH}^k$ with $\\cl_k(z)=0$."
+  ]
+ },
+ {
+  "id": "weil_hyperplane_alg",
+  "name": "Hodge.Interface.hyperplane_power_is_algebraic",
+  "quotes": [
+   "A graded Weil datum of dimension $n\\in\\mathbb{N}$ consists of $\\mathbb{Q}$-vector spaces $\\mathrm{CH}^k$ and $H^k$ ($k\\in\\mathbb{N}$, all in Lean's lowest universe, each $H^k$ finite-dimensional), subspaces $\\Hdg^k\\subseteq H^k$, linear maps $\\cl_k\\colon\\mathrm{CH}^k\\to H^k$ with values in $\\Hdg^k$, linear maps $L_k\\colon H^k\\to H^{k+1}$ and $L'_k\\colon\\mathrm{CH}^k\\to\\mathrm{CH}^{k+1}$ with $\\cl_{k+1}\\circ L'_k=L_k\\circ\\cl_k$ and $L_k(\\Hdg^k)\\subseteq\\Hdg^{k+1}$, such that $H^k$ and $\\mathrm{CH}^k$ have at most one element for $k>n$, together with a class $[X]\\in\\mathrm{CH}^0$ with $\\cl_0[X]\\neq0$, a class $h\\in\\mathrm{CH}^1$, a linear isomorphism $H^n\\cong\\mathbb{Q}$ and, for $k\\le n$, an injective linear map $H^k\\to\\mathrm{Hom}(H^{n-k},\\mathbb{Q})$, satisfying four assumed conditions: (HL) for $2k\\le n$ the iterate $L^{n-2k}\\colon H^k\\to H^{n-k}$ is a linear isomorphism; (IL) for $k\\le1$ and $2k\\le n$ every class of $\\Hdg^{n-k}$ is $L^{n-2k}(\\alpha)$ for some $\\alpha\\in\\Hdg^k$; (D0) every class of $\\Hdg^0$ is $\\cl_0(z)$ for some $z$; (D1) every class of $\\Hdg^1$ is $\\cl_1(z)$ for some $z$. Here $L^m\\colon H^k\\to H^{k+m}$ is the $m$-fold composite $L_{k+m-1}\\circ\\cdots\\circ L_k$ ($L^0$ is the identity), $L'^m$ is defined in the same way, and $H^{k+m}$ is read as $H^{n-k}$ when $k+m=n-k$.",
+   "In every graded Weil datum, for every $k$ there is $z\\in\\mathrm{CH}^k$ with $\\cl_k(z)=L^k(\\cl_0[X])$, where $L^k(\\cl_0[X])\\in H^{0+k}$ is read in $H^k$."
+  ]
  }
 ]

@@ -54,5 +54,30 @@ def ClayDisproofStatement : Prop :=
 
 -- Status (prose, not a theorem): the dictionary above is the statement; nothing is proved here.
 
+/-!
+## Sharp Threshold Boundary: Graded Weil Interface vs. Algebraic Geometry
+
+(Documentation only. This legacy file is not built by lake and is not covered by the kernel
+certificate; its `opaque` names are placeholders. The theorems cited here live in the built module
+`Hodge/WeilInterface.lean`.)
+
+The graded interface `Hodge.Interface.GradedCycleData` has five field groups: the fundamental
+class (`fundClass`, `cl_fund_ne_zero`); the hyperplane class and Lefschetz maps (`hyperplane`,
+`L_H`, `L_CH`, `cl_comm_L`); Poincaré duality (`trace`, `poincare`, `poincare_nondeg`); hard
+Lefschetz and its inverse in low degree (`hard_lefschetz`, `lefschetz_inv_le_one`, assumed); and
+degree 0 / Lefschetz (1,1) (`hodge_deg0`, `lefschetz_1_1`, assumed).
+
+* Eliminated regime: `dim ≤ 3`, or `k ≤ 1`, or `k ≥ dim - 1`
+  (`Hodge.Interface.low_dim_disproof_isEmpty`, `Hodge.Interface.min_counterexample_bounds`). There a
+  Hodge class is forced to be algebraic only within the interface, given its assumed fields.
+* Minimal surviving threshold: `dim = 4`, `k = 2`
+  (`Hodge.Interface.fourfold_codim2_inhabited_under_weil_axioms`, a non-geometric model, not a
+  variety and not a Hodge counterexample).
+* Geometric gap: the interface is only the linear-algebraic shadow. Real `CH^k(X)` (cycles modulo
+  rational equivalence), singular `H^{2k}(X(ℂ), ℚ)` and the geometric cycle class map are omitted.
+  Closing the gap needs a `GradedCycleData` instantiated from actual algebraic geometry, which is
+  not provided. The rational Hodge conjecture remains open.
+-/
+
 end GeometricDictionary
 end Hodge

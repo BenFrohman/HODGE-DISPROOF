@@ -40,6 +40,7 @@ It is **not** a Clay close. The rational Hodge conjecture remains **open**.
 | `Hodge/ClayStructure.lean` | typeclass gate; no gadget instance |
 | `Hodge/ClaySpec.lean` | `ClayDisproofTerm`: inhabited by labelled rational data (`clayDisproofTerm_interface_inhabited`), so it is not uninhabited; that inhabitant is not a counterexample, and no term with the geometric cycle-class map of a variety is supplied |
 | `Hodge/ClayBlueprint.lean` | Clay Σ-sentence over the explicit structure `BlueprintData` (its fields are hypotheses, not axioms); no miss axiom |
+| `Hodge/WeilInterface.lean` | graded Weil interface `GradedCycleData` (four assumed fields: hypotheses, not proofs), `GradedClayDisproofTerm`, `weil_axioms_sharp_threshold`: empty for `dim ≤ 3`, inhabited at `dim = 4`, `k = 2` by the non-geometric model `fakeFourfold` / `fakeCycleData` (not a variety, not a Hodge counterexample); see `docs/WEIL_INTERFACE.md` |
 
 ## No `True` statements
 
@@ -57,14 +58,44 @@ Open status (prose, not theorems): no geometric term of any counterexample targe
 
 ## Docs
 
-`docs/CLAY_BLUEPRINT.md`, `docs/CLAY_DISPROOF_SPEC.md`, `docs/CLAY_STRUCTURE.md`, `docs/CLAY_TAG.md`, `docs/GEOMETRIC_REPLACEMENT.md`, `docs/KERNEL_CHECK.md`, `docs/RELEASE.md`, `papers/PREPRINT.md`.
+`docs/CLAY_BLUEPRINT.md`, `docs/CLAY_DISPROOF_SPEC.md`, `docs/CLAY_STRUCTURE.md`, `docs/CLAY_TAG.md`, `docs/GEOMETRIC_REPLACEMENT.md`, `docs/KERNEL_CHECK.md`, `docs/RELEASE.md`, `docs/WEIL_INTERFACE.md`, `papers/PREPRINT.md`.
 
 ## Firewall
 
 - missing instance ≠ Hodge is false
 - `zeroCycle` ≠ a counterexample
 - a typeclass or axiom naming `cl_X` ≠ a disproof
+- an unconstrained `CycleClassData` inhabitant (`CH := PUnit`, `cl := 0`) ≠ a counterexample
+- sharp boundary of the graded Weil interface (`Hodge.Interface.weil_axioms_sharp_threshold`): relative to the assumed fields of `GradedCycleData` (degree 0, Lefschetz (1,1), Poincaré duality, hard Lefschetz, inverse Lefschetz in degrees ≤ 1; hypotheses, not proofs) there is no `GradedClayDisproofTerm` with `dim ≤ 3`, and every one has `4 ≤ dim` and `2 ≤ k ≤ dim − 2`; a class is forced algebraic there only within the interface, given its assumed fields. At `dim = 4`, `k = 2` the interface is inhabited by `fakeFourfold`, a kernel-checked **non-geometric** model (an abstract graded ℚ-vector space with Betti numbers 1, 1, 2, 1, 1 and a missed class in degree 2). This is an independence boundary for these interface axioms only: it neither proves nor refutes the Hodge conjecture, it is not a geometric counterexample, and it is not an inhabitant of the original `ClayDisproofTerm`
 - Clay status for rational Hodge remains **open**
+
+## Graded Weil interface (sharp threshold)
+
+`Hodge/WeilInterface.lean` proves, about the `GradedCycleData` interface only:
+
+- These are theorems about the `GradedCycleData` interface only.
+- `hodge_deg0`, `lefschetz_1_1`, `lefschetz_inv_le_one` and `hard_lefschetz` are assumed structure fields. They are hypotheses, not proofs.
+- The interface narrows any counterexample to `dim ≥ 4` and `2 ≤ k ≤ dim − 2` (`min_counterexample_bounds`, `low_dim_disproof_isEmpty`, `hodge_true_in_dim_le_three`; the last is relative to the interface's assumed fields).
+- Under these interface axioms the boundary is exactly dimension 4: the non-geometric model `fakeFourfold` (an abstract graded vector space, not a variety, not a Hodge counterexample) inhabits `dim = 4`, `k = 2` (`fourfold_codim2_inhabited_under_weil_axioms`, `weil_axioms_sharp_threshold`).
+- The original `ClayDisproofTerm` and the general Hodge conjecture stay open. Nothing here proves or disproves Hodge.
+
+The ten lock entries for these theorems are **PENDING AUTHOR APPROVAL**. Details, the geometric dictionary and the design remarks: `docs/WEIL_INTERFACE.md`.
+
+### Next layers (FUTURE WORK, not implemented)
+
+Nothing below is implemented. Each tier would replace assumed fields of `GradedCycleData` with real objects and would rule out `fakeFourfold`:
+
+1. singular cohomology, cup product and Poincaré duality of the carrier (pinned Mathlib has only the singular chain complex and `singularHomologyFunctor` in `Mathlib/AlgebraicTopology/SingularHomology/Basic.lean`; no singular cohomology, cup product, homotopy invariance or Mayer–Vietoris for it);
+2. Dolbeault cohomology, Kähler/Fubini–Study metrics and the Hodge decomposition;
+3. `Pic`, `c_1` via the exponential sequence, Weil = Cartier divisors, Lefschetz (1,1);
+4. Chow groups as cycles modulo rational equivalence, `ord_V` via DVRs;
+5. the geometric cycle class map: fundamental classes, ℙ¹-invariance, Hodge type.
+
+Also needed: a ring structure, Künneth and the diagonal class with Bloch–Srinivas for `CH_0 = ℚ`, functoriality, blowups, Hodge–Riemann bilinear relations and polarization. Milestones: M1 `H2k :=` singular cohomology of the carrier; M2 a `GradedCycleData` instance for ℙⁿ(ℂ); M3 curves and surfaces. Caveat: a ℙⁿ instance whose `CH` and `H2k` are just ℚ with the right ranks is only a model with ℙⁿ's numbers, not genuine geometry, unless it is built on real singular cohomology (M1).
+
+### What Mathlib lacks
+
+Mathlib (pinned `v4.22.0`) has no Chow groups, no geometric cycle class map, no Dolbeault cohomology and no Hodge decomposition. Even with all of those, the general statement is the open problem itself.
 
 ---
 ## Archival DOI & Cryptographic Provenance
