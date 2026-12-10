@@ -62,7 +62,7 @@ def ParityDisproofStatement : Prop :=
 theorem verified_parity_gadget : ParityDisproofStatement :=
   ⟨X_hypersurface, γ_odd, fun _ h => false_of_bad_cl_on_X h⟩
 
-theorem not_Clay : True := trivial
+-- Status (prose, not a theorem): the parity gadget is not a Clay counterexample.
 
 end EvenOddGadget
 end Hodge

@@ -44,7 +44,7 @@ def ClayHodgeOn [S : ClayStructure X k] : Prop :=
 def ClayDisproofOn [S : ClayStructure X k] (γ : S.H2k) : Prop :=
   S.isHodge γ ∧ ∀ z : S.CH, S.cl z = γ → False
 
-/-- Packed term. Requires a `ClayStructure` instance. Uninhabited. -/
+/-- Packed term. Requires a `ClayStructure` instance. No inhabitant supplied. -/
 structure ClayDisproofTermOn where
   X : GeometricDictionary.Variety
   k : Nat
@@ -52,10 +52,7 @@ structure ClayDisproofTermOn where
   γ : S.H2k
   miss : ClayDisproofOn (S := S) γ
 
-/-- `zeroCycle` is a `Datum`, not a `ClayStructure`. -/
-theorem zeroCycle_has_no_ClayStructure : True := trivial
-
-/-- No instance of `ClayStructure` is declared in this repository. -/
-theorem ClayStructure_has_no_instance : True := trivial
+-- Status (prose, not theorems): `zeroCycle` is a `Datum`, not a `ClayStructure`, and no instance
+-- of `ClayStructure` is declared in this repository.
 
 end Hodge

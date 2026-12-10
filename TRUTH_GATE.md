@@ -41,9 +41,16 @@ pass: a mismatch stays red and is reported.
 ### What is deliberately not locked
 
 The paper lists, under "The remaining declarations in the package", the declarations it does not state as
-theorems: 28 bookkeeping markers whose statement is `True`; one vacuous `... ∨ True`; the three conditional
-lemmas `no_disproof_*` whose statements mention the interface structures themselves; index arithmetic; and
-string-label and tag bookkeeping. `scripts/check_paper.py` checks that this list is complete and that the
+theorems: the three conditional lemmas `no_disproof_*` whose statements mention the interface structures
+themselves; index arithmetic; and string-label and tag bookkeeping. Earlier editions of the paper also listed,
+in that passage, 28 bookkeeping markers whose statement was `True` and one vacuous `... ∨ True` statement.
+Those were removed: 10 of the 29 are now real proved statements with their own lock entries in Section 3
+(two of them, `low_dimension_is_not_a_counterexample_host` and `miss_blocked_if_corollary`, are conditional
+on named hypotheses that are not proved here), and the other 19, which recorded open or unfilled states,
+are stated as prose. CI rejects any `True` statement or `True` disjunct: `scripts/check_no_true.py` (run by
+this gate and by the kernel-certificate workflow) checks every tracked Lean file, and the kernel-level audit
+in `certificates/tools/gen_audit.py` checks the elaborated statement of every built theorem. No skip lists.
+`scripts/check_paper.py` checks that this list is complete and that the
 counts in the paper are the counts in the Lean sources. A theorem that the paper adds to Section 3 gets its
 lock entry in the same pull request, or the gate fails.
 
@@ -59,6 +66,8 @@ lock entry in the same pull request, or the gate fails.
 * a failing `scripts/check_paper.py` (a `\lean{...}` name that is not a declaration, a wrong count, a stale
   file table, a reference to `Main.lean` or `EVIDENCE_LEDGER.md`, a wrong `Fields123.field1_string` length);
 * `sorry`, `admit`, `native_decide` or an `axiom` declaration in any tracked Lean file (comments and strings ignored);
+* a theorem, lemma or example whose statement is `True` or has a `True` disjunct, or a `Prop`-valued definition
+  equal to `True`, in any tracked Lean file (`scripts/check_no_true.py`; comments and strings ignored);
   a failed `lake build`;
 * any public theorem whose `#print axioms` is not a subset of `propext`, `Classical.choice`, `Quot.sound`,
   or that has `sorryAx`.
@@ -67,10 +76,12 @@ There are no skip lists and no `|| true`.
 
 ## Approval status
 
-See the `approval` block of `truth-gate.lock.json`. It records the author's approval under his standing rule (quoted there, with the green kernel-certificate and truth-gate run ids). Before that it read `PENDING AUTHOR APPROVAL`; any new lock starts pending until the author's
-approval is recorded there. The kernel certifies only that the Lean development proves the locked,
-independently transcribed statements; whether a transcription is the right reading of the English is the
-author's call.
+See the `approval` block of `truth-gate.lock.json`. The lock was regenerated when the 28 `True` markers and the
+`P ∨ True` statement were removed and ten real statements were locked, so it reads `PENDING AUTHOR APPROVAL`
+until the author signs off on the transcriptions. The approval recorded for the previous lock (11 entries, under
+the author's standing rule) is kept, unchanged, in its `priorApproval` block; it does not cover the new lock.
+The kernel certifies only that the Lean development proves the locked, independently transcribed statements;
+whether a transcription is the right reading of the English is the author's call.
 
 ## Running the gate locally
 

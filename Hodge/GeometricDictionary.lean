@@ -51,7 +51,7 @@ def ClayDisproofStatement : Prop :=
   ∃ (X : Variety) (k : Nat) (γ : Betti X k),
     isHodgeClass X k γ ∧ ∀ z : Chow X k, cl X k z = γ → False
 
-theorem dictionary_is_the_statement : True := trivial
+-- Status (prose, not a theorem): the dictionary above is the statement; nothing is proved here.
 
 end GeometricDictionary
 end Hodge

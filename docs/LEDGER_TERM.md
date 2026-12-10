@@ -135,5 +135,5 @@ or by grinding False.
 ```
 term_CE : CE     -- type on the ledger
 term_CE          -- inhabitant: none
-theorem no_ClayDisproofTerm_supplied : True := trivial
+(the former `True` marker `no_ClayDisproofTerm_supplied` was removed; see "No `True` statements" in the README)
 ```

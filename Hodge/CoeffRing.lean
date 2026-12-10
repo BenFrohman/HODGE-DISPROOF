@@ -43,11 +43,8 @@ theorem gram_det_numeral : (6 : ℕ) * 21 * 21 - 21 - 21 = 2604 := by decide
 
 theorem visibleAlgebraicRankFloor_eq : visibleAlgebraicRankFloor = 3 := rfl
 
-/-- The rational cokernel dimension on `V(F)`.
-    Not assigned a numeral. Not `ℤ`. -/
-def ZCokernelUncomputed : Prop := True
-
-theorem ZCokernel_uncomputed : ZCokernelUncomputed := trivial
+-- Status (prose, not a definition or theorem): the rational cokernel dimension on `V(F)` is
+-- uncomputed; it is not assigned a numeral and it is not `ℤ`.
 
 end Geometric
 end Hodge

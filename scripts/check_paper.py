@@ -177,20 +177,25 @@ rem = re.search(r"The remaining declarations in the package(.*?)\\section\{", te
 check("paper has the remaining-declarations passage", rem is not None)
 rem_text = rem.group(1) if rem else ""
 rem_refs = set(lean_refs(rem_text))
-claimed_true = re.search(r"There are (\d+) theorems whose statement is the proposition \\texttt\{True\}", rem_text)
-check("paper count of True-statement theorems matches the sources (%d)" % len(is_true),
-      claimed_true is not None and int(claimed_true.group(1)) == len(is_true))
+check("no theorem of a built module has the statement True (%s)" % (", ".join(is_true) or "none"), not is_true)
+check("no theorem of a built module has a True disjunct (%s)"
+      % (", ".join(n for n, st in all_thms if re.search(r"∨\s*True\b|\bTrue\s*∨", st)) or "none"),
+      not any(re.search(r"∨\s*True\b|\bTrue\s*∨", st) for n, st in all_thms))
+check("paper states that no theorem has the statement True or a True disjunct",
+      "No theorem of the package has the statement \\texttt{True} or a \\texttt{True} disjunct" in rem_text)
 total = re.search(r"The (\d+) modules that lake builds contain (\d+) hand-written theorem declarations", tex)
 check("paper counts match: %d built modules, %d theorem declarations" % (len(mods), len(all_thms)),
       total is not None and int(total.group(1)) == len(mods) and int(total.group(2)) == len(all_thms))
+split = re.search(r"Of these (\d+), (\d+) are the locked theorems of Section~\\ref\{sec:lean\} and (\d+) are unlocked", tex)
+check("paper split matches: %d locked, %d unlocked" % (len(locked_set), len(all_thms) - len(locked_set)),
+      split is not None and int(split.group(1)) == len(all_thms) and int(split.group(2)) == len(locked_set)
+      and int(split.group(3)) == len(all_thms) - len(locked_set))
 true_set = set(is_true)
 if "--print-markers" in sys.argv:
     print("True-statement markers (non-results) in the %d built modules: %d" % (len(mods), len(is_true)))
     for n in sorted(is_true):
         print("  " + n)
     sys.exit(0)
-check("every True-statement theorem is named in the paper (and none other)",
-      all(n.split(".")[-1] in rem_text or n in rem_text for n in true_set))
 others = {n for n, s in all_thms} - true_set - locked_set
 named = {n for n in others if n in rem_refs}
 check("every non-locked, non-True theorem is named in the remaining-declarations passage (unnamed: %s)"
@@ -199,16 +204,7 @@ check("modules built by lake: %d; modules in Hodge/: %d (as stated in the paper)
       ("%d modules in \\texttt{Hodge/}" % len(table_files())) in tex
       and ("%d of them are built by lake" % len(mods)) in tex)
 
-# ---- True markers are non-results; title, DOI and licence consistency ------------------------------------------
-mk = re.search(r"\\item \\textbf\{Markers \(non-results\)\.\}.*?(?=\n\s*\\item )", tex, re.S)
-check("paper has the Markers (non-results) item", mk is not None)
-outside = tex.replace(mk.group(0), "") if mk else tex
-check("no True marker is cited anywhere outside the non-results item (%s)"
-      % (", ".join(sorted(n for n in true_set if n in outside)) or "none"),
-      not any(n in outside for n in true_set))
-check("no locked theorem is a True marker", not (locked_set & true_set))
-check("paper says the markers are not counted as results and not cited as evidence",
-      mk is not None and "does not count them as results" in mk.group(0) and "does not cite them as evidence" in mk.group(0))
+# ---- title, DOI and licence consistency ---------------------------------------------------------------------
 title_tex = re.search(r"\\title\{(.*?)\}\}", tex, re.S).group(1)
 check("title states no module count (the counts are in the text)", not re.search(r"\d+\s*-?\s*Module", title_tex)
       and not re.search(r"\d+-Module", tex.split("\\begin{document}")[0]))
@@ -223,8 +219,8 @@ cff = (ROOT / "CITATION.cff").read_text(encoding="utf-8")
 check("CITATION.cff and .zenodo.json titles state no module count",
       "-Module" not in cff.split("authors:")[0] and "-Module" not in (ROOT / ".zenodo.json").read_text(encoding="utf-8"))
 readme = (ROOT / "README.md").read_text(encoding="utf-8")
-check("README lists every True marker as a non-result (and no other theorem)",
-      all(("`%s`" % n) in readme for n in true_set) and "Non-results" in readme)
+check("README states that no theorem has the statement True and names the check",
+      "No theorem has the statement `True`" in readme and "scripts/check_no_true.py" in readme)
 check("README lists CC BY 4.0 for the paper and Apache-2.0 for the code", "CC BY 4.0" in readme and "Apache-2.0" in readme)
 check("README does not call ClayBlueprint axiomatic (it is an explicit structure, not axioms)",
       "axiomatic" not in readme.lower())

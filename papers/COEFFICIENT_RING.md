@@ -42,8 +42,6 @@ So `ρ ≥ 3` and `dim im(cl) ≥ 3`. The difference `Z` is uncomputed.
 
 ## Status
 
-```
-theorem no_ClayDisproofTerm_supplied : True := trivial
-```
+(The former `True` marker `no_ClayDisproofTerm_supplied` was removed; see "No `True` statements" in the README.)
 
 Clay remains open.

@@ -44,7 +44,7 @@ structure IterationData (A : Analytic.AnalyticData) where
   /-- Primitive sum indexed by Fin (m/2 + 1). Named, not constructed. -/
   lefschetz_primitive_decomposition_fin : A.ComplexManifold → Nat → Prop
 
-theorem iteration_is_not_a_miss : True := trivial
+-- Open status (prose, not a theorem): the index identities above construct no miss term.
 
 end LefschetzIteration
 end Hodge

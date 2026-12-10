@@ -37,13 +37,14 @@ def ClayFourfold : Prop :=
   ∀ (X : B.ComplexProjectiveVariety) (hX : B.IsSmooth X),
     HodgeFourfoldPrimitive B X hX
 
-/-- Negation: one primitive (2,2) miss. Uninhabited. -/
+/-- Negation: one primitive (2,2) miss. No inhabitant supplied. -/
 def ClayFourfoldNegation : Prop :=
   ∃ (X : B.ComplexProjectiveVariety) (_hX : B.IsSmooth X) (γ : B.RationalCohomology X 2),
     PrimitiveHodgeClass B X 2 γ ∧
       ∀ z : B.RationalChowGroup X 2, B.geometric_cl X 2 z = γ → False
 
-theorem ClayFourfoldNegation_unfilled : True := trivial
+-- Open status (prose, not a theorem): no term of `ClayFourfoldNegation` is supplied.
+-- Supplying one, or refuting it for every blueprint of actual varieties, is the OPEN problem.
 
 end Fourfold
 end Hodge

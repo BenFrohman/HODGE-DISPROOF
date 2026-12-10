@@ -33,8 +33,7 @@ def hostPolynomialName : String := "F"
 
 theorem hostPolynomialName_is_F : hostPolynomialName = "F" := rfl
 
-/-- Status line. -/
-theorem lexicon_records_open_state : True := trivial
+-- Status line (prose, not a theorem): the rational Hodge conjecture is OPEN.
 
 end Lexicon
 end Hodge

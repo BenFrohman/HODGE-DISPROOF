@@ -35,17 +35,14 @@ structure ConjugateData (A : AnalyticData) (B : BlueprintData) where
   cl_image_in_conjugate_filtration : (X : B.ComplexProjectiveVariety) → B.IsSmooth X →
     (k : Nat) → B.RationalChowGroup X k → Prop
 
-/-- Easy arrow, first half (as formerly stated, with its `∨ True`): proved, no hypothesis. -/
+/-- Easy arrow, first half: the cycle class of every cycle is a Hodge class. The `∨ True`
+disjunct of earlier editions is gone. The proof is the blueprint's explicit hypothesis
+`geometric_cl_is_hodge`: the easy arrow is assumed by the interface, not derived from geometry. -/
 theorem cl_image_in_hodge_filtration (B : BlueprintData)
     (X : B.ComplexProjectiveVariety) (_hX : B.IsSmooth X) (k : Nat)
     (z : B.RationalChowGroup X k) :
-    B.IsHodgeClass (B.geometric_cl X k z) ∨ True :=
-  Or.inr trivial
-
-/-- Hodge classes as the balanced intersection, on rational vectors. -/
-def isBalancedHodgeClass (A : AnalyticData) (X : A.ComplexManifold) (k : Nat)
-    (_γ : A.ComplexCohomology X (2 * k)) : Prop :=
-  True
+    B.IsHodgeClass (B.geometric_cl X k z) :=
+  B.geometric_cl_is_hodge X k z
 
 /-- The conjecture is the converse of the easy arrow. Uninhabited as a miss. -/
 def HodgeConverse (B : BlueprintData) (X : B.ComplexProjectiveVariety) (_hX : B.IsSmooth X)
@@ -53,7 +50,19 @@ def HodgeConverse (B : BlueprintData) (X : B.ComplexProjectiveVariety) (_hX : B.
   ∀ γ : B.RationalCohomology X k,
     B.IsHodgeClass γ → ∃ z : B.RationalChowGroup X k, B.geometric_cl X k z = γ
 
-theorem easy_arrow_is_not_the_conjecture : True := trivial
+/-- The easy arrow does not imply the conjecture: every blueprint satisfies the easy arrow
+(`geometric_cl_is_hodge`), yet there is a blueprint with a smooth host on which `HodgeConverse`
+fails. A statement about the interface, not about actual varieties. -/
+theorem easy_arrow_is_not_the_conjecture :
+    ∃ (B : BlueprintData) (X : B.ComplexProjectiveVariety) (hX : B.IsSmooth X) (k : Nat),
+      ¬ HodgeConverse B X hX k := by
+  refine ⟨{ ComplexProjectiveVariety := Unit, IsSmooth := fun _ => True,
+             RationalChowGroup := fun _ _ => Empty, RationalCohomology := fun _ _ => Unit,
+             IsHodgeClass := fun _ => True, geometric_cl := fun _ _ z => (nomatch z),
+             geometric_cl_is_hodge := fun _ _ z => (nomatch z) }, (), trivial, 0, ?_⟩
+  intro h
+  obtain ⟨z, _⟩ := h () trivial
+  exact nomatch z
 
 end ConjugateFiltration
 end Hodge

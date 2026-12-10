@@ -120,8 +120,6 @@ no sorry, no axiom, no δ-reduction to 0 = 1.
 
 No such γ is named. No such function is written.
 
-```
-theorem no_ClayDisproofTerm_supplied : True := trivial
-```
+(The former `True` marker `no_ClayDisproofTerm_supplied` was removed; see "No `True` statements" in the README.)
 
 Clay tag: `clay-statement-open`.

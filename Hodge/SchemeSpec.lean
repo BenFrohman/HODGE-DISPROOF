@@ -60,11 +60,8 @@ theorem no_disproof_of_surjective
   obtain ⟨z, hz⟩ := h F γ
   exact hmiss z hz
 
--- Legacy metadata tautology: not a proof of a disproof or of uninhabitedness.
-theorem ClayFourfoldDisproofOnSchemes_unfilled : True := trivial
-
--- Legacy metadata tautology: not a proof of a disproof or of uninhabitedness.
-theorem no_miss_axiom : True := trivial
+-- Open status (prose, not theorems): no term of `ClayFourfoldDisproofOnSchemes` is supplied,
+-- and no miss axiom is declared (the CI scan rejects every `axiom` declaration).
 
 end SchemeSpec
 end Hodge

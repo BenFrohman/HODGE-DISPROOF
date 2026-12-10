@@ -5,6 +5,7 @@ Authors: Benjamin Stanley Frohman
 -/
 
 import Hodge.AnalyticInterface
+import Hodge.ClayBlueprint
 
 /-!
 # Hard Lefschetz and primitive decomposition
@@ -43,8 +44,25 @@ structure LefschetzData (A : AnalyticData) where
   /-- `H^m ≃ ⊕_r L^r P^{m-2r}`. -/
   lefschetz_primitive_decomposition : A.ComplexManifold → Nat → Prop
 
-/-- Hard Lefschetz plus Lefschetz (1,1) imply Hodge in dimension ≤ 3. -/
-theorem low_dimension_is_not_a_counterexample_host : True := trivial
+open ClayBlueprint in
+/-- Hodge in dimension `≤ 3`, conditional on three NAMED HYPOTHESES (not proved in Lean):
+* `degree_zero`: Hodge classes in `H^0` are algebraic;
+* `lefschetz_one_one`: Lefschetz (1,1), Hodge classes in `H^2` are algebraic;
+* `hard_lefschetz_high`: Hodge classes in `H^{2k}` with `k ≥ n - 1` are algebraic (`k = n - 1` by
+  hard Lefschetz and Lefschetz (1,1), `k = n` by point classes, `k > n` because `H^{2k} = 0`).
+These are classical theorems of complex geometry; Mathlib does not contain them. The Lean content is
+that for `n ≤ 3` every degree `k` is covered: `k ≤ 1` or `n ≤ k + 1`. -/
+theorem low_dimension_is_not_a_counterexample_host (B : BlueprintData)
+    (dim : B.ComplexProjectiveVariety → Nat)
+    (degree_zero : ∀ X (hX : B.IsSmooth X), ClayHodge B X hX 0)
+    (lefschetz_one_one : ∀ X (hX : B.IsSmooth X), ClayHodge B X hX 1)
+    (hard_lefschetz_high : ∀ X (hX : B.IsSmooth X) (k : Nat), dim X ≤ k + 1 → ClayHodge B X hX k) :
+    ∀ X (hX : B.IsSmooth X), dim X ≤ 3 → ∀ k, ClayHodge B X hX k := by
+  intro X hX hdim k
+  match k with
+  | 0 => exact degree_zero X hX
+  | 1 => exact lefschetz_one_one X hX
+  | k + 2 => exact hard_lefschetz_high X hX (k + 2) (by omega)
 
 end HardLefschetz
 end Hodge

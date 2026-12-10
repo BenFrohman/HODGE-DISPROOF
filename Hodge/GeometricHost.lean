@@ -54,7 +54,7 @@ def CycleClassData.HodgeConjecture
     {X : SmoothComplexProj} {k : ℕ} (C : CycleClassData X k) : Prop :=
   C.hdg ≤ LinearMap.range C.cl
 
-/-- Geometric disproof pair on one packaged host. Uninhabited here. -/
+/-- Geometric disproof pair on one packaged host. No inhabitant supplied here. -/
 def isGeometricDisproof
     {X : SmoothComplexProj} {k : ℕ} (C : CycleClassData X k) (γ : C.H2k) : Prop :=
   γ ∈ C.hdg ∧ ∀ z : C.CH, C.cl z = γ → False
@@ -84,8 +84,9 @@ def ClayDisproof : Prop :=
   ∃ (X : SmoothComplexProj) (k : ℕ) (C : CycleClassData X k) (γ : C.H2k),
     isGeometricDisproof C γ
 
-/-- No inhabitant is supplied. -/
-theorem ClayDisproof_is_a_hole : True := trivial
+-- Open status (prose, not a theorem): no inhabitant of `ClayDisproof` whose `CycleClassData`
+-- is the geometric cycle-class map of a variety is supplied. (Labelled rational data does
+-- inhabit the interface target: `InterfaceObstructions.abstractClayDisproof_interface_inhabited`.)
 
 end Geometric
 end Hodge

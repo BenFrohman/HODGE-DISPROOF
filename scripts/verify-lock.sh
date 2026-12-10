@@ -125,6 +125,10 @@ print('\n'.join(bad) if bad else 'ok: none found')
 sys.exit(1 if bad else 0)
 PY
 
+stage "scan: no theorem, lemma or example states True or has a True disjunct; no Prop defined as True"
+python3 scripts/check_no_true.py | tee truth-gate-report/no-true.txt
+[ "${PIPESTATUS[0]}" -eq 0 ] || reject vacuous-statement
+
 stage "lake build"
 lake build 2>&1 | tee truth-gate-report/lake-build.log
 [ "${PIPESTATUS[0]}" -eq 0 ] || reject lake-build-failed

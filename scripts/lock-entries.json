@@ -78,5 +78,75 @@
   "quotes": [
    "The Field-1 label string \\texttt{X = V(F) subset P\\textasciicircum 5} has 19 characters."
   ]
+ },
+ {
+  "id": "gadget",
+  "name": "Hodge.ClayBlueprint.gadget_does_not_unify",
+  "quotes": [
+   "There is an \\emph{interface} (a type of hosts with a smoothness predicate and, for every host $X$ and degree $k$, types $\\mathrm{CH}$ and $H$, a predicate \\emph{Hodge} on $H$ and a map $\\cl\\colon\\mathrm{CH}\\to H$ all of whose values are Hodge) in which no smooth host carries, in any degree, a Hodge class $\\gamma$ with $\\cl(z)\\neq\\gamma$ for all $z$."
+  ]
+ },
+ {
+  "id": "cl_easy_arrow",
+  "name": "Hodge.ConjugateFiltration.cl_image_in_hodge_filtration",
+  "quotes": [
+   "For every interface (as in the first statement of this list), every smooth host $X$, every degree $k$ and every $z$ in $\\mathrm{CH}$, the class $\\cl(z)$ is Hodge."
+  ]
+ },
+ {
+  "id": "easy_arrow_converse",
+  "name": "Hodge.ConjugateFiltration.easy_arrow_is_not_the_conjecture",
+  "quotes": [
+   "There are types $\\mathrm{CH}$ and $H$, a predicate \\emph{Hodge} on $H$ and a map $\\cl\\colon\\mathrm{CH}\\to H$ all of whose values are Hodge, such that not every Hodge class equals $\\cl(z)$ for some $z$."
+  ]
+ },
+ {
+  "id": "low_dim",
+  "name": "Hodge.HardLefschetz.low_dimension_is_not_a_counterexample_host",
+  "quotes": [
+   "Let hosts carry a smoothness predicate and a dimension $n(X)\\in\\mathbb{N}$, and let $P(X,k)$ be any property of a host and a degree. If $P(X,0)$ and $P(X,1)$ hold for every smooth $X$, and $P(X,k)$ holds for every smooth $X$ and every $k$ with $n(X)\\le k+1$, then $P(X,k)$ holds for every smooth $X$ with $n(X)\\le3$ and every $k$."
+  ]
+ },
+ {
+  "id": "l_iso_cl_zero",
+  "name": "Hodge.Integrated.L_iso_does_not_block_cl_zero",
+  "quotes": [
+   "There are families of types $H^m$ and $\\mathrm{CH}^k$ ($m,k\\in\\mathbb{N}$), maps $\\cl\\colon\\mathrm{CH}^k\\to H^{2k}$ and bijective maps $L\\colon H^m\\to H^{m+2}$, and classes $0_m\\in H^m$, such that $\\cl(z)=0_{2k}$ for all $k$ and $z$, and there is a class $\\gamma\\in H^4$ with $\\gamma\\neq0_4$ and $\\cl(z)\\neq\\gamma$ for all $z\\in\\mathrm{CH}^2$."
+  ]
+ },
+ {
+  "id": "no_uniform_miss_term",
+  "name": "Hodge.FourfoldMiss.no_constructor",
+  "quotes": [
+   "There are a type of fourfolds and, for every fourfold $X$, a type of classes and a type of surfaces, a surface-class map $[\\cdot]$, an addition of classes, a multiplication of classes by rationals $a$ (Lean's \\texttt{Std.Internal.Rat}) and a zero class, such that every class of every fourfold equals a finite combination $a_1[S_1]+(a_2[S_2]+(\\cdots+(a_r[S_r]+0)))$ of surface classes."
+  ]
+ },
+ {
+  "id": "filter_rat",
+  "name": "Hodge.FourfoldFilter.nontrivial_does_not_kill_Rat",
+  "quotes": [
+   "Over the rationals $Q$ (Lean's \\texttt{Std.Internal.Rat}) there are a predicate \\emph{Hodge} on $Q$ and a map $\\cl\\colon Q\\to Q$ such that two distinct elements of $Q$ are Hodge, $\\cl(z)=0$ for all $z$, and some Hodge class $\\gamma$ satisfies $\\cl(z)\\neq\\gamma$ for all $z$."
+  ]
+ },
+ {
+  "id": "x5_label",
+  "name": "Hodge.Geometric.X5_is_a_label",
+  "quotes": [
+   "There are $\\mathbb{Q}$-vector spaces $\\mathrm{CH}$ and $H$ in Lean's lowest universe, a linear map $\\cl\\colon\\mathrm{CH}\\to H$ and a subspace $\\Hdg\\subseteq H$ with $\\cl(z)\\in\\Hdg$ for all $z$ and $\\Hdg\\subseteq\\cl(\\mathrm{CH})$; and there are such data with $\\Hdg\\not\\subseteq\\cl(\\mathrm{CH})$."
+  ]
+ },
+ {
+  "id": "cor12_blocks_miss",
+  "name": "Hodge.LinZhangPoly.miss_blocked_if_corollary",
+  "quotes": [
+   "Let $\\iota$ map a family $F$ into the hosts of an interface (as in the first statement of this list). If, for every $x\\in F$ with $\\iota(x)$ smooth and every degree $k$, every Hodge class of $\\iota(x)$ equals $\\cl(z)$ for some $z$, then there is no $x\\in F$ with $\\iota(x)$ smooth that carries, in some degree, a Hodge class $\\gamma$ with $\\cl(z)\\neq\\gamma$ for all $z$."
+  ]
+ },
+ {
+  "id": "thom_sebastiani",
+  "name": "Hodge.ThomSebastiani.thom_sebastiani_tensor",
+  "quotes": [
+   "Let $R$ be a commutative ring, $f,g\\in R$, $A_1,B_1$ square matrices over $R$ (indexed by a finite type) with $A_1B_1=B_1A_1=f\\cdot1$, and $A_2,B_2$ square matrices with $A_2B_2=B_2A_2=g\\cdot1$. With $\\otimes$ the Kronecker product, the block matrices $D=\\begin{pmatrix}A_1\\otimes1&1\\otimes A_2\\\\-(1\\otimes B_2)&B_1\\otimes1\\end{pmatrix}$ and $E=\\begin{pmatrix}B_1\\otimes1&-(1\\otimes A_2)\\\\1\\otimes B_2&A_1\\otimes1\\end{pmatrix}$ satisfy $DE=(f+g)\\cdot1$ and $ED=(f+g)\\cdot1$."
+  ]
  }
 ]
