@@ -52,6 +52,13 @@
   ]
  },
  {
+  "id": "clay_term",
+  "name": "Hodge.InterfaceObstructions.clayDisproofTerm_interface_inhabited",
+  "quotes": [
+   "There are strings $s$ and $t$, natural numbers $n$ and $k$, $\\mathbb{Q}$-vector spaces $\\mathrm{CH}$ and $H$ in Lean's lowest universe, a linear map $\\cl\\colon\\mathrm{CH}\\to H$, a subspace $\\Hdg\\subseteq H$ with $\\cl(z)\\in\\Hdg$ for all $z$, and a class $\\gamma\\in\\Hdg$ with $\\cl(z)\\neq\\gamma$ for all $z$."
+  ]
+ },
+ {
   "id": "two_mul",
   "name": "Hodge.InterfaceObstructions.rational_two_mul_surjective",
   "quotes": [

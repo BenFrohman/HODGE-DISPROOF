@@ -205,7 +205,9 @@ check("modules built by lake: %d; modules in Hodge/: %d (as stated in the paper)
       and ("%d of them are built by lake" % len(mods)) in tex)
 
 # ---- title, DOI and licence consistency ---------------------------------------------------------------------
-title_tex = re.search(r"\\title\{(.*?)\}\}", tex, re.S).group(1)
+title_m = re.search(r"\\title\{(.*?)\}\}", tex, re.S) or re.search(r"^\\frohmantitle\{(.*?)\}\s*$", tex, re.M)
+check("paper has a title", title_m is not None)
+title_tex = title_m.group(1) if title_m else ""
 check("title states no module count (the counts are in the text)", not re.search(r"\d+\s*-?\s*Module", title_tex)
       and not re.search(r"\d+-Module", tex.split("\\begin{document}")[0]))
 CONCEPT = "10.5281/zenodo.23653000"
@@ -215,6 +217,8 @@ for fn in ["CITATION.cff", "README.md", "NOTICE", ".zenodo.json"]:
 check("paper, CITATION.cff, README and NOTICE use the concept DOI " + CONCEPT,
       all(CONCEPT in (ROOT / f).read_text(encoding="utf-8") for f in ["CITATION.cff", "README.md", "NOTICE"])
       and CONCEPT in tex and "23653001" not in tex)
+VERSION_DOI = "10.5281/zenodo.25010711"
+check("paper states the DOI of this version " + VERSION_DOI, VERSION_DOI in tex)
 cff = (ROOT / "CITATION.cff").read_text(encoding="utf-8")
 check("CITATION.cff and .zenodo.json titles state no module count",
       "-Module" not in cff.split("authors:")[0] and "-Module" not in (ROOT / ".zenodo.json").read_text(encoding="utf-8"))

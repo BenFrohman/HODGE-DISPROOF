@@ -42,7 +42,9 @@ Mathlib 4.22 does not construct:
 - the cycle-class map `CH^k(X)_Q → H^{2k}(X, Q)`.
 
 `Hodge/GeometricHost.lean` and `Hodge/ClaySpec.lean` record those names as
-an interface. `ClayDisproofTerm` has no constructor.
+an interface. `ClayDisproofTerm` is inhabited by labelled rational data
+(`Hodge.InterfaceObstructions.clayDisproofTerm_interface_inhabited`); that is
+interface insufficiency, not a counterexample.
 
 The gadget `zeroCycle` (`Z = V = N = Q`, `cl = 0`) stays quarantined as a
 linear-algebra sentinel. It is not the replacement.

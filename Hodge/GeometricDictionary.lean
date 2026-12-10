@@ -46,7 +46,8 @@ opaque isHodgeClass (X : Variety) (k : Nat) : Betti X k → Prop
 def ClayHodge (X : Variety) (k : Nat) : Prop :=
   ∀ γ : Betti X k, isHodgeClass X k γ → ∃ z : Chow X k, cl X k z = γ
 
-/-- Geometric Σ-sentence. Uninhabited here. -/
+/-- Geometric Σ-sentence. No inhabitant is supplied here. The dictionary's types and maps are
+`opaque`, and nothing in this file proves this statement or its negation. -/
 def ClayDisproofStatement : Prop :=
   ∃ (X : Variety) (k : Nat) (γ : Betti X k),
     isHodgeClass X k γ ∧ ∀ z : Chow X k, cl X k z = γ → False

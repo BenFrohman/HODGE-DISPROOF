@@ -21,9 +21,12 @@ class ClayStructure (X : Variety) (k : Nat) where
 
 Effects:
 
-- `zeroCycle` (`Z = V = N = Q`, `cl = 0`) cannot form an instance.
+- `zeroCycle` is a `Datum`, not a `ClayStructure`, and no instance of `ClayStructure` is declared.
 - A Clay disproof term must be `ClayDisproofTermOn`, which demands `[ClayStructure X k]`.
-- The kernel will not accept a mock module in that slot.
+- The fields of `ClayStructure` carry no laws tying them to `Variety`, so the class does not by itself
+  exclude mock data: a structure with `CH`, `H2k` chosen freely can be written. The class is a naming
+  convention, not a proof that mock data is rejected. (`Hodge/ClayStructure.lean` is a legacy module
+  that lake does not build.)
 
 What this does not do:
 

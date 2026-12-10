@@ -58,7 +58,10 @@ theorem cl_image_in_hodge_filtration {W : Type} [Zero W] (conj : W → W) (conj_
     rw [hpp] at h
     exact h
 
-/-- The conjecture is the converse of the easy arrow. Uninhabited as a miss. -/
+/-- The conjecture is the converse of the easy arrow, stated on one host of a blueprint. It is not
+proved here for any blueprint. `easy_arrow_is_not_the_conjecture` below shows that it fails on some
+blueprint, so a miss does exist at the interface level; that blueprint is not a variety, and this is
+not a counterexample to the Hodge conjecture. -/
 def HodgeConverse (B : BlueprintData) (X : B.ComplexProjectiveVariety) (_hX : B.IsSmooth X)
     (k : Nat) : Prop :=
   ∀ γ : B.RationalCohomology X k,

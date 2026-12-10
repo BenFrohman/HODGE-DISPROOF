@@ -5,7 +5,7 @@
   "semantics": "Hodge/Semantics.lean",
   "approval": {
     "status": "PENDING AUTHOR APPROVAL",
-    "note": "Every paper_claim transcription awaits the author's sign-off (TRUTH_GATE.md). This lock has nine entries (gadget, cl_easy_arrow, easy_arrow_converse, low_dim, l_iso_cl_zero, no_uniform_miss_term, filter_rat, x5_label, thom_sebastiani) that replace former True markers; cl_easy_arrow now locks the linear algebra F^k ∩ conj(F^k) = H^{k,k} in weight 2k instead of an assumed interface field, and cor12_blocks_miss (a restatement of a cited corollary) was removed. The paper is re-pinned. The kernel certifies only that the Lean development inhabits the locked, independently transcribed statements."
+    "note": "Every paper_claim transcription awaits the author's sign-off (TRUTH_GATE.md). This lock has nine entries (gadget, cl_easy_arrow, easy_arrow_converse, low_dim, l_iso_cl_zero, no_uniform_miss_term, filter_rat, x5_label, thom_sebastiani) that replace former True markers; cl_easy_arrow now locks the linear algebra F^k ∩ conj(F^k) = H^{k,k} in weight 2k instead of an assumed interface field, and cor12_blocks_miss (a restatement of a cited corollary) was removed. The paper is re-pinned. The kernel certifies only that the Lean development inhabits the locked, independently transcribed statements. Entry clay_term (ClayDisproofTerm is inhabited by labelled rational data; not a counterexample) was added afterwards and is also pending."
   },
   "standard_axioms": [
     "propext",
@@ -14,10 +14,10 @@
   ],
   "paper": {
     "path": "paper/HODGE_DISPROOF_Technical_Monograph_2026.tex",
-    "sha256": "4702ddf5c8b3a846b61d1fb0d22017a57fbe049bd18c50397d9dcc19f17ed83a",
+    "sha256": "c95344cd472674709a41977c23e69931fdc769c265c37fffbdbabfd87f83506a",
     "section": "Section 3 (What Is Lean-Checked), The formal theorem statements"
   },
-  "transcriptionRegionSha256": "9256f44c20f701b6db5b6b458e319c54a71391a72fd996cdb6ad60ee25495ad3",
+  "transcriptionRegionSha256": "4072798c7ca6a97be358f21886e93000b8bcb921895a4927fb2306bc2f49cec5",
   "entries": [
     {
       "id": "algebraic_le_hodge",
@@ -105,6 +105,18 @@
       "formalClaimSha256": "70eab3f761a2784f4ebf38b9ffee12dd75d1daa31892f7ff3f82cdfae50cb73d",
       "correspondenceSha256": "d9a6b3213876ccc9bbceb635c612d28d7c35280de99cd194d1387dbaa702a97a",
       "publicTheoremSha256": "8572ac02707a6eba66374635835d3b7a13628973db39b972b314e4157424125a"
+    },
+    {
+      "id": "clay_term",
+      "leanTheorem": "Hodge.InterfaceObstructions.clayDisproofTerm_interface_inhabited",
+      "publicTheorem": "Hodge.Semantics.clay_term_locked",
+      "quotes": [
+        "There are strings $s$ and $t$, natural numbers $n$ and $k$, $\\mathbb{Q}$-vector spaces $\\mathrm{CH}$ and $H$ in Lean's lowest universe, a linear map $\\cl\\colon\\mathrm{CH}\\to H$, a subspace $\\Hdg\\subseteq H$ with $\\cl(z)\\in\\Hdg$ for all $z$, and a class $\\gamma\\in\\Hdg$ with $\\cl(z)\\neq\\gamma$ for all $z$."
+      ],
+      "paperClaimSha256": "0455edb29296fd578e75a7fc839cf8447f6ab0ba4788d97364d1704837d59dc8",
+      "formalClaimSha256": "348bed9e07bd2a489ec46f5c7598eae77f8b085b4db10a030c4d302c752158b5",
+      "correspondenceSha256": "f425f34eb57f10d166a6eb89cc0c570beb88952bcd8114d9785e5d2550ab29e3",
+      "publicTheoremSha256": "da18a691c2849f71a0207aec52753249eeeffe1a0f013010ce19b1c7ca596b7a"
     },
     {
       "id": "two_mul",
