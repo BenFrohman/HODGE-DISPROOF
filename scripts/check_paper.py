@@ -217,7 +217,7 @@ for fn in ["CITATION.cff", "README.md", "NOTICE", ".zenodo.json"]:
 check("paper, CITATION.cff, README and NOTICE use the concept DOI " + CONCEPT,
       all(CONCEPT in (ROOT / f).read_text(encoding="utf-8") for f in ["CITATION.cff", "README.md", "NOTICE"])
       and CONCEPT in tex and "23653001" not in tex)
-VERSION_DOI = "10.5281/zenodo.25010711"
+VERSION_DOI = "10.5281/zenodo.25063322"
 check("paper states the DOI of this version " + VERSION_DOI, VERSION_DOI in tex)
 cff = (ROOT / "CITATION.cff").read_text(encoding="utf-8")
 check("CITATION.cff and .zenodo.json titles state no module count",
