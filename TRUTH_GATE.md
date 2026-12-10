@@ -48,7 +48,9 @@ Those were removed: 9 of the 29 are now real proved statements with their own lo
 (two of them, `low_dimension_is_not_a_counterexample_host` and `cl_image_in_hodge_filtration`, are
 derivations from named hypotheses that are not proved here; `miss_blocked_if_corollary`, which only restated
 Lin-Zhang Corollary 1.2, was removed), and the other 20, which recorded open or unfilled states,
-are stated as prose. CI rejects any `True` statement or `True` disjunct: `scripts/check_no_true.py` (run by
+are stated as prose. Three further entries (`h0_components`, `exp_germs`, `sl2_lefschetz`) lock the parts of
+the three named hypotheses of `low_dimension_is_not_a_counterexample_host` that Mathlib can state; the
+hypotheses themselves remain unproved. CI rejects any `True` statement or `True` disjunct: `scripts/check_no_true.py` (run by
 this gate and by the kernel-certificate workflow) checks every tracked Lean file, and the kernel-level audit
 in `certificates/tools/gen_audit.py` checks the elaborated statement of every built theorem. No skip lists.
 `scripts/check_paper.py` checks that this list is complete and that the

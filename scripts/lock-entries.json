@@ -148,5 +148,26 @@
   "quotes": [
    "Let $R$ be a commutative ring, $f,g\\in R$, $A_1,B_1$ square matrices over $R$ (indexed by a finite type) with $A_1B_1=B_1A_1=f\\cdot1$, and $A_2,B_2$ square matrices with $A_2B_2=B_2A_2=g\\cdot1$. With $\\otimes$ the Kronecker product, the block matrices $D=\\begin{pmatrix}A_1\\otimes1&1\\otimes A_2\\\\-(1\\otimes B_2)&B_1\\otimes1\\end{pmatrix}$ and $E=\\begin{pmatrix}B_1\\otimes1&-(1\\otimes A_2)\\\\1\\otimes B_2&A_1\\otimes1\\end{pmatrix}$ satisfy $DE=(f+g)\\cdot1$ and $ED=(f+g)\\cdot1$."
   ]
+ },
+ {
+  "id": "h0_components",
+  "name": "Hodge.LowDimensionCores.locallyConstant_eq_sum_components",
+  "quotes": [
+   "Let $X$ be a compact, locally connected topological space and $f\\colon X\\to\\mathbb{Q}$ a locally constant function. Then there is a finite set $S\\subseteq X$ of points lying in pairwise distinct connected components, such that the components $C(y)$, $y\\in S$, cover $X$ and $f=\\sum_{y\\in S}f(y)\\,\\mathbf{1}_{C(y)}$, where $\\mathbf{1}_C$ is the indicator function of $C$."
+  ]
+ },
+ {
+  "id": "exp_germs",
+  "name": "Hodge.LowDimensionCores.exp_surjective_on_nonvanishing_germs",
+  "quotes": [
+   "Let $E$ be a normed space over $\\mathbb{C}$, $z_0\\in E$, and $g\\colon E\\to\\mathbb{C}$ analytic at $z_0$ with $g(z_0)\\neq0$. Then there is $h\\colon E\\to\\mathbb{C}$, analytic at $z_0$, with $\\exp(h(z))=g(z)$ for all $z$ in a neighbourhood of $z_0$."
+  ]
+ },
+ {
+  "id": "sl2_lefschetz",
+  "name": "Hodge.LowDimensionCores.hard_lefschetz_of_sl2",
+  "quotes": [
+   "Let $K$ be a field of characteristic $0$, $V$ a finite-dimensional $K$-vector space, and $H,L,\\Lambda$ linear endomorphisms of $V$ with $HL-LH=2L$, $H\\Lambda-\\Lambda H=-2\\Lambda$ and $L\\Lambda-\\Lambda L=H$. For $\\mu\\in K$ let $V_\\mu=\\{v\\in V: Hv=\\mu v\\}$. Then for every $k\\in\\mathbb{N}$ the map $L^k$ sends $V_{-k}$ into $V_k$, and this map $V_{-k}\\to V_k$ is bijective."
+  ]
  }
 ]

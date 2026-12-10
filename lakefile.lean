@@ -30,6 +30,7 @@ lean_lib Hodge where
     `Hodge.HardLefschetz, `Hodge.LefschetzIteration, `Hodge.PeriodInterface,
     `Hodge.PrimitiveDecomposition, `Hodge.FourfoldCase, `Hodge.IntegratedGeometry,
     `Hodge.IntegratedSpec, `Hodge.LinZhang, `Hodge.LinZhangPolynomial, `Hodge.ThomSebastiani,
+    `Hodge.LowDimensionCores,
     `Hodge.FourfoldMissType, `Hodge.RealProjectiveFourfold, `Hodge.SchemeSpec,
     `Hodge.ProjectiveFourfoldSpace, `Hodge.SchemaRegression,
     -- former native_decide modules, now decide +kernel
