@@ -5,7 +5,7 @@
   "semantics": "Hodge/Semantics.lean",
   "approval": {
     "status": "PENDING AUTHOR APPROVAL",
-    "note": "Every paper_claim transcription awaits the author's sign-off (TRUTH_GATE.md). This lock adds ten entries (gadget, cl_easy_arrow, easy_arrow_converse, low_dim, l_iso_cl_zero, no_uniform_miss_term, filter_rat, x5_label, cor12_blocks_miss, thom_sebastiani) that replace former True markers, and re-pins the paper. The kernel certifies only that the Lean development inhabits the locked, independently transcribed statements."
+    "note": "Every paper_claim transcription awaits the author's sign-off (TRUTH_GATE.md). This lock has nine entries (gadget, cl_easy_arrow, easy_arrow_converse, low_dim, l_iso_cl_zero, no_uniform_miss_term, filter_rat, x5_label, thom_sebastiani) that replace former True markers; cl_easy_arrow now locks the linear algebra F^k ∩ conj(F^k) = H^{k,k} in weight 2k instead of an assumed interface field, and cor12_blocks_miss (a restatement of a cited corollary) was removed. The paper is re-pinned. The kernel certifies only that the Lean development inhabits the locked, independently transcribed statements."
   },
   "standard_axioms": [
     "propext",
@@ -14,10 +14,10 @@
   ],
   "paper": {
     "path": "paper/HODGE_DISPROOF_Technical_Monograph_2026.tex",
-    "sha256": "3a2e29d19364e35e10083f1f2c0f09a69e9f7c97cdd316097166122f97daf4e4",
+    "sha256": "4702ddf5c8b3a846b61d1fb0d22017a57fbe049bd18c50397d9dcc19f17ed83a",
     "section": "Section 3 (What Is Lean-Checked), The formal theorem statements"
   },
-  "transcriptionRegionSha256": "f50f582ccf311b3ce43af43c59beba381717c61c7c4af04a185097beb886c379",
+  "transcriptionRegionSha256": "9256f44c20f701b6db5b6b458e319c54a71391a72fd996cdb6ad60ee25495ad3",
   "entries": [
     {
       "id": "algebraic_le_hodge",
@@ -171,11 +171,11 @@
       "leanTheorem": "Hodge.ConjugateFiltration.cl_image_in_hodge_filtration",
       "publicTheorem": "Hodge.Semantics.cl_easy_arrow_locked",
       "quotes": [
-        "For every interface (as in the first statement of this list), every smooth host $X$, every degree $k$ and every $z$ in $\\mathrm{CH}$, the class $\\cl(z)$ is Hodge."
+        "Let $W$ be a set with an element $0$ and a map $w\\mapsto\\overline{w}$ of $W$ to itself with $\\overline{0}=0$, let $k\\in\\mathbb{N}$, and let $c_p\\in W$ ($p\\in\\mathbb{N}$) be the components of a class of weight $2k$, the component $c_p$ being of type $(p,q)$ with $p+q=2k$. If $c_p=0$ for every $p<k$ (the class lies in $F^k$) and $c_q=\\overline{c_p}$ whenever $p+q=2k$ (the class is fixed by complex conjugation), then $c_p=0$ for every type $(p,q)$ with $p+q=2k$ and $p\\neq k$: the class is of type $(k,k)$."
       ],
-      "paperClaimSha256": "7a28bf8c5eed1633b051bcd2c176d66cda377539be606c787d021b4e5033852a",
-      "formalClaimSha256": "d6fec8479b5d7c19156f4e9f7441c9144d10cc45c49b747af99a36e360f56aac",
-      "correspondenceSha256": "e67d59018b10637f79ce0e6b3f8c2593cbf0f44332df04c2b0aeb5d8bcbc00c5",
+      "paperClaimSha256": "31299fb3e1296462b199b2edab4b9689dffd07eae00dcd0b693ecc4ecb2da121",
+      "formalClaimSha256": "4615c46db78315a08c47f6e602b9f28a550d22433a8a751131781d619ac3dec2",
+      "correspondenceSha256": "f1e1644f493422bfbb2ad8cda13ce763219adb17a158e19ea6f8aad740c5ca47",
       "publicTheoremSha256": "bb53ecc4903d8b65f96777568297e5039707980490e207d563102f4df01e489a"
     },
     {
@@ -249,18 +249,6 @@
       "formalClaimSha256": "2020b73d6b295cd6435e273a5840b371e2e72e2c4277f5c99dfd2b9267ae6779",
       "correspondenceSha256": "abea7a8dd15440369c3ed3fdb119c447566d199727dc57c9a136c49521cbd1eb",
       "publicTheoremSha256": "7fa42a553e4c15fbf6bdcd684e0f6714c311621fde11b344239b112714c98167"
-    },
-    {
-      "id": "cor12_blocks_miss",
-      "leanTheorem": "Hodge.LinZhangPoly.miss_blocked_if_corollary",
-      "publicTheorem": "Hodge.Semantics.cor12_blocks_miss_locked",
-      "quotes": [
-        "Let $\\iota$ map a family $F$ into the hosts of an interface (as in the first statement of this list). If, for every $x\\in F$ with $\\iota(x)$ smooth and every degree $k$, every Hodge class of $\\iota(x)$ equals $\\cl(z)$ for some $z$, then there is no $x\\in F$ with $\\iota(x)$ smooth that carries, in some degree, a Hodge class $\\gamma$ with $\\cl(z)\\neq\\gamma$ for all $z$."
-      ],
-      "paperClaimSha256": "fd117b873689aeb95e308200c21b3e896f8a29e9ee6adda6ea9472535d52019d",
-      "formalClaimSha256": "b62e3b34c5a681df05da2e8a8d54dcff21b0ac763cf52a3bc56ef1cff01900bb",
-      "correspondenceSha256": "bf1cd9a0044eb15c6babeb9f792df109167a3fd11aac97763f6cd4078487126c",
-      "publicTheoremSha256": "a642d242e7c7fea4bc13c7f975c72d92d05f4eff645eb172983ef49d3a402cc9"
     },
     {
       "id": "thom_sebastiani",

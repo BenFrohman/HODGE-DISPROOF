@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Kernel-certificate helper: list this repository's built Lean modules and write a Lean
 file that runs `collectAxioms` (the function behind `#print axioms`) on every theorem
-declared in them, and flags (VACUOUS) every theorem whose elaborated statement is `True`
+declared in them, flags (AXIOM-DECLARATION) every `axiom` declared in them, and flags (VACUOUS) every theorem whose elaborated statement is `True`
 or has a `True` disjunct.  Usage: python3 certificates/tools/gen_audit.py OUT.lean MODULES.txt"""
 import os, subprocess, sys
 out, modlist = sys.argv[1], sys.argv[2]
@@ -33,6 +33,8 @@ elab "#kernel_certificate_audit" : command => do
     | some i =>
       for n in (env.header.moduleData[i.toNat]!).constNames do
         match env.find? n with
+        | some (.axiomInfo _) =>
+          IO.println s!"AXIOM-DECLARATION '{{n}}' [module {{m}}]"
         | some (.thmInfo ti) =>
           if !n.isInternal then
             let ax ← collectAxioms n

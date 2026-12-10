@@ -33,5 +33,4 @@ Run: `lake env lean TruthGateAudit.lean`. Only `propext`, `Classical.choice`, `Q
 #print axioms Hodge.Semantics.no_uniform_miss_term_locked
 #print axioms Hodge.Semantics.filter_rat_locked
 #print axioms Hodge.Semantics.x5_label_locked
-#print axioms Hodge.Semantics.cor12_blocks_miss_locked
 #print axioms Hodge.Semantics.thom_sebastiani_locked

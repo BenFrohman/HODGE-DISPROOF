@@ -16,6 +16,7 @@ for l in raw:
         if not set(ax) <= ok: bad.append(f'NONSTANDARD AXIOMS {m.group(1)}: {sorted(set(ax) - ok)}')
     elif n: rows.append((n.group(2), n.group(1), []))
     elif l.startswith('VACUOUS '): bad.append(l)
+    elif l.startswith('AXIOM-DECLARATION '): bad.append(l)
     else: bad.append(f'UNEXPECTED OUTPUT: {l}')
 rows.sort()
 for mod, name, ax in rows:

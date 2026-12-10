@@ -35,14 +35,28 @@ structure ConjugateData (A : AnalyticData) (B : BlueprintData) where
   cl_image_in_conjugate_filtration : (X : B.ComplexProjectiveVariety) → B.IsSmooth X →
     (k : Nat) → B.RationalChowGroup X k → Prop
 
-/-- Easy arrow, first half: the cycle class of every cycle is a Hodge class. The `∨ True`
-disjunct of earlier editions is gone. The proof is the blueprint's explicit hypothesis
-`geometric_cl_is_hodge`: the easy arrow is assumed by the interface, not derived from geometry. -/
-theorem cl_image_in_hodge_filtration (B : BlueprintData)
-    (X : B.ComplexProjectiveVariety) (_hX : B.IsSmooth X) (k : Nat)
-    (z : B.RationalChowGroup X k) :
-    B.IsHodgeClass (B.geometric_cl X k z) :=
-  B.geometric_cl_is_hodge X k z
+/-- The linear-algebra core of the easy arrow: in weight `2k`, `F^k ∩ conj(F^k) = H^{k,k}`.
+A class of `H^{2k}(X, ℂ) = ⊕_{p+q=2k} H^{p,q}` is given by its components `c p ∈ H^{p,2k-p}`
+(in a common carrier `W`). If the class lies in the Hodge filtration step `F^k` (NAMED HYPOTHESIS
+`cl_in_F`: `c p = 0` for `p < k`) and is fixed by complex conjugation, which exchanges `H^{p,q}` and
+`H^{q,p}` (NAMED HYPOTHESIS `cl_conj_invariant`: `c (2k - p) = conj (c p)`), then every component
+other than `(k,k)` vanishes. For the cycle class of an algebraic cycle on a smooth projective variety
+both hypotheses are classical theorems of Hodge theory that Mathlib does not contain; this theorem is
+the derivation from them, proved for every carrier and every conjugation with `conj 0 = 0`. -/
+theorem cl_image_in_hodge_filtration {W : Type} [Zero W] (conj : W → W) (conj_zero : conj 0 = 0)
+    (k : Nat) (c : Nat → W)
+    (cl_in_F : ∀ p, p < k → c p = 0)
+    (cl_conj_invariant : ∀ p, p ≤ 2 * k → c (2 * k - p) = conj (c p)) :
+    ∀ p, p ≤ 2 * k → p ≠ k → c p = 0 := by
+  intro p hp hne
+  by_cases hlt : p < k
+  · exact cl_in_F p hlt
+  · have hq : 2 * k - p < k := by omega
+    have h := cl_conj_invariant (2 * k - p) (by omega)
+    rw [cl_in_F (2 * k - p) hq, conj_zero] at h
+    have hpp : 2 * k - (2 * k - p) = p := by omega
+    rw [hpp] at h
+    exact h
 
 /-- The conjecture is the converse of the easy arrow. Uninhabited as a miss. -/
 def HodgeConverse (B : BlueprintData) (X : B.ComplexProjectiveVariety) (_hX : B.IsSmooth X)

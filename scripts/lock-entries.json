@@ -90,7 +90,7 @@
   "id": "cl_easy_arrow",
   "name": "Hodge.ConjugateFiltration.cl_image_in_hodge_filtration",
   "quotes": [
-   "For every interface (as in the first statement of this list), every smooth host $X$, every degree $k$ and every $z$ in $\\mathrm{CH}$, the class $\\cl(z)$ is Hodge."
+   "Let $W$ be a set with an element $0$ and a map $w\\mapsto\\overline{w}$ of $W$ to itself with $\\overline{0}=0$, let $k\\in\\mathbb{N}$, and let $c_p\\in W$ ($p\\in\\mathbb{N}$) be the components of a class of weight $2k$, the component $c_p$ being of type $(p,q)$ with $p+q=2k$. If $c_p=0$ for every $p<k$ (the class lies in $F^k$) and $c_q=\\overline{c_p}$ whenever $p+q=2k$ (the class is fixed by complex conjugation), then $c_p=0$ for every type $(p,q)$ with $p+q=2k$ and $p\\neq k$: the class is of type $(k,k)$."
   ]
  },
  {
@@ -133,13 +133,6 @@
   "name": "Hodge.Geometric.X5_is_a_label",
   "quotes": [
    "There are $\\mathbb{Q}$-vector spaces $\\mathrm{CH}$ and $H$ in Lean's lowest universe, a linear map $\\cl\\colon\\mathrm{CH}\\to H$ and a subspace $\\Hdg\\subseteq H$ with $\\cl(z)\\in\\Hdg$ for all $z$ and $\\Hdg\\subseteq\\cl(\\mathrm{CH})$; and there are such data with $\\Hdg\\not\\subseteq\\cl(\\mathrm{CH})$."
-  ]
- },
- {
-  "id": "cor12_blocks_miss",
-  "name": "Hodge.LinZhangPoly.miss_blocked_if_corollary",
-  "quotes": [
-   "Let $\\iota$ map a family $F$ into the hosts of an interface (as in the first statement of this list). If, for every $x\\in F$ with $\\iota(x)$ smooth and every degree $k$, every Hodge class of $\\iota(x)$ equals $\\cl(z)$ for some $z$, then there is no $x\\in F$ with $\\iota(x)$ smooth that carries, in some degree, a Hodge class $\\gamma$ with $\\cl(z)\\neq\\gamma$ for all $z$."
   ]
  },
  {
