@@ -54,7 +54,7 @@ Open status (prose, not theorems): no geometric term of any counterexample targe
 
 ## Paper PDF
 
-`paper/HODGE_DISPROOF_Technical_Monograph_2026.pdf` is the official artifact (`hodge-disproof-paper-pdf`) of a successful run of the Paper CI workflow, which builds `paper/HODGE_DISPROOF_Technical_Monograph_2026.tex` with Tectonic and `paper/frohman-paper.sty`; it is committed byte for byte, not built by hand. The paper's version DOI is [10.5281/zenodo.25063322](https://doi.org/10.5281/zenodo.25063322) (reserved for the Zenodo version in preparation). The superseded edition of October 25, 2026, with the old "31-Module" title and its old DOI, is kept for the record in `paper/archive/` (see `paper/archive/README.md`).
+`paper/HODGE_DISPROOF_Technical_Monograph_2026.pdf` is the official artifact (`hodge-disproof-paper-pdf`) of a successful run of the Paper CI workflow, which builds `paper/HODGE_DISPROOF_Technical_Monograph_2026.tex` with Tectonic and `paper/frohman-paper.sty`; it is committed byte for byte, not built by hand. The paper's version DOI is [10.5281/zenodo.25139480](https://doi.org/10.5281/zenodo.25139480) (version 1.1.2). Prior versions: v1.1.1 [10.5281/zenodo.25063322](https://doi.org/10.5281/zenodo.25063322); v1.1.0 [10.5281/zenodo.25010711](https://doi.org/10.5281/zenodo.25010711); v1.0.0 [10.5281/zenodo.23653001](https://doi.org/10.5281/zenodo.23653001). Concept DOI (all versions): [10.5281/zenodo.23653000](https://doi.org/10.5281/zenodo.23653000). The superseded edition of October 25, 2026, with the old "31-Module" title and its old DOI, is kept for the record in `paper/archive/` (see `paper/archive/README.md`).
 
 ## Docs
 
