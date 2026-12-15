@@ -2,7 +2,7 @@
 
 Module: `Hodge/BlochSrinivas.lean` (namespace `Hodge.Interface`), built by lake and covered by the
 kernel certificate. Paper: Section 3, "The Bloch–Srinivas Factorization Field". Lock: four entries
-`bs_*`, all **PENDING AUTHOR APPROVAL**.
+`bs_*`, all recorded **APPROVED** under the standing rule of 2026-12-15 (paper verified to match the proven Lean statements).
 
 ## Firewall
 
