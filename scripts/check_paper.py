@@ -211,13 +211,19 @@ title_tex = title_m.group(1) if title_m else ""
 check("title states no module count (the counts are in the text)", not re.search(r"\d+\s*-?\s*Module", title_tex)
       and not re.search(r"\d+-Module", tex.split("\\begin{document}")[0]))
 CONCEPT = "10.5281/zenodo.23653000"
+def _doi_contexts(txt):
+    """Each line naming 23653001, together with the following line (CITATION.cff puts the label in the description under the value)."""
+    lines = txt.splitlines()
+    return [" ".join(lines[i:i + 2]) for i, ln in enumerate(lines) if "23653001" in ln]
 for fn in ["CITATION.cff", "README.md", "NOTICE", ".zenodo.json"]:
     txt = (ROOT / fn).read_text(encoding="utf-8")
-    check("%s: no 23653001 'dedicated' DOI" % fn, "23653001" not in txt)
+    # 23653001 is the DOI of the prior version v1.0.0; it may appear only on a line that labels it as that prior version.
+    check("%s: 23653001 appears only as the prior version v1.0.0, never as the current DOI" % fn,
+          all(("prior version" in ctx.lower() and "v1.0.0" in ctx) for ctx in _doi_contexts(txt)))
 check("paper, CITATION.cff, README and NOTICE use the concept DOI " + CONCEPT,
       all(CONCEPT in (ROOT / f).read_text(encoding="utf-8") for f in ["CITATION.cff", "README.md", "NOTICE"])
       and CONCEPT in tex and "23653001" not in tex)
-VERSION_DOI = "10.5281/zenodo.25063322"
+VERSION_DOI = "10.5281/zenodo.25139480"
 check("paper states the DOI of this version " + VERSION_DOI, VERSION_DOI in tex)
 cff = (ROOT / "CITATION.cff").read_text(encoding="utf-8")
 check("CITATION.cff and .zenodo.json titles state no module count",

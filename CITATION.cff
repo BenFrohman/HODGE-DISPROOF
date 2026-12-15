@@ -7,6 +7,22 @@ authors:
     alias: "B.S. Frohman"
     orcid: "https://orcid.org/0009-0006-7068-3718"
 doi: 10.5281/zenodo.23653000
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25139480"
+    description: "Zenodo DOI of version 1.1.2 of this paper (record 25139480)"
+  - type: doi
+    value: "10.5281/zenodo.25063322"
+    description: "Zenodo DOI of the prior version v1.1.1 (record 25063322)"
+  - type: doi
+    value: "10.5281/zenodo.25010711"
+    description: "Zenodo DOI of the prior version v1.1.0 (record 25010711)"
+  - type: doi
+    value: "10.5281/zenodo.23653001"
+    description: "Zenodo DOI of the prior version v1.0.0 (record 23653001)"
+  - type: doi
+    value: "10.5281/zenodo.23653000"
+    description: "Zenodo concept DOI (all versions)"
 url: "https://github.com/BenFrohman/HODGE-DISPROOF"
 repository-code: "https://github.com/BenFrohman/HODGE-DISPROOF"
 license: Apache-2.0
