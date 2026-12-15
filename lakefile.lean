@@ -33,6 +33,7 @@ lean_lib Hodge where
     `Hodge.LowDimensionCores,
     -- graded Weil interface (assumed fields are structure hypotheses)
     `Hodge.WeilInterface,
+    `Hodge.BlochSrinivas,
     `Hodge.FourfoldMissType, `Hodge.RealProjectiveFourfold, `Hodge.SchemeSpec,
     `Hodge.ProjectiveFourfoldSpace, `Hodge.SchemaRegression,
     -- former native_decide modules, now decide +kernel

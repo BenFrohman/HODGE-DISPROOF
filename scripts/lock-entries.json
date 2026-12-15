@@ -248,5 +248,37 @@
    "A graded Weil datum of dimension $n\\in\\mathbb{N}$ consists of $\\mathbb{Q}$-vector spaces $\\mathrm{CH}^k$ and $H^k$ ($k\\in\\mathbb{N}$, all in Lean's lowest universe, each $H^k$ finite-dimensional), subspaces $\\Hdg^k\\subseteq H^k$, linear maps $\\cl_k\\colon\\mathrm{CH}^k\\to H^k$ with values in $\\Hdg^k$, linear maps $L_k\\colon H^k\\to H^{k+1}$ and $L'_k\\colon\\mathrm{CH}^k\\to\\mathrm{CH}^{k+1}$ with $\\cl_{k+1}\\circ L'_k=L_k\\circ\\cl_k$ and $L_k(\\Hdg^k)\\subseteq\\Hdg^{k+1}$, such that $H^k$ and $\\mathrm{CH}^k$ have at most one element for $k>n$, together with a class $[X]\\in\\mathrm{CH}^0$ with $\\cl_0[X]\\neq0$, a class $h\\in\\mathrm{CH}^1$, a linear isomorphism $H^n\\cong\\mathbb{Q}$ and, for $k\\le n$, an injective linear map $H^k\\to\\mathrm{Hom}(H^{n-k},\\mathbb{Q})$, satisfying four assumed conditions: (HL) for $2k\\le n$ the iterate $L^{n-2k}\\colon H^k\\to H^{n-k}$ is a linear isomorphism; (IL) for $k\\le1$ and $2k\\le n$ every class of $\\Hdg^{n-k}$ is $L^{n-2k}(\\alpha)$ for some $\\alpha\\in\\Hdg^k$; (D0) every class of $\\Hdg^0$ is $\\cl_0(z)$ for some $z$; (D1) every class of $\\Hdg^1$ is $\\cl_1(z)$ for some $z$. Here $L^m\\colon H^k\\to H^{k+m}$ is the $m$-fold composite $L_{k+m-1}\\circ\\cdots\\circ L_k$ ($L^0$ is the identity), $L'^m$ is defined in the same way, and $H^{k+m}$ is read as $H^{n-k}$ when $k+m=n-k$.",
    "In every graded Weil datum, for every $k$ there is $z\\in\\mathrm{CH}^k$ with $\\cl_k(z)=L^k(\\cl_0[X])$, where $L^k(\\cl_0[X])\\in H^{0+k}$ is read in $H^k$."
   ]
+ },
+ {
+  "id": "bs_fourfold",
+  "name": "Hodge.Interface.hodge_fourfold_of_trivial_ch0",
+  "quotes": [
+   "A Bloch--Srinivas datum on a graded Weil datum $D$ of dimension $n$ consists of $\\mathbb{Q}$-vector spaces $P^k$ and $Q^k$ ($k\\in\\mathbb{N}$, in Lean's lowest universe) with linear maps $P^k\\to Q^k$, a linear map $\\deg\\colon\\mathrm{CH}^n\\to\\mathbb{Q}$ with $\\deg(z)$ equal to the image of $\\cl_n(z)$ under $H^n\\cong\\mathbb{Q}$, a class $\\Delta\\in P^n$, and linear maps $a_k\\colon P^n\\to\\mathrm{Hom}(H^k,H^k)$ with $a_k(\\Delta)$ the identity, satisfying the assumed condition (BS): if $\\deg$ is injective then for every $k$ with $1\\le k\\le n$ there are a graded Weil datum $E$ of some dimension $m<n$ and linear maps $p_*\\colon\\mathrm{CH}^{k-1}_E\\to\\mathrm{CH}^k$, $p_*\\colon H^{k-1}_E\\to H^k$ and $p^*\\colon H^k\\to H^{k-1}_E$ with $\\cl_k\\circ p_*=p_*\\circ\\cl^E_{k-1}$, $p^*(\\Hdg^k)\\subseteq\\Hdg^{k-1}_E$ and $p_*\\circ p^*=a_k(\\Delta)$.",
+   "Assuming the Bloch--Srinivas factorization condition (BS): for every graded Weil datum of dimension $4$ with a Bloch--Srinivas datum whose map $\\deg$ is injective, every $\\gamma\\in\\Hdg^2$ equals $\\cl_2(z)$ for some $z$."
+  ]
+ },
+ {
+  "id": "bs_no_data",
+  "name": "Hodge.Interface.no_bloch_srinivas_of_missed_class",
+  "quotes": [
+   "A Bloch--Srinivas datum on a graded Weil datum $D$ of dimension $n$ consists of $\\mathbb{Q}$-vector spaces $P^k$ and $Q^k$ ($k\\in\\mathbb{N}$, in Lean's lowest universe) with linear maps $P^k\\to Q^k$, a linear map $\\deg\\colon\\mathrm{CH}^n\\to\\mathbb{Q}$ with $\\deg(z)$ equal to the image of $\\cl_n(z)$ under $H^n\\cong\\mathbb{Q}$, a class $\\Delta\\in P^n$, and linear maps $a_k\\colon P^n\\to\\mathrm{Hom}(H^k,H^k)$ with $a_k(\\Delta)$ the identity, satisfying the assumed condition (BS): if $\\deg$ is injective then for every $k$ with $1\\le k\\le n$ there are a graded Weil datum $E$ of some dimension $m<n$ and linear maps $p_*\\colon\\mathrm{CH}^{k-1}_E\\to\\mathrm{CH}^k$, $p_*\\colon H^{k-1}_E\\to H^k$ and $p^*\\colon H^k\\to H^{k-1}_E$ with $\\cl_k\\circ p_*=p_*\\circ\\cl^E_{k-1}$, $p^*(\\Hdg^k)\\subseteq\\Hdg^{k-1}_E$ and $p_*\\circ p^*=a_k(\\Delta)$.",
+   "A graded Weil datum of dimension $4$ for which $z\\mapsto(\\text{image of }\\cl_4(z)\\text{ under }H^4\\cong\\mathbb{Q})$ is injective and which has a class $\\gamma\\in\\Hdg^2$ with $\\cl_2(z)\\neq\\gamma$ for all $z$ carries no Bloch--Srinivas datum."
+  ]
+ },
+ {
+  "id": "bs_surviving",
+  "name": "Hodge.Interface.surviving_fourfold_has_nontrivial_ch0",
+  "quotes": [
+   "A Bloch--Srinivas datum on a graded Weil datum $D$ of dimension $n$ consists of $\\mathbb{Q}$-vector spaces $P^k$ and $Q^k$ ($k\\in\\mathbb{N}$, in Lean's lowest universe) with linear maps $P^k\\to Q^k$, a linear map $\\deg\\colon\\mathrm{CH}^n\\to\\mathbb{Q}$ with $\\deg(z)$ equal to the image of $\\cl_n(z)$ under $H^n\\cong\\mathbb{Q}$, a class $\\Delta\\in P^n$, and linear maps $a_k\\colon P^n\\to\\mathrm{Hom}(H^k,H^k)$ with $a_k(\\Delta)$ the identity, satisfying the assumed condition (BS): if $\\deg$ is injective then for every $k$ with $1\\le k\\le n$ there are a graded Weil datum $E$ of some dimension $m<n$ and linear maps $p_*\\colon\\mathrm{CH}^{k-1}_E\\to\\mathrm{CH}^k$, $p_*\\colon H^{k-1}_E\\to H^k$ and $p^*\\colon H^k\\to H^{k-1}_E$ with $\\cl_k\\circ p_*=p_*\\circ\\cl^E_{k-1}$, $p^*(\\Hdg^k)\\subseteq\\Hdg^{k-1}_E$ and $p_*\\circ p^*=a_k(\\Delta)$.",
+   "If a graded Weil datum of dimension $4$ has a class $\\gamma\\in\\Hdg^2$ with $\\cl_2(z)\\neq\\gamma$ for all $z$, then for every Bloch--Srinivas datum on it the map $\\deg$ is not injective."
+  ]
+ },
+ {
+  "id": "bs_nonempty",
+  "name": "Hodge.Interface.blochSrinivasData_nonempty_example",
+  "quotes": [
+   "A Bloch--Srinivas datum on a graded Weil datum $D$ of dimension $n$ consists of $\\mathbb{Q}$-vector spaces $P^k$ and $Q^k$ ($k\\in\\mathbb{N}$, in Lean's lowest universe) with linear maps $P^k\\to Q^k$, a linear map $\\deg\\colon\\mathrm{CH}^n\\to\\mathbb{Q}$ with $\\deg(z)$ equal to the image of $\\cl_n(z)$ under $H^n\\cong\\mathbb{Q}$, a class $\\Delta\\in P^n$, and linear maps $a_k\\colon P^n\\to\\mathrm{Hom}(H^k,H^k)$ with $a_k(\\Delta)$ the identity, satisfying the assumed condition (BS): if $\\deg$ is injective then for every $k$ with $1\\le k\\le n$ there are a graded Weil datum $E$ of some dimension $m<n$ and linear maps $p_*\\colon\\mathrm{CH}^{k-1}_E\\to\\mathrm{CH}^k$, $p_*\\colon H^{k-1}_E\\to H^k$ and $p^*\\colon H^k\\to H^{k-1}_E$ with $\\cl_k\\circ p_*=p_*\\circ\\cl^E_{k-1}$, $p^*(\\Hdg^k)\\subseteq\\Hdg^{k-1}_E$ and $p_*\\circ p^*=a_k(\\Delta)$.",
+   "There are a graded Weil datum and a Bloch--Srinivas datum on it whose map $\\deg$ is injective."
+  ]
  }
 ]
