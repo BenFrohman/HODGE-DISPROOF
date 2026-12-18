@@ -6,12 +6,15 @@ authors:
     given-names: "Benjamin Stanley"
     alias: "B.S. Frohman"
     orcid: "https://orcid.org/0009-0006-7068-3718"
-doi: 10.5281/zenodo.25259152
-version: "1.1.3"
+doi: 10.5281/zenodo.25372959
+version: "1.1.4"
 identifiers:
   - type: doi
+    value: "10.5281/zenodo.25372959"
+    description: "Zenodo DOI of version 1.1.4 of this paper, the newest version (record 25372959)"
+  - type: doi
     value: "10.5281/zenodo.25259152"
-    description: "Zenodo DOI of version 1.1.3 of this paper, the newest version (record 25259152)"
+    description: "Zenodo DOI of the prior version v1.1.3 (record 25259152)"
   - type: doi
     value: "10.5281/zenodo.25139480"
     description: "Zenodo DOI of the prior version v1.1.2 (record 25139480)"
@@ -30,5 +33,5 @@ identifiers:
 url: "https://github.com/BenFrohman/HODGE-DISPROOF"
 repository-code: "https://github.com/BenFrohman/HODGE-DISPROOF"
 license: Apache-2.0
-abstract: "Lean 4 formalization of the signature of a rational Hodge counterexample. The rational Hodge conjecture remains OPEN; all results are conditional on explicit structure hypotheses. Code: Apache-2.0. Paper (paper/): CC BY 4.0."
-date-released: "2026-12-15"
+abstract: "Lean 4 formalization of the signature of a rational Hodge counterexample. The rational Hodge conjecture remains open; all results are conditional on explicit structure hypotheses. Code: Apache-2.0. Paper (paper/): CC BY 4.0."
+date-released: "2026-12-18"

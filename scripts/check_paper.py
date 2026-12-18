@@ -132,7 +132,7 @@ check("licence: CC BY 4.0 for the paper and Apache-2.0 for the code",
       and "Apache License, Version 2.0" in tex)
 check("no markdown leakage (**, backticks, pipe tables)",
       "**" not in tex and "`" not in tex and not re.search(r"^\|", tex, re.M))
-check("states that the Clay problem is OPEN", "remains \\textbf{OPEN}" in tex)
+check("states that the rational Hodge conjecture remains open", "remains open" in tex)
 check("states that interface names are explicit structure hypotheses",
       "explicit structure hypotheses" in tex)
 check("states that the results are conditional", "the results are conditional" in tex)
@@ -223,7 +223,7 @@ for fn in ["CITATION.cff", "README.md", "NOTICE", ".zenodo.json"]:
 check("paper, CITATION.cff, README and NOTICE use the concept DOI " + CONCEPT,
       all(CONCEPT in (ROOT / f).read_text(encoding="utf-8") for f in ["CITATION.cff", "README.md", "NOTICE"])
       and CONCEPT in tex and "23653001" not in tex)
-VERSION_DOI = "10.5281/zenodo.25259152"
+VERSION_DOI = "10.5281/zenodo.25372959"
 check("paper states the DOI of this version " + VERSION_DOI, VERSION_DOI in tex)
 cff = (ROOT / "CITATION.cff").read_text(encoding="utf-8")
 check("CITATION.cff and .zenodo.json titles state no module count",

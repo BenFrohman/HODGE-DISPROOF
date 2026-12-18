@@ -55,7 +55,7 @@ jobs:
           pdfinfo "$PAPER.pdf"
           pdftotext "$PAPER.pdf" out.txt
           grep -q "CC BY 4.0" out.txt
-          grep -q "OPEN" out.txt
+          grep -qi "remains open" out.txt
           if grep -q "Main.lean" out.txt; then echo "::error::PDF mentions Main.lean"; exit 1; fi
           if grep -q "EVIDENCE_LEDGER" out.txt; then echo "::error::PDF mentions EVIDENCE_LEDGER"; exit 1; fi
           rm out.txt

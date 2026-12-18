@@ -2,18 +2,16 @@
 
 # HODGE-DISPROOF
 
-[![DOI v1.1.3](https://zenodo.org/badge/DOI/10.5281/zenodo.25259152.svg)](https://doi.org/10.5281/zenodo.25259152) [![DOI all versions](https://zenodo.org/badge/DOI/10.5281/zenodo.23653000.svg)](https://doi.org/10.5281/zenodo.23653000) [![License: Apache-2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE) [![Paper: CC BY 4.0](https://img.shields.io/badge/Paper-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
+[![DOI v1.1.4](https://zenodo.org/badge/DOI/10.5281/zenodo.25372959.svg)](https://doi.org/10.5281/zenodo.25372959) [![DOI all versions](https://zenodo.org/badge/DOI/10.5281/zenodo.23653000.svg)](https://doi.org/10.5281/zenodo.23653000) [![License: Apache-2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE) [![Paper: CC BY 4.0](https://img.shields.io/badge/Paper-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
 **Author:** Benjamin Stanley Frohman (@BenFrohman)
 **Copyright:** (c) 2026 Benjamin Stanley Frohman.
 **License:** Lean code and scripts: Apache-2.0. Paper (`paper/`, `papers/`): Creative Commons Attribution 4.0 International (CC BY 4.0). See `LICENSE`, `NOTICE`, `NOTICE.md`, `AUTHORS.md`, `COPYRIGHT`.
-**Clay tag:** `clay-statement-open`. See `docs/CLAY_TAG.md`.
 **Visibility:** public. Forking allowed. Issues enabled. No repository rulesets.
 
 https://github.com/BenFrohman/HODGE-DISPROOF
 
-This repository records the Lean 4 **type** of a Hodge counterexample term.
-It is **not** a Clay close. The rational Hodge conjecture remains **open**.
+This repository records the Lean 4 type of a Hodge counterexample term and an automated audit framework for candidate geometric inputs. All results are conditional on explicit structure hypotheses, and the rational Hodge conjecture remains open.
 
 ## Access
 
@@ -55,7 +53,7 @@ Open status (prose, not theorems): no geometric term of any counterexample targe
 
 ## Paper PDF
 
-`paper/HODGE_DISPROOF_Technical_Monograph_2026.pdf` is the official artifact (`hodge-disproof-paper-pdf`) of a successful run of the Paper CI workflow, which builds `paper/HODGE_DISPROOF_Technical_Monograph_2026.tex` with Tectonic and `paper/frohman-paper.sty`; it is committed byte for byte, not built by hand. The paper's version DOI is [10.5281/zenodo.25259152](https://doi.org/10.5281/zenodo.25259152) (version 1.1.3, 15 December 2026, the newest version; cite this one). Prior versions: v1.1.2 [10.5281/zenodo.25139480](https://doi.org/10.5281/zenodo.25139480); v1.1.1 [10.5281/zenodo.25063322](https://doi.org/10.5281/zenodo.25063322); v1.1.0 [10.5281/zenodo.25010711](https://doi.org/10.5281/zenodo.25010711); v1.0.0 [10.5281/zenodo.23653001](https://doi.org/10.5281/zenodo.23653001). Concept DOI (all versions): [10.5281/zenodo.23653000](https://doi.org/10.5281/zenodo.23653000). The superseded edition of October 25, 2026, with the old "31-Module" title and its old DOI, is kept for the record in `paper/archive/` (see `paper/archive/README.md`).
+`paper/HODGE_DISPROOF_Technical_Monograph_2026.pdf` is the official artifact (`hodge-disproof-paper-pdf`) of a successful run of the Paper CI workflow, which builds `paper/HODGE_DISPROOF_Technical_Monograph_2026.tex` with Tectonic and `paper/frohman-paper.sty`; it is committed byte for byte, not built by hand. The paper's version DOI is [10.5281/zenodo.25372959](https://doi.org/10.5281/zenodo.25372959) (version 1.1.4, 18 December 2026, the newest version; cite this one). Prior versions: v1.1.3 [10.5281/zenodo.25259152](https://doi.org/10.5281/zenodo.25259152); v1.1.2 [10.5281/zenodo.25139480](https://doi.org/10.5281/zenodo.25139480); v1.1.1 [10.5281/zenodo.25063322](https://doi.org/10.5281/zenodo.25063322); v1.1.0 [10.5281/zenodo.25010711](https://doi.org/10.5281/zenodo.25010711); v1.0.0 [10.5281/zenodo.23653001](https://doi.org/10.5281/zenodo.23653001). Concept DOI (all versions): [10.5281/zenodo.23653000](https://doi.org/10.5281/zenodo.23653000). The superseded edition of October 25, 2026, with the old "31-Module" title and its old DOI, is kept for the record in `paper/archive/` (see `paper/archive/README.md`).
 
 ## Docs
 
@@ -105,7 +103,7 @@ Mathlib (pinned `v4.22.0`) has no Chow groups, no geometric cycle class map, no 
 ---
 ## Archival DOI & Cryptographic Provenance
 
-- **Zenodo version DOI (v1.1.3, newest, cite this):** [10.5281/zenodo.25259152](https://doi.org/10.5281/zenodo.25259152)
+- **Zenodo version DOI (v1.1.4, newest, cite this):** [10.5281/zenodo.25372959](https://doi.org/10.5281/zenodo.25372959)
 - **Zenodo concept DOI (all versions):** [10.5281/zenodo.23653000](https://doi.org/10.5281/zenodo.23653000)
 - **Author:** Benjamin Stanley Frohman (ORCID: [0009-0006-7068-3718](https://orcid.org/0009-0006-7068-3718))
 - **License:** Lean code: Apache License, Version 2.0; paper: CC BY 4.0 (`Copyright (c) 2026 Benjamin Stanley Frohman`)
@@ -121,4 +119,4 @@ Mathlib (pinned `v4.22.0`) has no Chow groups, no geometric cycle class map, no 
 
 ## Citation
 
-Cite this work with [`CITATION.cff`](CITATION.cff) (GitHub's "Cite this repository" button); it points at the newest version, v1.1.3, [10.5281/zenodo.25259152](https://doi.org/10.5281/zenodo.25259152). Zenodo concept DOI (all versions): [10.5281/zenodo.23653000](https://doi.org/10.5281/zenodo.23653000).
+Cite this work with [`CITATION.cff`](CITATION.cff) (GitHub's "Cite this repository" button); it points at the newest version, v1.1.4, [10.5281/zenodo.25372959](https://doi.org/10.5281/zenodo.25372959). Zenodo concept DOI (all versions): [10.5281/zenodo.23653000](https://doi.org/10.5281/zenodo.23653000).

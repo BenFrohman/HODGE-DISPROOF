@@ -3,7 +3,7 @@
 
 **Author:** Benjamin Stanley Frohman (@BenFrohman)
 **License:** Apache-2.0
-**Clay status:** open
+The rational Hodge conjecture remains open.
 
 Abstract `Datum` parameters are constrained by a typeclass that admits only
 smooth complex projective varieties with a geometric cycle-class map.
