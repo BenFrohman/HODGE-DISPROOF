@@ -21,8 +21,7 @@ repository: the triple
 
 plus `γ_bad ∈ D_bad.hodgeClasses`.
 
-Clay status for the rational Hodge conjecture on smooth complex
-projective varieties: **open**.
+The rational Hodge conjecture on smooth complex projective varieties remains open.
 
 It does not mark a proof.
 It does not mark a geometric counterexample.

@@ -4,7 +4,7 @@
 **Author:** Benjamin Stanley Frohman (@BenFrohman)
 **Date:** 23 September 2026
 **License:** Apache-2.0
-**Clay status:** open
+The rational Hodge conjecture remains open.
 
 The geometric objects may be named by axioms so that `zeroCycle` cannot
 unify with the first field of the Σ-sentence. That is the blueprint.

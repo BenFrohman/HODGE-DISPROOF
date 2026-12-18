@@ -4,7 +4,7 @@
 **Author:** Benjamin Stanley Frohman (@BenFrohman)
 **Date:** 23 September 2026
 **License:** Apache-2.0
-**Status:** specification. No geometric inhabitant is supplied. Clay Hodge remains **open**.
+This document records the specification; no geometric inhabitant is supplied, and the rational Hodge conjecture remains open.
 
 To close the actual Hodge conjecture, a proof term must inhabit the
 geometric negation. The term is the nested Σ-tuple
