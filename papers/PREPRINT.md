@@ -4,7 +4,7 @@
 **Author:** Benjamin Stanley Frohman (@BenFrohman)
 **Date:** 23 September 2026. Integral correction: 28 September 2026.
 **License:** CC BY 4.0 (text); the Lean code is Apache-2.0
-**Repository:** https://github.com/BenFrohman/HODGE-DISPROOF
+**Repository:** https://github.com/BenFrohman/hodge-counterexample-audit-schema
 **Clay tag:** `clay-statement-open` / `v1.1.0-schema`
 
 > This note records a Lean 4 *type*. It is not a disproof of the Clay Hodge conjecture. The Clay statement is rational. The integral Hodge conjecture is a different sentence, and it is already false for other reasons.

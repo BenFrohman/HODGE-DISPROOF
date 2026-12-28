@@ -4,7 +4,7 @@
 **Author:** Benjamin Stanley Frohman (@BenFrohman)
 **Date:** 29 September 2026
 **License:** CC BY 4.0 (text); the Lean code is Apache-2.0
-**Repository:** https://github.com/BenFrohman/HODGE-DISPROOF
+**Repository:** https://github.com/BenFrohman/hodge-counterexample-audit-schema
 **Clay tag:** `clay-statement-open`
 
 ## Statement

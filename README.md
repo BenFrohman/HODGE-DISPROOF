@@ -1,6 +1,6 @@
-[![Selected schema regressions](https://github.com/BenFrohman/HODGE-DISPROOF/actions/workflows/schema.yml/badge.svg)](https://github.com/BenFrohman/HODGE-DISPROOF/actions/workflows/schema.yml)
+[![Selected schema regressions](https://github.com/BenFrohman/hodge-counterexample-audit-schema/actions/workflows/schema.yml/badge.svg)](https://github.com/BenFrohman/hodge-counterexample-audit-schema/actions/workflows/schema.yml)
 
-# HODGE-DISPROOF
+# Hodge Counterexample Audit Schema
 
 [![DOI v1.1.4](https://zenodo.org/badge/DOI/10.5281/zenodo.25372959.svg)](https://doi.org/10.5281/zenodo.25372959) [![DOI all versions](https://zenodo.org/badge/DOI/10.5281/zenodo.23653000.svg)](https://doi.org/10.5281/zenodo.23653000) [![License: Apache-2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE) [![Paper: CC BY 4.0](https://img.shields.io/badge/Paper-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
@@ -9,7 +9,7 @@
 **License:** Lean code and scripts: Apache-2.0. Paper (`paper/`, `papers/`): Creative Commons Attribution 4.0 International (CC BY 4.0). See `LICENSE`, `NOTICE`, `NOTICE.md`, `AUTHORS.md`, `COPYRIGHT`.
 **Visibility:** public. Forking allowed. Issues enabled. No repository rulesets.
 
-https://github.com/BenFrohman/HODGE-DISPROOF
+https://github.com/BenFrohman/hodge-counterexample-audit-schema
 
 This repository records the Lean 4 type of a Hodge counterexample term and an automated audit framework for candidate geometric inputs. All results are conditional on explicit structure hypotheses, and the rational Hodge conjecture remains open.
 
@@ -23,7 +23,7 @@ This repository records the Lean 4 type of a Hodge counterexample term and an au
 | Issues | enabled |
 | Rulesets | none |
 | License | Code: Apache-2.0; paper: CC BY 4.0 |
-| Clone | `git clone https://github.com/BenFrohman/HODGE-DISPROOF.git` |
+| Clone | `git clone https://github.com/BenFrohman/hodge-counterexample-audit-schema.git` |
 
 ## Lean files
 

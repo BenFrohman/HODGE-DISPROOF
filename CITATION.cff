@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use or reference this repository, please cite it using the metadata below."
-title: "HODGE-DISPROOF: Dependent Type-Theoretic Schema and Lean 4 Audit Framework for Rational Hodge Counterexample Candidates"
+title: "Hodge Counterexample Audit Schema: Dependent Type-Theoretic Schema and Lean 4 Audit Framework for Rational Hodge Counterexample Candidates"
 authors:
   - family-names: "Frohman"
     given-names: "Benjamin Stanley"
@@ -30,8 +30,8 @@ identifiers:
   - type: doi
     value: "10.5281/zenodo.23653000"
     description: "Zenodo concept DOI (all versions)"
-url: "https://github.com/BenFrohman/HODGE-DISPROOF"
-repository-code: "https://github.com/BenFrohman/HODGE-DISPROOF"
+url: "https://github.com/BenFrohman/hodge-counterexample-audit-schema"
+repository-code: "https://github.com/BenFrohman/hodge-counterexample-audit-schema"
 license: Apache-2.0
 abstract: "Lean 4 formalization of the signature of a rational Hodge counterexample. The rational Hodge conjecture remains open; all results are conditional on explicit structure hypotheses. Code: Apache-2.0. Paper (paper/): CC BY 4.0."
 date-released: "2026-12-18"

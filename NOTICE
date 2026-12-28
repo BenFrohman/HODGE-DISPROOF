@@ -1,4 +1,4 @@
-HODGE-DISPROOF
+Hodge Counterexample Audit Schema
 Copyright (c) 2026 Benjamin Stanley Frohman
 
 Licensed under the Apache License, Version 2.0 (the "License");
@@ -8,7 +8,7 @@ You may obtain a copy of the License at
     http://www.apache.org/licenses/LICENSE-2.0
 
 Author: Benjamin Stanley Frohman (ORCID: https://orcid.org/0009-0006-7068-3718)
-Repository: https://github.com/BenFrohman/HODGE-DISPROOF
+Repository: https://github.com/BenFrohman/hodge-counterexample-audit-schema
 Zenodo concept DOI (all versions): https://doi.org/10.5281/zenodo.23653000
 DOI of the paper (this version): 10.5281/zenodo.25372959 (version 1.1.4, 18 December 2026). Prior versions: v1.1.3 10.5281/zenodo.25259152; v1.1.2 10.5281/zenodo.25139480; v1.1.1 10.5281/zenodo.25063322; v1.1.0 10.5281/zenodo.25010711; v1.0.0 10.5281/zenodo.23653001.
 Earliest Commit Provenance: 974ac90ad5b6e7b134a51a37ea1b9131f8cc77c3 (2026-09-23 02:28:40 PM CDT (UTC-5))
@@ -19,4 +19,4 @@ licensed under the Apache License, Version 2.0.
 
 If you use this work, please cite it:
   Benjamin Stanley Frohman (ORCID 0009-0006-7068-3718), HODGE-DISPROOF,
-  https://github.com/BenFrohman/HODGE-DISPROOF, DOI 10.5281/zenodo.23653000.
+  https://github.com/BenFrohman/hodge-counterexample-audit-schema, DOI 10.5281/zenodo.23653000.

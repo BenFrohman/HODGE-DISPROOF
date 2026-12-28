@@ -6,7 +6,7 @@
 **Clay tag:** `clay-statement-open`
 **Status:** schema pack. Not a Clay close.
 
-Public repository: https://github.com/BenFrohman/HODGE-DISPROOF
+Public repository: https://github.com/BenFrohman/hodge-counterexample-audit-schema
 
 ## Contents
 
@@ -30,7 +30,7 @@ Declaring `cl_X` does not close Clay Hodge.
 
 Cut the public release from `main` with tag `v1.1.0-schema`:
 
-1. https://github.com/BenFrohman/HODGE-DISPROOF/releases/new
+1. https://github.com/BenFrohman/hodge-counterexample-audit-schema/releases/new
 2. Tag: `v1.1.0-schema`
 3. Title: `v1.1.0-schema — type of a Hodge counterexample term`
 4. Mark as latest. Do not title it “Hodge false”.
