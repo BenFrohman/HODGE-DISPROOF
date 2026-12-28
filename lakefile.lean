@@ -40,3 +40,7 @@ lean_lib Hodge where
     `Hodge.X5, `Hodge.Lexicon, `Hodge.Fields123,
     -- Truth Gate lock for the paper (see TRUTH_GATE.md)
     `Hodge.Semantics]
+
+@[default_target]
+lean_lib HodgeFrontier where
+  roots := #[`HodgeFrontier.LefschetzDecomposition, `HodgeFrontier.ProjectiveSpace]
